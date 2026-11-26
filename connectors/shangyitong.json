@@ -1,0 +1,32 @@
+{
+  "id": "shangyitong",
+  "kind": "mcp",
+  "name": {
+    "zh": "VZOOM商易通-企业信息查询",
+    "en": "VZOOM ShangYiTong - Enterprise Info Query"
+  },
+  "description": {
+    "zh": "查询企业工商信息、企业经营数据、财务指标、交易上下游、产业链画像，支持财务尽调、寻找客户、供应商筛查与产业链分析，并可做供应链图谱、上下游分析、开展供应链风险核查、财务尽调与信用风险评估。",
+    "en": "Query enterprise registry info, operating data, financial indicators, transaction upstream/downstream and industry-chain mapping. Supports financial due diligence, customer discovery, supplier screening and industry-chain analysis, plus supply-chain mapping, upstream/downstream analysis, supply-chain risk review, financial due diligence and credit risk assessment."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/shangyitong.png",
+  "order": 1200,
+  "examples": [
+    "查 XX 企业的供应商和客户有哪些？",
+    "分析一下 XX 公司的财务情况。",
+    "XX人名下都有哪些企业？",
+    "XX 公司在它所在的产业还有投资价值吗？"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://shangyitong.vzoom.com/nsyt-server/api/mcp/data"
+  }
+}

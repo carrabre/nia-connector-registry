@@ -1,0 +1,32 @@
+{
+  "id": "plaud",
+  "kind": "mcp",
+  "name": {
+    "zh": "Plaud",
+    "en": "Plaud"
+  },
+  "description": {
+    "zh": "连接 Plaud 录音与 AI：浏览查找录音、读取转写和 AI 摘要、汇总会议纪要，并生成跟进邮件与待办事项。",
+    "en": "Browse and search your Plaud recordings, read transcripts and AI summaries, and turn meetings into digests, follow-up emails, and action items."
+  },
+  "category": "office",
+  "tags": [
+    "office",
+    "streamable-http"
+  ],
+  "icon": "icons/plaud.svg",
+  "order": 52,
+  "examples": [
+    "找到我们讨论 Q2 预算的那场会议",
+    "周一周会的待办事项有哪些？",
+    "把我这周的录音汇总成一份周报",
+    "根据昨天的客户电话起草一封跟进邮件"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.plaud.cn/mcp"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "lingban-commerce-video",
+  "kind": "mcp",
+  "name": {
+    "zh": "电商带货视频生成",
+    "en": "Lingban Commerce Video"
+  },
+  "description": {
+    "zh": "用商品图和卖点生成视频大纲、分镜和短视频。",
+    "en": "Turn product images and selling points into outlines, storyboards and short videos."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/lingban-commerce-video.png",
+  "order": 1130,
+  "examples": [
+    "为这款咖啡机拟一个 20 秒演示视频",
+    "根据同一组商品图生成开箱和使用教程两套分镜"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://idrama-mcp.lingban.cn/ecommerce/mcp"
+  }
+}

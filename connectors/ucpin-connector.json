@@ -1,0 +1,40 @@
+{
+  "id": "ucpin-connector",
+  "kind": "mcp",
+  "name": {
+    "zh": "雀聘-简历管理平台",
+    "en": "UcPin Resume Management Platform"
+  },
+  "description": {
+    "zh": "连接雀聘简历管理平台，用自然语言按职位要求搜索候选人简历、查看简历详情、把简历录入人才库，并对多份简历与职位要求做匹配分析。",
+    "en": "Connect the UcPin resume management platform to search candidate resumes by job requirements, view resume details, import resumes, and analyze resume-to-JD matches with natural language."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "stdio"
+  ],
+  "icon": "icons/ucpin-connector.png",
+  "order": 1488,
+  "examples": [
+    "帮我分析这份简历",
+    "按照这个职位要求搜索下候选人",
+    "把这几份简历和这个 JD 做个匹配分析，看看谁最合适",
+    "把这份简历录入人才库，先预览一下"
+  ],
+  "auth": {
+    "mode": "none"
+  },
+  "mcp": {
+    "transport": "stdio",
+    "command": "npx",
+    "args": [
+      "-y",
+      "ucpin-connector@latest"
+    ],
+    "env": {
+      "UCPIN_BASE_URL": "https://hire-api.ucpin.com/api",
+      "UCPIN_WEB_BASE_URL": "https://jl.ucpin.com"
+    }
+  }
+}

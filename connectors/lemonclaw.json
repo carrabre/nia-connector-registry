@@ -1,0 +1,33 @@
+{
+  "id": "lemonclaw",
+  "kind": "cli",
+  "name": {
+    "zh": "LemonClaw",
+    "en": "LemonClaw"
+  },
+  "description": {
+    "zh": "连接柠檬云财务、进销存、业财、云代账和发票系统，支持查账、开票、业务查询、经营分析等企业经营场景。",
+    "en": "Connects with Lemon Cloud Finance, Inventory, Accounting, Cloud Accounting, and Invoicing systems, supporting various business scenarios such as account reconciliation, invoice generation, business inquiry, and operational analysis."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "command-line"
+  ],
+  "icon": "icons/lemonclaw.svg",
+  "order": 1058,
+  "examples": [
+    "帮我查一下柠檬云软件账套列表，并告诉我柠檬云软件能做些什么",
+    "查询柠檬云里上个月的应收账款，按客户汇总余额。"
+  ],
+  "auth": {
+    "mode": "cli-auth"
+  },
+  "cli": {
+    "binary": "lemonclaw-cli",
+    "install": "npm install -g --force @lemonbeijing/lemonclaw-cli",
+    "versionCommand": "lemonclaw-cli --version",
+    "authCommand": "lemonclaw-cli auth login",
+    "checkCommand": "lemonclaw-cli auth status"
+  }
+}

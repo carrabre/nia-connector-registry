@@ -1,0 +1,44 @@
+{
+  "id": "primematrix-company",
+  "kind": "mcp",
+  "name": {
+    "zh": "质数幻方·企业数据",
+    "en": "Prime Matrix Company"
+  },
+  "description": {
+    "zh": "提供企业主体的身份识别与基础信息查询服务，包含企业模糊搜索、受益所有人结果、企业基本信息、变更信息、企业联系方式、主要人员信息、企业股东信息等工具。",
+    "en": "Query enterprise entity data: fuzzy company search with precise name matching, registration details, change records, shareholders and capital contributions, key personnel, contact information, beneficial owners, branches, listing information, and external investments."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/primematrix-company.svg",
+  "order": 1166,
+  "examples": [
+    "查询小米科技有限责任公司的工商基本信息",
+    "查看宁德时代新能源科技股份有限公司的股东及对外投资情况",
+    "筛选北京近五年成立的人工智能企业"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "API_KEY",
+        "label": "Api Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "API Key"
+      }
+    ],
+    "docUrl": "https://mcp.yidian.cn/api-keys"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.yidian.cn/mcp/company",
+    "headers": {
+      "Authorization": "Bearer ${API_KEY}"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "wimo-gen",
+  "kind": "mcp",
+  "name": {
+    "zh": "Wimo 生成器",
+    "en": "Wimo Generator"
+  },
+  "description": {
+    "zh": "Wimo-gen 支持在 Wimo Flow 模式中通过自然语言快速生成图片和视频，并可在自由画布模式中灵活创建、编排和连接文本、图片、视频等节点，串联从内容描述、素材生成到视觉产物交付的完整创作流程。",
+    "en": "Wimo-gen enables rapid generation of images and videos through natural language in Wimo Flow mode, while offering flexible creation, arrangement, and connection of text, images, and video nodes in free canvas mode, seamlessly integrating the entire creative workflow from content description and asset generation to visual output delivery."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/wimo-gen.svg",
+  "order": 1378,
+  "examples": [
+    "生成一张春日公园风景图，画面明亮自然，构图舒展，输出比例为 16:9。",
+    "基于这张图片生成一段时长约 5 秒的视频，镜头缓慢向前推进，整体氛围轻松自然。",
+    "在画布中依次生成产品介绍文案、产品图片和宣传视频，形成从文案创作到视觉内容产出的完整流程。"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://wimogen.com/mcp"
+  }
+}

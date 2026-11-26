@@ -1,0 +1,32 @@
+{
+  "id": "at-grid-connector",
+  "kind": "mcp",
+  "name": {
+    "zh": "艾特智慧能源微网数据服务",
+    "en": "at-grid-connector"
+  },
+  "description": {
+    "zh": "查询园区微电网负荷、光伏、储能的日级/小时级电量与实时功率，换算市电电量，核算自发自用率、自给率、上网率、电网依赖度等绿电用能指标，支撑园区用能分析。",
+    "en": "Query park-level microgrid load, PV generation and ESS charge/discharge data at daily/hourly granularity, derive grid electricity, and compute green-energy KPIs such as self-consumption rate, self-sufficiency rate, export rate and grid dependence."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/at-grid-connector.png",
+  "order": 1433,
+  "examples": [
+    "查询园区昨天的负荷用电量",
+    "本周光伏发电量是多少，按小时展示",
+    "算一下上个月园区的自发自用率和电网依赖度",
+    "现在储能是在充电还是放电，功率多少"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://grid-mcp.ataiot.com/mcp"
+  }
+}

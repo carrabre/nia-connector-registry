@@ -1,0 +1,43 @@
+{
+  "id": "sellersprite",
+  "kind": "mcp",
+  "name": {
+    "zh": "卖家精灵",
+    "en": "SellerSprite"
+  },
+  "description": {
+    "zh": "查询亚马逊商品、关键词和市场数据，辅助电商选品与竞争分析。",
+    "en": "Look up Amazon product, keyword and market data for ecommerce research."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/sellersprite.png",
+  "order": 68,
+  "examples": [
+    "比较三个亚马逊商品的关键词和市场表现",
+    "按站点查找这个类目的热门搜索词"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "SELLERSPRITE_SECRET_KEY",
+        "label": "SellerSprite secret key",
+        "labelZh": "卖家精灵密钥",
+        "required": true,
+        "secret": true
+      }
+    ],
+    "docUrl": "https://open.sellersprite.com/mcp/16"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.sellersprite.com/mcp",
+    "headers": {
+      "secret-key": "${SELLERSPRITE_SECRET_KEY}"
+    }
+  }
+}

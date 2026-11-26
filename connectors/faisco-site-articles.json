@@ -1,0 +1,41 @@
+{
+  "id": "faisco-site-articles",
+  "kind": "mcp",
+  "name": {
+    "zh": "凡科建站文章助手",
+    "en": "Faisco Site Articles"
+  },
+  "description": {
+    "zh": "连接您的凡科建站站点，通过自然语言查询文章与分类、新增文章及修改文章发布时间。需在网站后台申请 API Key 并开启 AI 接口开放。",
+    "en": "Query articles and categories, add articles, and change article publication dates on your Faisco site. Requires an API key and AI interface access enabled in the site administration panel."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/faisco-site-articles.png",
+  "order": 76,
+  "examples": [
+    "查找标题中包含新品的文章。",
+    "查看当前网站的文章分类。",
+    "把我提供的内容整理成网站文章，确认信息后新增。",
+    "帮我修改指定文章的发布时间。"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "FAISCO_API_KEY",
+        "label": "API Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "API Key"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://jzmcp.faisco.cn/mcp?key=${FAISCO_API_KEY}"
+  }
+}

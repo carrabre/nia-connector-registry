@@ -1,0 +1,31 @@
+{
+  "id": "dknowc-mcp",
+  "kind": "mcp",
+  "name": {
+    "zh": "深知可信工作台",
+    "en": "DKnow Trusted Workbench"
+  },
+  "description": {
+    "zh": "深知可信工作台聚焦法律、政策、标准等可信知识服务，并覆盖产业研究和公共服务场景。支持将复杂问题拆解为可验证的检索任务，综合多来源材料交叉验证，追溯权威原文及依据，形成来源清晰、可核验的问答、检索与研究结果。",
+    "en": "DKnow Trusted Workbench focuses on trusted knowledge services for laws, policies, and standards, while supporting industry research and public-service scenarios. It breaks down complex questions into verifiable research tasks, cross-checks evidence from multiple sources, traces claims to authoritative original documents, and produces clear, source-backed answers, search results, and research materials."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/dknowc-mcp.png",
+  "order": 1093,
+  "examples": [
+    "请使用深知可信工作台查询：深圳市住房公积金租房提取目前需要满足哪些条件、准备哪些材料？请引用现行政策原文并附权威来源链接。",
+    "请使用深知可信工作台检索：GB/T 35273—2020《信息安全技术 个人信息安全规范》对个人信息保存期限和删除有哪些要求？请列出对应原文条款及权威来源链接。",
+    "请使用深知可信工作台研究：2024年以来国家层面支持低空经济发展的主要政策有哪些？请拆解政策目标、重点任务和适用领域，结合多份权威来源交叉验证并追溯原文。"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.dknowc.cn/s6/mcp"
+  }
+}

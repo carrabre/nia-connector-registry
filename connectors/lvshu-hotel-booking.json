@@ -1,0 +1,45 @@
+{
+  "id": "lvshu-hotel-booking",
+  "kind": "mcp",
+  "name": {
+    "zh": "旅枢酒店预订",
+    "en": "LvShu Hotel Booking"
+  },
+  "description": {
+    "zh": "通过旅枢 MCP 搜索酒店与房型，并生成旅枢 H5 预订链接。支持自然语言查询酒店、预订酒店、酒店分销、商旅出行与企业出差，按目的地、入住离店日期和个性化需求检索酒店、查看房型报价并生成预订链接，提供从预订到离店的全链路履约与客服支持。",
+    "en": "Search hotels and room types via the LvShu MCP and generate LvShu H5 booking links. Find hotels by destination, check-in/check-out dates and preferences, compare room rates, and get end-to-end fulfillment from booking to check-out."
+  },
+  "category": "travel-map",
+  "tags": [
+    "travel-map",
+    "streamable-http"
+  ],
+  "icon": "icons/lvshu-hotel-booking.png",
+  "order": 1396,
+  "examples": [
+    "帮我找北京国贸附近的五星酒店，周末两晚",
+    "九龙山附近 5 公里内有含早的房间吗",
+    "查一下上海外滩附近的酒店，两个人住两晚",
+    "看看杭州西湖周边适合亲子入住的酒店和房型报价"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "LVSHU_API_KEY",
+        "label": "API Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "API Key"
+      }
+    ],
+    "docUrl": "https://lvshu.seniin.com/lvshu-distributor/"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://lvshu.seniin.com/mcp-distributor",
+    "headers": {
+      "Authorization": "Bearer ${LVSHU_API_KEY}"
+    }
+  }
+}

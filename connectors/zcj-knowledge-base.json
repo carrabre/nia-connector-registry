@@ -1,0 +1,43 @@
+{
+  "id": "zcj-knowledge-base",
+  "kind": "mcp",
+  "name": {
+    "zh": "中城交·交通行业知识库",
+    "en": "ZCJ · Traffic Industry Knowledge Base"
+  },
+  "description": {
+    "zh": "检索中城交·交通行业知识库（交通运输法规、国家标准、地方标准、行业标准等）。",
+    "en": "Search ZCJ · Traffic Industry Knowledge Base for transport regulations, national standards, local standards, industry standards, etc."
+  },
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "streamable-http"
+  ],
+  "icon": "icons/zcj-knowledge-base.svg",
+  "order": 1607,
+  "examples": [
+    "GB/T 32852.1-2025《城市客运术语 第1部分：通用术语》里对「城市公共交通」是如何定义的？",
+    "城市公共交通运营服务规范中关于服务质量和安全的条款有哪些？"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "ZCJ_KB_TOKEN",
+        "label": "Access Token",
+        "required": true,
+        "secret": true,
+        "labelZh": "Access Token"
+      }
+    ],
+    "docUrl": "https://www.zcjsh.com/contact"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp-kb.zcjsh.com/mcp/rag/",
+    "headers": {
+      "X-Api-Key": "${ZCJ_KB_TOKEN}"
+    }
+  }
+}

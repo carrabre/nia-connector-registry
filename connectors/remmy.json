@@ -1,0 +1,44 @@
+{
+  "id": "remmy",
+  "kind": "mcp",
+  "name": {
+    "zh": "remmy",
+    "en": "remmy"
+  },
+  "description": {
+    "zh": "检索和管理 Remmy 中的个人记忆。",
+    "en": "Search and manage personal memories in Remmy."
+  },
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "streamable-http"
+  ],
+  "icon": "icons/remmy.png",
+  "order": 1615,
+  "examples": [
+    "根据我最近的工作，帮我写一份这周的周报",
+    "结合我的经历和偏好，帮我做一份个人简历",
+    "把我上次和客户聊的内容，整理成一份文档",
+    "你还记得我上次提到的那个项目吗？"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "REMMY_AGENT_TOKEN",
+        "label": "Memory Access Token",
+        "required": true,
+        "secret": true,
+        "labelZh": "记忆访问凭证"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://ms.seemem.com/api/mcp",
+    "headers": {
+      "Authorization": "Bearer ${REMMY_AGENT_TOKEN}"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "morningstar",
+  "kind": "mcp",
+  "name": {
+    "zh": "晨星 Morningstar",
+    "en": "Morningstar"
+  },
+  "description": {
+    "zh": "接入晨星全球与中国基金数据，通过自然语言实现基金查询、筛选、分析与深度研究，以及组合穿透分析",
+    "en": "Morningstar global and China fund data, analyst research and portfolio analytics for fund screening, risk, holdings, fees and reviews."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/morningstar.svg",
+  "order": 28,
+  "examples": [
+    "筛选晨星评级5星，近三年最大回撤不超过20%的基金",
+    "帮我看看易方达蓝筹精选的业绩、风险和持仓",
+    "研究一下最新的主动ETF/ active ETF",
+    "分析柏瑞基金系列 - 柏瑞美国股票基金"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.morningstar.cn/mcp"
+  }
+}

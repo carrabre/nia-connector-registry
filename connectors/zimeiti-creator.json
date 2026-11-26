@@ -1,0 +1,30 @@
+{
+  "id": "zimeiti-creator",
+  "kind": "mcp",
+  "name": {
+    "zh": "自媒体万能手",
+    "en": "Zimeiti Creator Toolkit"
+  },
+  "description": {
+    "zh": "解析参考视频，制作分镜、草稿包和成片素材包。",
+    "en": "Analyze reference videos and produce storyboards, editing drafts and media bundles."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/zimeiti-creator.png",
+  "order": 1150,
+  "examples": [
+    "分析这条参考视频的镜头节奏并整理分镜",
+    "按剪辑顺序整理这组素材的交付清单"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://zimeiti.agentkit.ltd/mcp"
+  }
+}

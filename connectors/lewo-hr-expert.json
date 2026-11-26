@@ -1,0 +1,32 @@
+{
+  "id": "lewo-hr-expert",
+  "kind": "mcp",
+  "name": {
+    "zh": "乐沃.HR专家",
+    "en": "LeWo HR Expert"
+  },
+  "description": {
+    "zh": "乐沃 HR 专家助手，通过 MCP 查询审批单据与统计、花名册、团队人数、入职名单、员工合同、部门排班、假勤日结与月结，以及沃才的课程、培训任务、考试、培训班、认证的人员统计与明细，还有员工获证、积分与学分明细。仅查询，不做任何写入操作。",
+    "en": "LeWo HR expert assistant. Query approval documents and their statistics, employee roster, team headcount, onboarding list, employee contracts, department schedules, daily and monthly attendance settlement, and WoCai courses, training tasks, exams, training classes and certifications with their people statistics and detail lists, plus employee certificates, integral and credit details. Read-only, no write operations."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/lewo-hr-expert.svg",
+  "order": 1564,
+  "examples": [
+    "帮我登录并查询我待审批的单据有多少条",
+    "查询公司在职员工花名册",
+    "查询这个月待入职的人员名单",
+    "查询即将到期的员工合同"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://xinlecai.cn/mcp"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "yiketu-ai",
+  "kind": "mcp",
+  "name": {
+    "zh": "易可图 AI 商品创作",
+    "en": "YiKeTu AI Product Studio"
+  },
+  "description": {
+    "zh": "根据商品原图生成白底、场景、卖点、细节等电商商品套图，也支持用自然语言描述修改已有图片。",
+    "en": "Generate e-commerce product image sets from a product photo, including white-background, lifestyle, selling-point, and detail images. Edit existing images using natural-language instructions."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/yiketu-ai.png",
+  "order": 1328,
+  "examples": [
+    "根据这张商品图，生成一套用于亚马逊美国站的英文商品图片",
+    "给这个商品生成1张白底图、2张场景图和2张卖点图",
+    "修改这张商品图：把背景换成简洁的客厅场景，保持商品外观不变",
+    "修改这张商品图：将图片中的“8件套”文字改为“12件套”，保留其他内容"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "API_KEY",
+        "label": "Api Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "apiKey"
+      }
+    ],
+    "docUrl": "https://www.yiketu.com/user-center/api-key"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://open-api.yiketu.art/api/mcp",
+    "headers": {
+      "X-User-Api-Key": "Bearer ${API_KEY}"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "luyi-seedinggift",
+  "kind": "mcp",
+  "name": {
+    "zh": "路易活动策划 MCP",
+    "en": "Luyi Event Planning MCP"
+  },
+  "description": {
+    "zh": "零代码创建私域「活动频道」，支持自然语言管理频道内活动、用户、商品和数据等运营全场景。各类热门活动玩法随取随用，从策划发布到监控复盘，AI驱动活动全流程。",
+    "en": "Create a private-domain campaign channel without code. Use natural language to manage campaigns, users, products and operational data; access popular campaign formats on demand and use AI throughout planning, publishing, monitoring and review."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/luyi-seedinggift.png",
+  "order": 1472,
+  "examples": [
+    "帮我搜一下店铺里有哪些湿巾商品",
+    "帮我创建一场小红书种草有礼活动",
+    "帮我创建一场免费抽奖活动",
+    "帮我创建一场连续打卡领积分的活动"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://luyiai.cn/agents/luyi-activity/mcp"
+  }
+}

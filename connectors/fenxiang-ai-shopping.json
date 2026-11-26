@@ -1,0 +1,31 @@
+{
+  "id": "fenxiang-ai-shopping",
+  "kind": "mcp",
+  "name": {
+    "zh": "粉象网购省钱管家",
+    "en": "Fenxiang Shopping Saving Assistant"
+  },
+  "description": {
+    "zh": "搜索淘宝、京东、唯品会商品，查询历史价格、全网比价，生成省钱方案和购买建议，支持批量分析。",
+    "en": "Search Taobao, JD, and Vipshop products, check price history, compare prices, create saving plans and buying advice, with batch analysis."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/fenxiang-ai-shopping.png",
+  "order": 1493,
+  "examples": [
+    "搜索 iPhone 18，按价格从低到高排序",
+    "这个商品历史最低价是多少，现在值得买吗",
+    "帮我比较这几个商品，给出最省钱的购买方案"
+  ],
+  "auth": {
+    "mode": "none"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://api.fenxianglife.com/njia/mcp"
+  }
+}

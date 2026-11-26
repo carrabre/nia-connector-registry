@@ -1,0 +1,32 @@
+{
+  "id": "viaim",
+  "kind": "mcp",
+  "name": {
+    "zh": "viaim",
+    "en": "viaim"
+  },
+  "description": {
+    "zh": "连接 viaim App，获取你的记录内容",
+    "en": "Connect to the viaim App and access your recordings."
+  },
+  "category": "office",
+  "tags": [
+    "office",
+    "streamable-http"
+  ],
+  "icon": "icons/viaim.svg",
+  "order": 1262,
+  "examples": [
+    "列出我最近的 viaim 录音，显示标题和录音时间。",
+    "找出上周创建的 viaim 录音，按时间从早到晚排列。",
+    "搜索关于项目复盘的录音，读取已有 AI 摘要，提炼关键结论。",
+    "找到最近一次项目会议的录音，读取转写并整理纪要和待办；负责人、截止时间不明确就标注出来。"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://yun.viaim.cn/center/mcp"
+  }
+}

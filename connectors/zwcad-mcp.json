@@ -1,0 +1,38 @@
+{
+  "id": "zwcad-mcp",
+  "kind": "mcp",
+  "name": {
+    "zh": "中望CAD MCP",
+    "en": "ZWCAD MCP"
+  },
+  "description": {
+    "zh": "用自然语言直接操作中望CAD（ZWCAD）二维平台与中望机械CAD，自动绘制、查询、标注和管理 DWG 图纸。",
+    "en": "Drive ZWCAD 2D platform and ZWCAD Mechanical CAD with natural language: draw, query, annotate, and manage DWG drawings."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "stdio"
+  ],
+  "icon": "icons/zwcad-mcp.png",
+  "order": 64,
+  "examples": [
+    "在图纸原点画一条长 100 的水平直线",
+    "把图纸中所有红色圆改成蓝色，并移到新图层",
+    "在当前 DWG 中插入 A3 图框并填写标题栏",
+    "生成当前装配的零件明细表（BOM）"
+  ],
+  "auth": {
+    "mode": "none"
+  },
+  "mcp": {
+    "transport": "stdio",
+    "command": "uvx",
+    "args": [
+      "zwcad-mcp"
+    ],
+    "env": {
+      "PYTHONUTF8": "1"
+    }
+  }
+}

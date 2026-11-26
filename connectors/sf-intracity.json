@@ -1,0 +1,30 @@
+{
+  "id": "sf-intracity",
+  "kind": "mcp",
+  "name": {
+    "zh": "顺丰同城",
+    "en": "SF Intra-city"
+  },
+  "description": {
+    "zh": "查询同城配送服务覆盖、价格和订单状态。",
+    "en": "Check same-city delivery coverage, quotes and order status."
+  },
+  "category": "travel-map",
+  "tags": [
+    "travel-map",
+    "streamable-http"
+  ],
+  "icon": "icons/sf-intracity.png",
+  "order": 47,
+  "examples": [
+    "估算从北京国贸寄文件到望京的费用",
+    "查询这笔同城配送的进度"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://bottc.sf-express.com/clite/mcp"
+  }
+}

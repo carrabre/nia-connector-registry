@@ -1,0 +1,44 @@
+{
+  "id": "opendata",
+  "kind": "mcp",
+  "name": {
+    "zh": "及刻智能·时空数据MCP",
+    "en": "Jike Spatiotemporal Data MCP"
+  },
+  "description": {
+    "zh": "通过自然语言查询线下时空数据，提供区域热力、场景识别、客流分析、POI查询等能力，助力商业洞察、开店选址等应用场景。",
+    "en": "Query offline spatiotemporal data via natural language — area heat maps, scene recognition, customer-flow analysis, POI search and more — to power business insights and site-selection scenarios."
+  },
+  "category": "travel-map",
+  "tags": [
+    "travel-map",
+    "sse"
+  ],
+  "icon": "icons/opendata.png",
+  "order": 1077,
+  "examples": [
+    "查找上海妇女用品商店并返回 GCJ-02 坐标",
+    "统计成都建设路邻里生活广场周边 1000 米内不同分类的 POI 数量",
+    "查询指定圆形区域内的餐饮 POI 列表"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "REGION_INSIGHT_API_KEY",
+        "label": "MCP Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "MCP Key"
+      }
+    ],
+    "docUrl": "https://data.isjike.com/get-mcp"
+  },
+  "mcp": {
+    "transport": "sse",
+    "url": "https://mcp.isjike.com/mcp-servers/opendata/sse",
+    "headers": {
+      "Authorization": "Bearer ${REGION_INSIGHT_API_KEY}"
+    }
+  }
+}

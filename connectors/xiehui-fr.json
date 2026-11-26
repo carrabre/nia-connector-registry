@@ -1,0 +1,32 @@
+{
+  "id": "xiehui-fr",
+  "kind": "mcp",
+  "name": {
+    "zh": "法国协会网",
+    "en": "France Chinese Associations Directory"
+  },
+  "description": {
+    "zh": "查询法国内政部官方登记库收录的 3,640 家华人协会，可按名称、城市、类型搜索，查看认证状态与登记信息，联系前先核实。",
+    "en": "Search France's official government registry of 3,640+ Chinese associations by name, city, or category, and check chairman-verified certification status before contacting one."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/xiehui-fr.svg",
+  "order": 1216,
+  "examples": [
+    "法国有哪些华人商会协会？",
+    "我要在法国办一场文化展，可以联系哪些协会？",
+    "我想做餐饮品牌出海，要联系哪些法国的华人协会？",
+    "巴黎有哪些认证过的协会？"
+  ],
+  "auth": {
+    "mode": "none"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://xiehui.fr/api/mcp"
+  }
+}

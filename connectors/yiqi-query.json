@@ -1,0 +1,32 @@
+{
+  "id": "yiqi-query",
+  "kind": "mcp",
+  "name": {
+    "zh": "易奇八字命理",
+    "en": "YiQi Fortune Query"
+  },
+  "description": {
+    "zh": "用自然语言查八字命盘、合婚配对、日运月运、黄历宜忌，支持命理知识与命格概念问答。",
+    "en": "Query BaZi charts, marriage compatibility, daily/monthly fortunes, and the Chinese almanac in natural language, with fortune-telling knowledge Q&A."
+  },
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "streamable-http"
+  ],
+  "icon": "icons/yiqi-query.svg",
+  "order": 1310,
+  "examples": [
+    "帮我排八字命盘：1990年6月15日 上午8点，女",
+    "我们两个八字合不合？男方1990年6月15日早8点，女方1992年3月8日中午12点",
+    "我今天的运势怎么样？",
+    "什么是六爻？和八字有什么区别？"
+  ],
+  "auth": {
+    "mode": "none"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://api.yiqibazi.com/mcp"
+  }
+}

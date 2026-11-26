@@ -1,0 +1,47 @@
+{
+  "id": "pingan-securities",
+  "kind": "mcp",
+  "name": {
+    "zh": "平安证券",
+    "en": "Ping An Securities"
+  },
+  "description": {
+    "zh": "查询 A 股、ETF、港股和板块的市场关注度榜单。",
+    "en": "Look up market attention rankings for mainland equities, ETFs, Hong Kong stocks and sectors."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "stdio"
+  ],
+  "icon": "icons/pingan-securities.png",
+  "order": 45,
+  "examples": [
+    "列出过去一小时关注度上升最快的板块",
+    "查看今日 ETF 加自选热度榜"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "PINGAN_APIKEY",
+        "label": "Ping An Securities API key",
+        "labelZh": "平安证券 API 密钥",
+        "required": true,
+        "secret": true
+      }
+    ],
+    "docUrl": "https://stock.pingan.com/huodong/aiskill/skillPage/index.html"
+  },
+  "mcp": {
+    "transport": "stdio",
+    "command": "npx",
+    "args": [
+      "-y",
+      "pingan-securities-mcp@1.0.2"
+    ],
+    "env": {
+      "PINGAN_APIKEY": "${PINGAN_APIKEY}"
+    }
+  }
+}

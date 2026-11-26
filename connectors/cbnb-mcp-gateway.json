@@ -1,0 +1,30 @@
+{
+  "id": "cbnb-mcp-gateway",
+  "kind": "mcp",
+  "name": {
+    "zh": "中基惠通 MCP 网关",
+    "en": "CBNB MCP Gateway"
+  },
+  "description": {
+    "zh": "查询外贸相关业务数据与政策信息。",
+    "en": "Look up trade operations data and policy information."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/cbnb-mcp-gateway.svg",
+  "order": 1405,
+  "examples": [
+    "统计2026年出口金额",
+    "查一下今年有哪些外贸出口扶持政策，并列出适用条件。"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcpserver.cbnb.cn/mcp"
+  }
+}

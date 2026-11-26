@@ -1,0 +1,31 @@
+{
+  "id": "efunds",
+  "kind": "mcp",
+  "name": {
+    "zh": "易方达基金MCP服务",
+    "en": "E Fund MCP"
+  },
+  "description": {
+    "zh": "接入易方达基金MCP服务，一句话查透基金画像——业绩、风险收益、持仓结构等核心指标一目了然，还能随时调阅易方达发布的投研观点、产品解读与市场洞察，助力您高效进行投资决策。",
+    "en": "Connect to the E Fund MCP service to get a complete fund profile in a single query—performance, risk-return metrics, holdings structure, and other key indicators at a glance. You can also access E Fund's investment research insights, product interpretations, and market perspectives anytime to support efficient investment decision-making."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/efunds.svg",
+  "order": 18,
+  "examples": [
+    "查询510310的近一年收益、最大回撤和夏普比率",
+    "分析下这几只基金的持仓结构",
+    "最近易方达公众号发了哪些文章"
+  ],
+  "auth": {
+    "mode": "none"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://sc.efunds.com.cn/api/csai-mcp-service/mcp/"
+  }
+}

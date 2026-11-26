@@ -1,0 +1,30 @@
+{
+  "id": "volcengine-las-video",
+  "kind": "mcp",
+  "name": {
+    "zh": "火山引擎 LAS 教育视频",
+    "en": "Volcengine LAS Education Video"
+  },
+  "description": {
+    "zh": "把教学内容转成解题脚本、讲解视频、字幕和配音。",
+    "en": "Turn teaching material into solution scripts, narrated videos and captions."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/volcengine-las-video.png",
+  "order": 1133,
+  "examples": [
+    "为这道数学题制作分步讲解脚本和字幕",
+    "将这一课的重点整理成一分钟讲解视频"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://sjuv3rq2se9nhinoq4uuo.apigateway-cn-beijing.volceapi.com/education-video/mcp"
+  }
+}

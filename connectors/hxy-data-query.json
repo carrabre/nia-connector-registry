@@ -1,0 +1,52 @@
+{
+  "id": "hxy-data-query",
+  "kind": "mcp",
+  "name": {
+    "zh": "沪小游",
+    "en": "Huxiaoyou"
+  },
+  "description": {
+    "zh": "使用现有租户密钥查询已授权的上海文旅基础数据、名称或数量，支持各资源已有的筛选条件。",
+    "en": "Query authorized Shanghai tourism records, names or counts with the filters supported by each resource."
+  },
+  "category": "travel-map",
+  "tags": [
+    "travel-map",
+    "streamable-http"
+  ],
+  "icon": "icons/hxy-data-query.png",
+  "order": 1592,
+  "examples": [
+    "我可以查询哪些文旅数据？",
+    "查询本月新建的商业展会数量。",
+    "说明酒店渠道筛选条件怎么使用。"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "TENANT_KEY",
+        "label": "Tenant Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "租户 Key（tenantKey）"
+      },
+      {
+        "key": "TENANT_SECRET",
+        "label": "Tenant Secret",
+        "required": true,
+        "secret": true,
+        "labelZh": "租户密钥（tenantSecret）"
+      }
+    ],
+    "docUrl": "https://hxyopenapi.bawutech.com/"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://travelwork-api.bawutech.com/open/api/mcp",
+    "headers": {
+      "X-Tenant-Key": "${TENANT_KEY}",
+      "X-Tenant-Secret": "${TENANT_SECRET}"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "xuan-gu-mo-fang",
+  "kind": "mcp",
+  "name": {
+    "zh": "选股魔方",
+    "en": "Stock Picking Cube"
+  },
+  "description": {
+    "zh": "提供沪深指数、股票、基金等品种毫秒级行情快照数据，支持行业、概念等全维板块排行，内置黄金杯、三步点金等特色股池，并附F10资料、市场温度、量能预测、涨跌分布等深度数据，一站式支撑A股研究与选股决策。",
+    "en": "Provides millisecond-level market snapshot data for Shanghai and Shenzhen indices, stocks, funds and other instruments, supports all-dimensional sector rankings by industry and concept, and ships featured stock pools plus in-depth data such as F10, market temperature, volume forecast and advance/decline distribution."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/xuan-gu-mo-fang.svg",
+  "order": 1325,
+  "examples": [
+    "今天市场温度怎么样",
+    "分析下中际旭创近一周的行情走势",
+    "生成一份今天市场主线的分析报告",
+    "近一个月涨停两次以上的股票"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://appmcp.abctougu.cn/mcp"
+  }
+}

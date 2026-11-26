@@ -1,0 +1,32 @@
+{
+  "id": "finance-bookkeep-query",
+  "kind": "mcp",
+  "name": {
+    "zh": "用友财务做账查账",
+    "en": "Yonyou Finance Bookkeep Query"
+  },
+  "description": {
+    "zh": "畅捷通好会计财务做账查账一体化。做账场景提供分录方案预览；查账场景支持余额表、科目查询、资产负债表、利润表、现金流量表、明细账、日记账、凭证搜索，返回真实账套数据。",
+    "en": "Chanjet Haohuiji integrated bookkeeping & ledger query. Bookkeeping provides journal entry preview; query supports trial balance, account lookup, balance sheet, income statement, cash flow statement, subsidiary ledger, cash journal, and voucher search with real accounting data."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/finance-bookkeep-query.svg",
+  "order": 30,
+  "examples": [
+    "帮我做账：办公用品报销500元",
+    "查余额表，看一下本月各科目余额",
+    "查一下2026年6月的资产负债表",
+    "帮我看一下银行存款的明细账"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcphub.chanapp.chanjet.com/203/mcp"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "gf-securities-etf",
+  "kind": "mcp",
+  "name": {
+    "zh": "广发证券 ETF 数据",
+    "en": "GF Securities ETF Data"
+  },
+  "description": {
+    "zh": "查询 ETF 榜单、资金流、份额变化和历史异动信号。",
+    "en": "Look up ETF rankings, capital flows, share changes and historical flow signals."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/gf-securities-etf.png",
+  "order": 38,
+  "examples": [
+    "列出近一月资金净流入最高的十只 ETF",
+    "按规模和溢价率比较这两只 ETF"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp-api.gf.com.cn/server/mcp/doubao-etf/mcp"
+  }
+}

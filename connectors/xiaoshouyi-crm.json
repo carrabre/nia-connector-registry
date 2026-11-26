@@ -1,0 +1,30 @@
+{
+  "id": "xiaoshouyi-crm",
+  "kind": "mcp",
+  "name": {
+    "zh": "销售易 CRM",
+    "en": "Neocrm SalesEasy CRM"
+  },
+  "description": {
+    "zh": "管理客户、线索、商机、销售跟进和审批。",
+    "en": "Manage CRM accounts, leads, opportunities, sales follow-ups and approvals."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/xiaoshouyi-crm.png",
+  "order": 32,
+  "examples": [
+    "列出我的未关闭商机，按预计成交日期排序",
+    "汇总本周待我处理的销售审批"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.xiaoshouyi.com/mcp"
+  }
+}

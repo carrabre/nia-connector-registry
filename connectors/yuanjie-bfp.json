@@ -1,0 +1,32 @@
+{
+  "id": "yuanjie-bfp",
+  "kind": "mcp",
+  "name": {
+    "zh": "原界引擎",
+    "en": "Yuanjie Engine"
+  },
+  "description": {
+    "zh": "用自然语言查考勤、招聘、进销存与品牌授权数据，也能看你自己的日程、会议纪要与等你处理的事。第一期只读，不改任何单据、不发任何消息。",
+    "en": "Query attendance, recruiting, inventory and brand-licensing data in Yuanjie BFP, plus your own Feishu calendar, meetings and pending items. Read-only."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/yuanjie-bfp.svg",
+  "order": 1336,
+  "examples": [
+    "今天谁没来？",
+    "我还有几天年假？",
+    "我这个月打卡情况怎么样？",
+    "我今天开了哪些会？"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://swork.yuanjielab.com/mcp"
+  }
+}

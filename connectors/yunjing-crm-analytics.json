@@ -1,0 +1,44 @@
+{
+  "id": "yunjing-crm-analytics",
+  "kind": "mcp",
+  "name": {
+    "zh": "云净透析中心CRM与经营管理系统",
+    "en": "Yunjing CRM Analytics"
+  },
+  "description": {
+    "zh": "在当前 CRM 权限范围内查询脱敏的经营、患者、客户、工单及中心运营汇总数据。",
+    "en": "Query masked, read-only business and patient-operations analytics within your CRM permissions."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/yunjing-crm-analytics.svg",
+  "order": 1283,
+  "examples": [
+    "查询本月经营总览",
+    "分析近 12 个月新增患者趋势",
+    "汇总本月患者跟进待办、完成和逾期情况",
+    "汇总本月工单状态和逾期处理情况"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "CRM_API_KEY",
+        "label": "CRM API Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "CRM API Key"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://agent.yunjingzhi.com/yunjingcrmsys/mcp",
+    "headers": {
+      "Authorization": "Bearer ${CRM_API_KEY}"
+    }
+  }
+}

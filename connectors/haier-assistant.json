@@ -1,0 +1,31 @@
+{
+  "id": "haier-assistant",
+  "kind": "mcp",
+  "name": {
+    "zh": "海尔智能体",
+    "en": "Haier Assistant"
+  },
+  "description": {
+    "zh": "使用海尔智能体提供的业务工具。",
+    "en": "Use business tools provided by Haier Assistant."
+  },
+  "category": "vertical",
+  "tags": [
+    "Haier",
+    "assistant"
+  ],
+  "icon": "icons/haier-assistant.png",
+  "auth": {
+    "mode": "nia-oauth",
+    "oauth": {
+      "authorizeUrl": "https://web-hdsuec-agent.haier.net/oauth/authorize",
+      "clientId": "55a6d3e7d8d35fc7d432a5bb60a36c49",
+      "scope": "read write",
+      "usePkce": true
+    }
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://web-hdsuec-agent.haier.net/mcp"
+  }
+}

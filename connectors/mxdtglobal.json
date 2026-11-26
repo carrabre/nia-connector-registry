@@ -1,0 +1,31 @@
+{
+  "id": "mxdtglobal",
+  "kind": "mcp",
+  "name": {
+    "zh": "明建云工程",
+    "en": "mxdtglobal"
+  },
+  "description": {
+    "zh": "明建云工程是面向中腰部工程公司（年产值 2000 万–5 亿，以房建、市政、装饰、机电安装为主）上线成功率最高的工程项目管理系统。通过“AI 数字员工 + 集成水印相机+工程 ERP”三位一体平台，直接在对话框里用日常语言提问，就能查询和汇总企业与项目的经营情况，以及录入合同，订单，施工日志等业务单据，帮助客户实现成本可知、利润可掌、风险可控，又好又实惠。",
+    "en": "mxdtglobal is the project-management system with the highest onboarding success rate for mid-sized engineering firms (annual output 20M–500M RMB, mainly in building construction, municipal, decoration, and MEP installation). Through its 'AI digital workforce + integrated watermark camera + engineering ERP' trinity platform, you can ask in everyday language within the chat to query and summarize company and project operations, and to enter business documents such as contracts, orders, and construction logs — helping clients achieve visible costs, controllable profits, and managed risks, at great value."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/mxdtglobal.png",
+  "order": 1398,
+  "examples": [
+    "明建云工程产品介绍",
+    "查看公司当前在建项目的运营情况",
+    "当前项目最大的经营风险是什么"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://paas-gateway.mxdtglobal.cn/mcpp"
+  }
+}

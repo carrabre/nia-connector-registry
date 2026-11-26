@@ -1,0 +1,32 @@
+{
+  "id": "qince",
+  "kind": "mcp",
+  "name": {
+    "zh": "勤策",
+    "en": "Airpalm"
+  },
+  "description": {
+    "zh": "勤策用赋能销售全流程，管好团队、客户和商品，让数据说话，帮企业智能决策提效。",
+    "en": "Airpalm optimizes the sales process across teams, customers, and products, turning data into actionable intelligence for faster, smarter business decisions."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/qince.svg",
+  "order": 1471,
+  "examples": [
+    "哪些商品库存低于安全库存了？",
+    "本月毛利和利润是多少？",
+    "现在还有多少欠款没收回来？",
+    "这个月业务员业绩排行"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.qince.com/mcp/message"
+  }
+}

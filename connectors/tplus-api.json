@@ -1,0 +1,32 @@
+{
+  "id": "tplus-api",
+  "kind": "mcp",
+  "name": {
+    "zh": "畅捷通T+",
+    "en": "Chanjet T+"
+  },
+  "description": {
+    "zh": "畅捷通 T+Cloud 自然语言操作入口：查询/管理销售订单、采购订单、库存单据、生产工单、财务凭证、报表及基础档案。",
+    "en": "Natural-language access to Chanjet T+Cloud: query and manage sales orders, purchase orders, inventory vouchers, production orders, financial documents, reports, and master data."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/tplus-api.png",
+  "order": 58,
+  "examples": [
+    "查询最近一周的销售订单",
+    "帮我查采购订单 PO-2026-0001 的明细",
+    "列出所有未审核的销售出库单",
+    "查询库存现存量"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcphub.chanapp.chanjet.com/151/mcp"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "renzheai-video",
+  "kind": "mcp",
+  "name": {
+    "zh": "仁者爱 AI 视频生成",
+    "en": "RenzheAI Video Production"
+  },
+  "description": {
+    "zh": "创建视频项目，编写剧本、安排素材、拆分分镜并生成视频。",
+    "en": "Create video projects, write scripts, plan assets, storyboard scenes and generate video."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/renzheai-video.png",
+  "order": 1135,
+  "examples": [
+    "把这段短故事整理为六个镜头",
+    "为产品教程创建项目并列出需准备的素材"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://api.renzheai.com/api/doubao/video/mcp"
+  }
+}

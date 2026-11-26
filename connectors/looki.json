@@ -1,0 +1,31 @@
+{
+  "id": "looki",
+  "kind": "mcp",
+  "name": {
+    "zh": "Looki",
+    "en": "Looki"
+  },
+  "description": {
+    "zh": "检索 Looki 保存的个人记忆，包括日常时刻、生活摘要、聊天记录与摘要、健康报告，以及日记、漫画和 vlog。",
+    "en": "Retrieve personal memories saved by Looki, including moments, life summaries, chat history and summaries, health reports, and journals such as diaries, comics, and vlogs."
+  },
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "streamable-http"
+  ],
+  "icon": "icons/looki.png",
+  "order": 1470,
+  "examples": [
+    "回顾我今天记录的时刻",
+    "总结我上周的生活",
+    "找出我保存的最新日记或 vlog"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://open.looki.tech/mcp"
+  }
+}

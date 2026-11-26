@@ -1,0 +1,30 @@
+{
+  "id": "ideaswork",
+  "kind": "mcp",
+  "name": {
+    "zh": "IdeasWork 心影",
+    "en": "IdeasWork"
+  },
+  "description": {
+    "zh": "查询心影平台的创作接口并组合图片和视频制作能力。",
+    "en": "Discover IdeasWork creative APIs and combine image and video production capabilities."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/ideaswork.png",
+  "order": 1128,
+  "examples": [
+    "查找可用于图片转视频的创作能力",
+    "为这段素材拟定一个从图片到成片的流程"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://www.blueaivideo.com/mcp"
+  }
+}

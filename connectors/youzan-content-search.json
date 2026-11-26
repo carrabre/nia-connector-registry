@@ -1,0 +1,31 @@
+{
+  "id": "youzan-content-search",
+  "kind": "mcp",
+  "name": {
+    "zh": "有赞生意专家",
+    "en": "Youzan Business Expert"
+  },
+  "description": {
+    "zh": "获客没思路，老客不回头？来有赞生意专家，找同行案例、学经营方法、看产品介绍与行业报告，为获客、复购和私域运营提供参考，资料附来源。",
+    "en": "Find ideas for attracting customers and growing repeat sales through Youzan cases, guides and reports, with source links."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/youzan-content-search.png",
+  "order": 31,
+  "examples": [
+    "我开了一家服装店，想做私域，有哪些同行案例可以借鉴？",
+    "烘焙店怎么让老客多回来几次？找些会员复购的案例和做法。",
+    "有赞有哪些适合门店做会员营销的功能？结合资料给我讲讲。"
+  ],
+  "auth": {
+    "mode": "none"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://www.youzan.com/_next/api/mcp"
+  }
+}

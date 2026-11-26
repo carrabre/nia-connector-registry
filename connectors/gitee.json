@@ -1,0 +1,43 @@
+{
+  "id": "gitee",
+  "kind": "mcp",
+  "name": {
+    "zh": "Gitee 码云",
+    "en": "Gitee"
+  },
+  "description": {
+    "zh": "查询和管理 Gitee 仓库、议题与拉取请求。",
+    "en": "Browse and manage Gitee repositories, issues and pull requests."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/gitee.png",
+  "order": 20,
+  "examples": [
+    "列出这个仓库中未解决的高优先级议题",
+    "汇总本周待评审的拉取请求"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "GITEE_ACCESS_TOKEN",
+        "label": "Personal access token",
+        "labelZh": "个人访问令牌",
+        "required": true,
+        "secret": true
+      }
+    ],
+    "docUrl": "https://help.gitee.com/ai-productivity/mcp-server"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://api.gitee.com/mcp",
+    "headers": {
+      "Authorization": "Bearer ${GITEE_ACCESS_TOKEN}"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "flomo",
+  "kind": "mcp",
+  "name": {
+    "zh": "flomo 浮墨笔记",
+    "en": "flomo"
+  },
+  "description": {
+    "zh": "用自然语言记录、搜索、整理和回顾你的 flomo 笔记。需要 flomo Max 或领航者会员。",
+    "en": "Capture, search and organize flomo memos in natural language. Requires flomo Max or Navi membership."
+  },
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "streamable-http"
+  ],
+  "icon": "icons/flomo.png",
+  "order": 24,
+  "examples": [
+    "帮我记一条 flomo：今天读完了《被讨厌的勇气》，课题分离这个概念很有启发 #读书",
+    "搜索我最近一个月关于产品设计的笔记，帮我总结要点",
+    "看看我的标签结构，有哪些可以合并整理的",
+    "把今天的每日回顾笔记读给我，挑一条展开聊聊"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://flomoapp.com/mcp"
+  }
+}

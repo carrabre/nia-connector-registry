@@ -1,0 +1,32 @@
+{
+  "id": "estate-ops-prod",
+  "kind": "mcp",
+  "name": {
+    "zh": "ERP运维服务与客户经营管理",
+    "en": "Estate Operations"
+  },
+  "description": {
+    "zh": "查询和办理ERP运维与客户经营管理中的客户、工单、商机、合同、应收、回款、跟进和报表业务。",
+    "en": "Query and handle customers, tickets, opportunities, contracts, receivables, payments, follow-ups, and reports in estate operations management."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/estate-ops-prod.svg",
+  "order": 1547,
+  "examples": [
+    "查询信息基石公司本月回款、或应收编号 YS202604022 的回款状态",
+    "查询某某公司的应收计划并列出客户、款项、金额和状态",
+    "预览一笔回款录入，确认后再执行",
+    "生成客户台账报表，先预览，确认后生成 Excel"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://st.sxmysoft.cn:99/api/v1/agent/mcp"
+  }
+}

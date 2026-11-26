@@ -1,0 +1,48 @@
+{
+  "id": "shunshun-attraction",
+  "kind": "mcp",
+  "name": {
+    "zh": "景点数据",
+    "en": "Attraction Data"
+  },
+  "description": {
+    "zh": "查询全球景点数据：对话中说明国家和城市即可检索景点名称、地址、经纬度、开放日与游玩时长，用于行程规划。",
+    "en": "Query worldwide attractions by country or city: names, addresses, coordinates, opening days and visit duration for itinerary planning."
+  },
+  "category": "travel-map",
+  "tags": [
+    "travel-map",
+    "stdio"
+  ],
+  "icon": "icons/shunshun-attraction.svg",
+  "order": 1629,
+  "examples": [
+    "查一下巴黎有哪些景点",
+    "按路线顺序列出法国尼斯的景点清单",
+    "东京周日开放的景点有哪些"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "SSLQAPITOKEN",
+        "label": "API Token",
+        "required": true,
+        "secret": true,
+        "labelZh": "接口 Token"
+      }
+    ],
+    "docUrl": "https://www.shunshunlyuqian.com"
+  },
+  "mcp": {
+    "transport": "stdio",
+    "command": "npx",
+    "args": [
+      "-y",
+      "shunshun-attraction-mcp@1.2.2"
+    ],
+    "env": {
+      "SSLQAPITOKEN": "${SSLQAPITOKEN}"
+    }
+  }
+}

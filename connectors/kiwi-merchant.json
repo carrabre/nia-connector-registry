@@ -1,0 +1,32 @@
+{
+  "id": "kiwi-merchant",
+  "kind": "mcp",
+  "name": {
+    "zh": "Kiwi 商家运营",
+    "en": "Kiwi Merchant Operations"
+  },
+  "description": {
+    "zh": "连接 Kiwi 商家目录，查看开通、名片发布、心跳在线状态与商品名额，起草公开资料、获取门户确认入口、查询与撤回资料，并查看匿名关注数及浏览量；采购专家可按商品词发现已发布商家。实际发布需商家在目录门户确认；不连接商家自有实例，不处理商品库存或实时询价。",
+    "en": "Connect to the Kiwi merchant catalog to check onboarding, listing publication, heartbeat presence and product quota; draft, review and withdraw public profiles; and view aggregate follower and page-view counts. Merchants must confirm publication in the catalog portal. This connector does not access merchant instances, inventory or live inquiries."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/kiwi-merchant.svg",
+  "order": 1289,
+  "examples": [
+    "我是新商家，怎么把商品发布到 Kiwi 目录让采购专家搜到？",
+    "帮我起草一条公开资料草稿，我要先在门户确认再发布",
+    "我的资料现在是什么状态？有没有被撤回？",
+    "我的服务上线了吗？心跳和商品名额是什么状态？"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://merchant.kiwi.harrylabsj.com/mcp"
+  }
+}

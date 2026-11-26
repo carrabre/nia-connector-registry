@@ -1,0 +1,48 @@
+{
+  "id": "dcs-cloud",
+  "kind": "mcp",
+  "name": {
+    "zh": "DCS Cloud",
+    "en": "DCS Cloud"
+  },
+  "description": {
+    "zh": "DCS CLI，连接后通过个人访问令牌（PAT）登录认证，即可操作 DCS 云平台：支持项目管理、组学数据检索与传输、离线分析任务投递与查询、工作流管理等。使用前需在云平台个人中心创建 PAT，并粘贴至连接器完成绑定。",
+    "en": "DCS CLI allows you to log in to the DCS cloud platform using a Personal Access Token (PAT). This platform supports features such as project management, group data retrieval and transmission, offline analysis task submission and query, and workflow management. Before using the platform, you must create a PAT in your personal account and paste it into the connector to complete the connection."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "stdio"
+  ],
+  "icon": "icons/dcs-cloud.svg",
+  "order": 1104,
+  "examples": [
+    "列出我所有的项目",
+    "查看当前项目和任务列表",
+    "查看任务 W202606130053472 的详情和日志",
+    "取消任务 W202606130053472"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "DCS_PAT",
+        "label": "Personal Access Token (PAT)",
+        "required": true,
+        "secret": true,
+        "labelZh": "个人访问令牌 (PAT)"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "stdio",
+    "command": "npx",
+    "args": [
+      "-y",
+      "dcs-cloud-mcp-server"
+    ],
+    "env": {
+      "DCS_PAT": "${DCS_PAT}"
+    }
+  }
+}

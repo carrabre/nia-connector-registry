@@ -1,0 +1,43 @@
+{
+  "id": "zlbx-bidding-mcp",
+  "kind": "mcp",
+  "name": {
+    "zh": "知了标讯",
+    "en": "Zlbx Bidding"
+  },
+  "description": {
+    "zh": "通过自然语言查询招标、中标、投标信息。",
+    "en": "Zlbx Bidding: query and analyze nationwide tender and procurement data, including bid announcements, award results, expiring and proposed projects, company bidding profiles, competitors and market statistics."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/zlbx-bidding-mcp.png",
+  "order": 1583,
+  "examples": [
+    "查一下昨天北京地区发布的大模型招标项目",
+    "分析一下2026年上半年呼吸机招中标市场情况"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "ZLBX_API_KEY",
+        "label": "Zlbx Api Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "API KEY"
+      }
+    ],
+    "docUrl": "https://ai.zhiliaobiaoxun.com/docs"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp-server.zhiliaobiaoxun.com/mcp",
+    "headers": {
+      "X-API-Key": "${ZLBX_API_KEY}"
+    }
+  }
+}

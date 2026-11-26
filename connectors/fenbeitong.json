@@ -1,0 +1,30 @@
+{
+  "id": "fenbeitong",
+  "kind": "mcp",
+  "name": {
+    "zh": "分贝通",
+    "en": "Fenbeitong"
+  },
+  "description": {
+    "zh": "查询商旅选项、订单和消费规则，整理发票与报销事项。",
+    "en": "Look up travel options, orders and spending rules, and organize receipts and expenses."
+  },
+  "category": "travel-map",
+  "tags": [
+    "travel-map",
+    "streamable-http"
+  ],
+  "icon": "icons/fenbeitong.png",
+  "order": 54,
+  "examples": [
+    "按公司差旅标准筛选五一前后的上海酒店",
+    "列出还未归集发票的差旅订单"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.fenbeitong.com/mcp/source/doubao"
+  }
+}

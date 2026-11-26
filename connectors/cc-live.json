@@ -1,0 +1,31 @@
+{
+  "id": "cc-live",
+  "kind": "mcp",
+  "name": {
+    "zh": "CC 直播助手",
+    "en": "CC Live Assistant"
+  },
+  "description": {
+    "zh": "使用 CC 直播平台的直播运营工具。",
+    "en": "Use live-stream operations tools from CC Live."
+  },
+  "category": "vertical",
+  "tags": [
+    "live-streaming",
+    "video"
+  ],
+  "icon": "icons/cc-live.png",
+  "auth": {
+    "mode": "nia-oauth",
+    "oauth": {
+      "authorizeUrl": "https://mcp.bokecc.com/authorize",
+      "clientId": "hd-IQPiu6OA9fxDOUa2",
+      "scope": "mcp:read",
+      "usePkce": true
+    }
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.bokecc.com/mcp"
+  }
+}

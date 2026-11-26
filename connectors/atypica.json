@@ -1,0 +1,31 @@
+{
+  "id": "atypica",
+  "kind": "mcp",
+  "name": {
+    "zh": "Atypica 用户研究",
+    "en": "Atypica User Research"
+  },
+  "description": {
+    "zh": "用 AI 做用户研究：让 AI 模拟的消费者讨论、接受访谈，用 AI 访谈真人，快速做桌面研究，最后给出可追溯来源的研究报告。",
+    "en": "User research with AI: run discussions and interviews with AI-simulated consumers, interview real people with an AI interviewer, and do quick desk research, then get reports you can trace back to sources."
+  },
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "streamable-http"
+  ],
+  "icon": "icons/atypica.png",
+  "order": 1518,
+  "examples": [
+    "研究年轻人为什么买无糖咖啡",
+    "给我们的新产品做一轮 20 人的用户访谈",
+    "继续我上次的研究，看看进度和报告"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://atypica.ai/mcp"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "expmgr-saas-ai-mcp",
+  "kind": "mcp",
+  "name": {
+    "zh": "百递云·企业快递管理",
+    "en": "Kuaidi100 Enterprise Express Management"
+  },
+  "description": {
+    "zh": "查询企业运单并使用快递管理工具。",
+    "en": "Look up business shipments and use express delivery management tools."
+  },
+  "category": "vertical",
+  "tags": [
+    "shipping",
+    "logistics"
+  ],
+  "icon": "icons/kuaidi100.svg",
+  "auth": {
+    "mode": "nia-oauth",
+    "oauth": {
+      "authorizeUrl": "https://e.kuaidi100.com/new/oauth/authorize",
+      "clientId": "mcp-8f7e7ec5b086460994e5b024703cc19d",
+      "scope": "openid mcp ai.tool",
+      "usePkce": true
+    }
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://e.kuaidi100.com/mcp/streamable"
+  }
+}

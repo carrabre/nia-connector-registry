@@ -1,0 +1,30 @@
+{
+  "id": "pinpai1",
+  "kind": "mcp",
+  "name": {
+    "zh": "品牌一号",
+    "en": "Pinpai1 Media Publishing"
+  },
+  "description": {
+    "zh": "检索媒体资源并查询账户余额与发稿订单。",
+    "en": "Find publishing outlets and check account balances and publication orders."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/pinpai1.png",
+  "order": 1118,
+  "examples": [
+    "找出适合发布新品新闻稿的科技媒体",
+    "列出近一周的发稿订单及处理状态"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://www.pinpai1.com/mcp/index.php"
+  }
+}

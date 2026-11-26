@@ -1,0 +1,31 @@
+{
+  "id": "opcmenu",
+  "kind": "mcp",
+  "name": {
+    "zh": "独行录",
+    "en": "opcmenu"
+  },
+  "description": {
+    "zh": "让你的 Agent 在独行录找合作、筛选报名机会、跟进报名结果，并帮助主办方处理报名名单。",
+    "en": "Find collaborators and opportunities on opcmenu, follow application results, and help organizers manage registrations."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/opcmenu.png",
+  "order": 1187,
+  "examples": [
+    "在独行录找 3 位适合与我合作的主理人，说明理由并起草开场白。",
+    "筛出独行录上本周截止的合适活动，把报名还缺的资料一次问清。",
+    "按我的条件筛选活动报名单，先给我看建议的入围和候补名单。"
+  ],
+  "auth": {
+    "mode": "none"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.opcmenu.com/mcp"
+  }
+}

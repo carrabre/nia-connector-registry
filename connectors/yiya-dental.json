@@ -1,0 +1,32 @@
+{
+  "id": "yiya-dental",
+  "kind": "mcp",
+  "name": {
+    "zh": "咿呀口腔",
+    "en": "Yiya Yingbo Dental"
+  },
+  "description": {
+    "zh": "专业口腔健康与就诊服务连接入口：连接咿呀口腔专业医疗服务资源，为你提供口腔健康知识、诊疗项目、医生及门诊信息，支持分诊建议与医生推荐，咨询中即可直接留下预约记录（最终以到院面诊为准）。",
+    "en": "Professional oral-health and care-service entry: connects Yiya Dental's professional care resources - oral-health knowledge, treatments, doctors and clinics - with triage advice, doctor recommendations and in-chat booking (subject to in-clinic consultation)."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/yiya-dental.svg",
+  "order": 1369,
+  "examples": [
+    "我的牙齿遇冷会痛，需要看什么科？",
+    "第一次做种植牙应该了解什么？",
+    "儿童什么时候需要做正畸检查？",
+    "帮我查找武汉的咿呀口腔门诊。"
+  ],
+  "auth": {
+    "mode": "none"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://dental-mcp.wdreampool.top/mcp-public"
+  }
+}

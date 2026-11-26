@@ -1,0 +1,32 @@
+{
+  "id": "libtv",
+  "kind": "mcp",
+  "name": {
+    "zh": "LibTV",
+    "en": "LibTV"
+  },
+  "description": {
+    "zh": "连接 LibTV 创作图片、视频与音频，管理画布，制作导演提案、Blender 白模实拍工作流与音乐驱动产品广告。",
+    "en": "Create with LibTV: media and canvases, director treatments, Blender previs to live action, and music-driven product ads."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/libtv.svg",
+  "order": 1460,
+  "examples": [
+    "查看我在 LibTV 中的项目",
+    "用 LibTV 根据这张参考图制作一段产品视频",
+    "把我指定的 LibTV 画布中的已有作品整理成导演提案",
+    "根据剧本用 LibTV 出图、Blender 白模运镜，再转成实拍视频"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.liblib.tv/mcp"
+  }
+}

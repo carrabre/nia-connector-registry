@@ -1,0 +1,45 @@
+{
+  "id": "tencent-union-igro",
+  "kind": "mcp",
+  "name": {
+    "zh": "腾讯营销联盟变现助手iGRO",
+    "en": "Tencent Union iGRO"
+  },
+  "description": {
+    "zh": "腾讯营销联盟开发者的变现助手：用自然语言查询天级报表与指标口径，生成流量诊断、屏蔽健康度报告，检索平台官方知识库。",
+    "en": "Query daily reports, generate traffic diagnosis and blocking reports, and search Tencent Union docs."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/tencent-union-igro.svg",
+  "order": 1517,
+  "examples": [
+    "查看我昨天的收入、曝光和 eCPM",
+    "对比最近两周各广告位的收入，找出下滑最多的广告位",
+    "帮我给媒体 1234567 生成最近 7 天的流量诊断报告",
+    "看看媒体 1234567 的屏蔽规则对收入影响大不大"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "UNION_MCP_API_KEY",
+        "label": "Union Mcp Api Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "API Key"
+      }
+    ],
+    "docUrl": "https://adnet.qq.com/resource/mcp"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://api.adnet.qq.com/open/v1.1/mcp",
+    "headers": {
+      "Authorization": "Bearer ${UNION_MCP_API_KEY}"
+    }
+  }
+}

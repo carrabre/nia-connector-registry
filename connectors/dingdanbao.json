@@ -1,0 +1,32 @@
+{
+  "id": "dingdanbao",
+  "kind": "mcp",
+  "name": {
+    "zh": "订单豹",
+    "en": "DingDanBao"
+  },
+  "description": {
+    "zh": "为商家提供订单管理、进销存、分拣发货、采购、客户运营管理、业务员管理及线上小程序商城一体化解决方案",
+    "en": "An integrated solution for merchants covering order management, inventory, picking and shipping, purchasing, customer operations, sales-rep management, and an online mini-program store."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/dingdanbao.png",
+  "order": 1233,
+  "examples": [
+    "这个月的营收、成本和毛利分别是多少，我的业绩怎么样",
+    "安井肉丸和牛肉卷还剩多少库存，哪些需要采购补货",
+    "分析一下张销售的业绩，以及王老板的客户情况",
+    "本月安井肉丸、牛肉卷、巴沙鱼销量怎么样，张销售卖得怎样"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://wbmcp.shansugou.com/mcp"
+  }
+}

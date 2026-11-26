@@ -1,0 +1,32 @@
+{
+  "id": "21cnjy-edu-resource",
+  "kind": "mcp",
+  "name": {
+    "zh": "21世纪教育网资源",
+    "en": "21CNJY Education Resources"
+  },
+  "description": {
+    "zh": "检索并获取 21世纪教育网 的 K12 教学资源（课件、教案、试卷、素材），支持查看预览图、页数与压缩包内文件构成，可将资源下载到对话中使用。下载需校网通（学校机构）账号。",
+    "en": "Search K12 teaching resources (slides, lesson plans, exams, materials) on 21cnjy.com, preview pages and archive contents, and download resources into the conversation. Downloading requires an institutional (XiaoWangTong) subscription."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/21cnjy-edu-resource.png",
+  "order": 1580,
+  "examples": [
+    "帮我找一份八年级上册语文《背影》的课件",
+    "搜一下《岳阳楼记》的练习题，要 Word 版",
+    "把搜索结果里的第 3 个资源下载到工作区",
+    "这个课件一共有多少页？压缩包里都有什么文件？"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.21cnjy.com/mcp"
+  }
+}

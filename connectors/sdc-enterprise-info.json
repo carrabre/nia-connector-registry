@@ -1,0 +1,44 @@
+{
+  "id": "sdc-enterprise-info",
+  "kind": "mcp",
+  "name": {
+    "zh": "企业信息查询（山东征信）",
+    "en": "Enterprise Info Query(Shandong Credit Co)"
+  },
+  "description": {
+    "zh": "查询和核实企业工商登记信息。支持股东结构、股权穿透、实际控制人、受益所有人、主要人员、分支机构、变更与年报查询，用自然语言完成企业身份核验与尽职调查。",
+    "en": "Query and verify enterprise registration information. Supports shareholder structure, equity penetration, actual controllers, beneficial owners, key personnel, branches, change records and annual reports for corporate identity verification and due diligence."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/sdc-enterprise-info.png",
+  "order": 1326,
+  "examples": [
+    "帮我查下蓝箭航天空间科技股份有限公司的股东结构和实际控制人",
+    "查一下潍柴动力股份有限公司的注册资本、成立时间和经营状态",
+    "帮我做一下山东黄金矿业股份有限公司的企业背调，包括基本信息、主要人员和分支机构"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "LITEMCP_API_KEY",
+        "label": "API Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "apiKey"
+      }
+    ],
+    "docUrl": "https://tokensd.com.cn"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://tokensd.com.cn/litemcp/t/ucloud/mcp",
+    "headers": {
+      "Authorization": "Bearer ${LITEMCP_API_KEY}"
+    }
+  }
+}

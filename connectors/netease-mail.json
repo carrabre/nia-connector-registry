@@ -1,0 +1,55 @@
+{
+  "id": "netease-mail",
+  "kind": "mcp",
+  "name": {
+    "zh": "网易邮箱",
+    "en": "NetEase Mail"
+  },
+  "description": {
+    "zh": "使用公开的第三方 MCP 客户端，通过 IMAP 和 SMTP 查询、发送网易邮件并处理附件。",
+    "en": "Use a public third-party MCP client to find and send NetEase mail and handle attachments via IMAP and SMTP."
+  },
+  "category": "office",
+  "tags": [
+    "office",
+    "stdio"
+  ],
+  "icon": "icons/netease-mail.png",
+  "order": 28,
+  "examples": [
+    "列出本周来自项目组的邮件并总结要点",
+    "从上一封对账邮件中列出附件和文件名"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "EMAIL_USER",
+        "label": "Email address",
+        "labelZh": "邮箱地址",
+        "required": true,
+        "secret": false
+      },
+      {
+        "key": "EMAIL_PASSWORD",
+        "label": "Mail client authorization code",
+        "labelZh": "邮箱客户端授权码",
+        "required": true,
+        "secret": true
+      }
+    ],
+    "docUrl": "https://github.com/batsama/email-mcp-pro"
+  },
+  "mcp": {
+    "transport": "stdio",
+    "command": "npx",
+    "args": [
+      "-y",
+      "email-mcp-pro@1.0.2"
+    ],
+    "env": {
+      "EMAIL_USER": "${EMAIL_USER}",
+      "EMAIL_PASSWORD": "${EMAIL_PASSWORD}"
+    }
+  }
+}

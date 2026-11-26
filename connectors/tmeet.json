@@ -1,0 +1,34 @@
+{
+  "id": "tmeet",
+  "kind": "cli",
+  "name": {
+    "zh": "腾讯会议",
+    "en": "Tencent Meeting"
+  },
+  "description": {
+    "zh": "通过命令行创建、查询和管理腾讯会议。支持快速发起会议、查看日程安排、管理参会人员。",
+    "en": "Create, query, and manage Tencent Meeting sessions via CLI."
+  },
+  "category": "office",
+  "tags": [
+    "office",
+    "command-line"
+  ],
+  "icon": "icons/tmeet.svg",
+  "order": 5,
+  "examples": [
+    "帮我创建一个明天下午 3 点的会议，主题是周报评审，时长 1 小时",
+    "查看我今天的所有会议安排",
+    "取消明天的周报评审会议"
+  ],
+  "auth": {
+    "mode": "cli-auth"
+  },
+  "cli": {
+    "binary": "tmeet",
+    "install": "npm install -g @tencentcloud/tmeet",
+    "versionCommand": "tmeet --version",
+    "authCommand": "tmeet auth login --no-browser",
+    "checkCommand": "tmeet auth status"
+  }
+}

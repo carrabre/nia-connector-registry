@@ -1,0 +1,43 @@
+{
+  "id": "wenjuan",
+  "kind": "mcp",
+  "name": {
+    "zh": "问卷网",
+    "en": "Wenjuan"
+  },
+  "description": {
+    "zh": "创建与管理问卷并查询回收数据。",
+    "en": "Create and manage surveys and inspect collected responses."
+  },
+  "category": "office",
+  "tags": [
+    "office",
+    "streamable-http"
+  ],
+  "icon": "icons/wenjuan.png",
+  "order": 64,
+  "examples": [
+    "根据这份提纲创建活动反馈问卷",
+    "汇总本周各问卷的答卷数量"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "WENJUAN_API_KEY",
+        "label": "API Key",
+        "labelZh": "API 密钥",
+        "required": true,
+        "secret": true
+      }
+    ],
+    "docUrl": "https://www.wenjuan.com/mcp/"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.wenjuan.com",
+    "headers": {
+      "API-Key": "${WENJUAN_API_KEY}"
+    }
+  }
+}

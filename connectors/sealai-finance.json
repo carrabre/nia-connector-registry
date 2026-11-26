@@ -1,0 +1,31 @@
+{
+  "id": "sealai-finance",
+  "kind": "mcp",
+  "name": {
+    "zh": "合思 财务审核",
+    "en": "Hose Finance"
+  },
+  "description": {
+    "zh": "连接合思财务能力，支持报销办理、发票验真、境外小票识别、费用审核与单据接入。",
+    "en": "Connect to Hose Finance for reimbursement, invoice verification, overseas receipt inspection, expense audits, and document intake."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/sealai-finance.png",
+  "order": 1447,
+  "examples": [
+    "帮我把这些发票报销",
+    "帮我查询单据号 XXX 的审核状态",
+    "帮我查询差旅的交通、住宿标准"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://sealai.cc/api/mcp/finance/audit"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "gouchuang-door-window",
+  "kind": "mcp",
+  "name": {
+    "zh": "门窗咨询助手—构窗AI",
+    "en": "Door & Window Consultant - GouChuang AI"
+  },
+  "description": {
+    "zh": "查门窗产品、看真实价格参考、匹配本地安装商家，还能解答断桥铝、玻璃、安装验收等专业问题。数据来自「构窗AI」平台真实产品库与行业知识库。",
+    "en": "Look up real door and window products, price references, and local installation merchants, plus professional answers on materials, glazing and installation. Data comes from the Gouchuang AI platform's real product catalog and knowledge base."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/gouchuang-door-window.svg",
+  "order": 1456,
+  "examples": [
+    "帮我看看 1000 块一平的断桥铝平开窗有哪些款",
+    "昆明有没有做门窗安装的商家，要能装断桥铝的",
+    "断桥铝和普通铝合金到底差在哪，值得多花钱吗",
+    "门窗报价里哪些地方容易被重复收费"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://api.render-on.com/mcp"
+  }
+}

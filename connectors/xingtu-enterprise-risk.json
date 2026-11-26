@@ -1,0 +1,29 @@
+{
+  "id": "xingtu-enterprise-risk",
+  "kind": "mcp",
+  "name": {
+    "zh": "天创信用星图MCP",
+    "en": "Tianchuang Credit StarGraph MCP"
+  },
+  "description": {
+    "zh": "识别企业所属行业，查询企业关系、股东和持股链。",
+    "en": "Identify industries and look up company relationships, shareholders, and ownership chains."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "sse"
+  ],
+  "examples": [
+    "查询这家企业所属的行业和主要股东。",
+    "梳理这家企业的持股链，区分直接股东和通过其他公司间接持股的主体。"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "sse",
+    "url": "https://claw-mcp.tcredit.com/mcp/sse"
+  },
+  "order": 5000
+}

@@ -1,0 +1,30 @@
+{
+  "id": "neowow",
+  "kind": "mcp",
+  "name": {
+    "zh": "Neowow 创作画布",
+    "en": "Neowow Creative Canvas"
+  },
+  "description": {
+    "zh": "管理画布项目与节点，提交媒体生成任务并查询进度。",
+    "en": "Manage canvas projects and nodes, submit media generation jobs and track progress."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/neowow.png",
+  "order": 1131,
+  "examples": [
+    "创建一个新品宣传画布并添加三个创意节点",
+    "列出这个画布里未完成的生成任务"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://neowow.cn/agent/mcp"
+  }
+}

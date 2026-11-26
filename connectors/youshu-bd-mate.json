@@ -1,0 +1,32 @@
+{
+  "id": "youshu-bd-mate",
+  "kind": "mcp",
+  "name": {
+    "zh": "智客AI · 对公(To B)营销助手",
+    "en": "YouShu BD Mate"
+  },
+  "description": {
+    "zh": "对公营销助手是基于企业全维数据构建的对公营销智能助手，提供从生成访前一页纸、访前客情报告、产品找客、关键人画像、营销话术及按企荐品的完整展业闭环能力。",
+    "en": "The BD Mate is an intelligent corporate marketing assistant built on full-dimensional enterprise data, delivering a complete business development closed-loop from pre-visit one-pagers and customer intelligence reports to product-based customer acquisition, key-person profiling, sales scripts, and enterprise-based product recommendations."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/youshu-bd-mate.svg",
+  "order": 1071,
+  "examples": [
+    "帮我出一份深度求索的访前客情报告",
+    "下周要拜访云深处科技，帮我生成一份访前一页纸",
+    "准备给游戏科学打电话外呼，帮我出一套营销话术",
+    "分析一下群核科技所在空间智能赛道的竞争格局"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://open.yscredit.com/ys-mcp/report"
+  }
+}

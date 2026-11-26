@@ -1,0 +1,48 @@
+{
+  "id": "mongodb",
+  "kind": "mcp",
+  "name": {
+    "zh": "MongoDB",
+    "en": "MongoDB"
+  },
+  "description": {
+    "zh": "以只读模式浏览 MongoDB 数据库和集合、检查索引并执行查询。",
+    "en": "Browse MongoDB databases and collections, inspect indexes and run queries in read-only mode."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "stdio"
+  ],
+  "icon": "icons/mongodb.png",
+  "order": 26,
+  "examples": [
+    "列出数据库里各集合的索引",
+    "按状态统计订单集合中的文档数量"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "MDB_MCP_CONNECTION_STRING",
+        "label": "MongoDB connection string",
+        "labelZh": "MongoDB 连接字符串",
+        "required": true,
+        "secret": true
+      }
+    ],
+    "docUrl": "https://github.com/mongodb-js/mongodb-mcp-server"
+  },
+  "mcp": {
+    "transport": "stdio",
+    "command": "npx",
+    "args": [
+      "-y",
+      "mongodb-mcp-server@1.14.0",
+      "--readOnly"
+    ],
+    "env": {
+      "MDB_MCP_CONNECTION_STRING": "${MDB_MCP_CONNECTION_STRING}"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "contractkit-template",
+  "kind": "mcp",
+  "name": {
+    "zh": "法天使合同库",
+    "en": "Fatianshi Contract Templates"
+  },
+  "description": {
+    "zh": "通过自然语言搜索合同模板，勾选条款、填写变量，并生成可下载的 Word/PDF 合同文件。",
+    "en": "Search contract templates, customize clauses and variables, then generate downloadable Word/PDF files."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/contractkit-template.png",
+  "order": 1423,
+  "examples": [
+    "用法天使合同库生成一份劳动合同，试用期2个月，80%薪资，需竞业限制条款",
+    "从法天使合同库帮我找一份采购合同模板并生成 Word",
+    "根据买卖合同模板起草一份甲方向乙方采购办公设备的合同"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.fatianshi.cn/v1/template"
+  }
+}

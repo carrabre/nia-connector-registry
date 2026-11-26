@@ -1,0 +1,30 @@
+{
+  "id": "qfei-contract",
+  "kind": "mcp",
+  "name": {
+    "zh": "智书 AI 合同",
+    "en": "Qfei Contract AI"
+  },
+  "description": {
+    "zh": "查询合同正文与协商记录，并用模板创建合同草稿。",
+    "en": "Search agreement text and negotiation records and prepare drafts from templates."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/qfei-contract.png",
+  "order": 1140,
+  "examples": [
+    "汇总上个月签订的采购合同",
+    "从现有模板创建一份服务合同草稿"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.qfei.cn/mcp-servers/tool-search/"
+  }
+}

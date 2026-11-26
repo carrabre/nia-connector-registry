@@ -1,0 +1,34 @@
+{
+  "id": "moneypal-mcp",
+  "kind": "mcp",
+  "name": {
+    "zh": "恰恰账本",
+    "en": "MoneyPal"
+  },
+  "description": {
+    "zh": "用于查询本地账本的流水、余额和收支，整理交易并在预览确认后记账，以及维护账户、引导首次使用和处理连接问题。",
+    "en": "Import statements in one click, automatically categorize income and expenses, reconcile balances, and make everyday bookkeeping effortless."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "stdio"
+  ],
+  "icon": "icons/moneypal-mcp.png",
+  "order": 1536,
+  "examples": [
+    "查询本月支出，并按账户汇总",
+    "帮我整理今天的午餐支出，先预览再确认记账"
+  ],
+  "auth": {
+    "mode": "none"
+  },
+  "mcp": {
+    "transport": "stdio",
+    "command": "npx",
+    "args": [
+      "--yes",
+      "mcp-moneypal@1.0.0-rc.16"
+    ]
+  }
+}

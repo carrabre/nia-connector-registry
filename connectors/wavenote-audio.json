@@ -1,0 +1,32 @@
+{
+  "id": "wavenote-audio",
+  "kind": "mcp",
+  "name": {
+    "zh": "WaveNote",
+    "en": "WaveNote"
+  },
+  "description": {
+    "zh": "读取 WaveNote 录音、转写及总结内容，并为指定录音发起转写和总结任务。",
+    "en": "Access your WaveNote recordings, transcriptions, and summaries, and start transcription tasks."
+  },
+  "category": "office",
+  "tags": [
+    "office",
+    "streamable-http"
+  ],
+  "icon": "icons/wavenote-audio.svg",
+  "order": 1223,
+  "examples": [
+    "查看我最近的录音列表",
+    "获取录音 2091 的转写内容",
+    "获取录音 2091 的总结内容",
+    "为录音 2091 重新发起转写"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.wavenote.cn/mcp/audio/"
+  }
+}

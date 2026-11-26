@@ -1,0 +1,30 @@
+{
+  "id": "icolor-refresh",
+  "kind": "mcp",
+  "name": {
+    "zh": "刷新到家",
+    "en": "iColor Home Refresh"
+  },
+  "description": {
+    "zh": "查询门店及服务项目，并预约上门检测。",
+    "en": "Find service locations and available home services, and schedule inspections."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/icolor-refresh.png",
+  "order": 1147,
+  "examples": [
+    "查询我所在区可提供墙面翻新的门店",
+    "查看上门检测的可选时间"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp-shuaxindaojia.icolor.com.cn/mcp"
+  }
+}

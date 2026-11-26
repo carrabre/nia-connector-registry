@@ -1,0 +1,30 @@
+{
+  "id": "newface",
+  "kind": "mcp",
+  "name": {
+    "zh": "NewFace",
+    "en": "NewFace"
+  },
+  "description": {
+    "zh": "生成营销视频、复用商品素材并在画布中继续编辑。",
+    "en": "Generate marketing videos, reuse product assets and refine results on a canvas."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/newface.png",
+  "order": 1149,
+  "examples": [
+    "用现有素材为新商品拟三种广告视频创意",
+    "根据参考片制定一版可编辑的短视频方案"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.newface.ai/mcp"
+  }
+}

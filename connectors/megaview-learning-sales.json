@@ -1,0 +1,29 @@
+{
+  "id": "megaview-learning-sales",
+  "kind": "mcp",
+  "name": {
+    "zh": "深维智讯学习与销售训练",
+    "en": "Megaview Learning & Sales Training"
+  },
+  "description": {
+    "zh": "用学习资料生成复习闪卡，或通过场景模拟练习销售对话。",
+    "en": "Generate review flashcards from learning materials or practice sales conversations through role-play."
+  },
+  "category": "office",
+  "tags": [
+    "office",
+    "streamable-http"
+  ],
+  "examples": [
+    "把这份产品培训资料整理成十张复习闪卡。",
+    "模拟一次销售练习：你扮演担心交付周期的客户，和我练习需求沟通。"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.omnimay.com/coach/mcp"
+  },
+  "order": 5000
+}

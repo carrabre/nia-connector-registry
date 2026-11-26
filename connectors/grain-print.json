@@ -1,0 +1,55 @@
+{
+  "id": "grain-print",
+  "kind": "mcp",
+  "name": {
+    "zh": "精彩接单打印",
+    "en": "Grain Print"
+  },
+  "description": {
+    "zh": "连接 GrainPrint 配送打印终端，通过自然语言查询今日待打印配送单、预览并一键打印。",
+    "en": "Connect your GrainPrint delivery terminal and query or print today's pending delivery orders via natural language."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "stdio"
+  ],
+  "icon": "icons/grain-print.svg",
+  "order": 1291,
+  "examples": [
+    "打印今天所有待打印的配送单",
+    "帮我把 XX 客户的配送单打出来",
+    "先预览一下 3 号部门今天的单子"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "GRAIN_TOKEN",
+        "label": "Connector Credential",
+        "required": true,
+        "secret": true,
+        "labelZh": "连接器凭证"
+      },
+      {
+        "key": "GRAIN_API_BASE",
+        "label": "API Base URL",
+        "required": true,
+        "secret": false,
+        "labelZh": "API 基础地址"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "stdio",
+    "command": "npx",
+    "args": [
+      "-y",
+      "grain-print-mcp@1.0.1"
+    ],
+    "env": {
+      "GRAIN_TOKEN": "${GRAIN_TOKEN}",
+      "GRAIN_API_URL": "${GRAIN_API_BASE}"
+    }
+  }
+}

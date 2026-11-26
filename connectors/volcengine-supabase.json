@@ -1,0 +1,30 @@
+{
+  "id": "volcengine-supabase",
+  "kind": "mcp",
+  "name": {
+    "zh": "火山引擎 Supabase",
+    "en": "Volcengine Supabase"
+  },
+  "description": {
+    "zh": "管理 Supabase 项目、数据库、认证、对象存储和边缘函数。",
+    "en": "Manage Supabase projects, databases, authentication, storage and edge functions."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/volcengine-supabase.png",
+  "order": 61,
+  "examples": [
+    "列出工作区里的 Supabase 项目及其分支",
+    "检查项目里的数据库表和存储桶配置"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.supabase.volces.com/mcp"
+  }
+}

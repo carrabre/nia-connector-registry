@@ -1,0 +1,45 @@
+{
+  "id": "patentg-hanyuu",
+  "kind": "mcp",
+  "name": {
+    "zh": "瀚與",
+    "en": "Hanyuu"
+  },
+  "description": {
+    "zh": "查询中国专利的应缴费用与缴费期限、费减备案资格、著录项目、无效宣告与复审决定，按申请人查询专利清单，下载说明书全文 PDF（短时效签名链接），并查询企业工商信息。",
+    "en": "Look up Chinese patent fees payable and due dates, fee-reduction eligibility, bibliographic data, invalidation and reexamination decisions, patent lists by applicant, and company registration details; download specification PDFs via short-lived signed links."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/patentg-hanyuu.svg",
+  "order": 1415,
+  "examples": [
+    "这件专利还要交多少钱，什么时候到期？",
+    "帮我查一下 2025116396651 这件专利是什么、谁申请的",
+    "腾讯科技（深圳）有限公司今年能享受专利费减吗？",
+    "这件专利被无效过吗？无效结果是什么？"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "PATENTG_ORKEY",
+        "label": "Access Key (orkey)",
+        "required": true,
+        "secret": true,
+        "labelZh": "调用凭证 (orkey)"
+      }
+    ],
+    "docUrl": "https://www.patentg.com/"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://www.patentg.com/mcp",
+    "headers": {
+      "X-MCP-Orkey": "${PATENTG_ORKEY}"
+    }
+  }
+}

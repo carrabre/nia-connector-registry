@@ -1,0 +1,35 @@
+{
+  "id": "tencentads",
+  "kind": "cli",
+  "name": {
+    "zh": "腾讯营销投放",
+    "en": "Tencent Ads Delivery"
+  },
+  "description": {
+    "zh": "腾讯营销投放 Skill，为大模型赋予广告投放管理能力：支持广告账户授权、广告/智投项目的创建与更新、创意管理、广告数据查询与分析、推广内容资产管理，以及操作日志查询等完整的广告投放全链路操作。",
+    "en": "Tencent Ads Delivery Skill empowers LLMs with full-funnel ad management capabilities: account authorization, ad/smart delivery campaign creation and update, creative management, ad data query and analysis, marketing asset management, and operation log query."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "command-line"
+  ],
+  "icon": "icons/tencentads.svg",
+  "order": 1037,
+  "examples": [
+    "帮我查一下账户 52480523 当前的日预算是多少，并修改为 1000 元",
+    "请帮我更新广告 100869559303（广告主 ID: 80429989），开启一键起量，预算设为 200 元",
+    "帮我查看账户 69159768 在 2026 年 4 月 29 日到 5 月 18 日的商品维度投放数据，按天和商品分组，重点看消耗、曝光、点击",
+    "请帮我批量修改广告 92811836282（广告主 ID: 74752792）的投放时段为每天 06:00-24:00"
+  ],
+  "auth": {
+    "mode": "cli-auth"
+  },
+  "cli": {
+    "binary": "tencentads",
+    "install": "npm install -g tencentads-cli@latest",
+    "versionCommand": "tencentads --version",
+    "authCommand": "tencentads auth login",
+    "checkCommand": "tencentads auth status"
+  }
+}

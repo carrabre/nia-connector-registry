@@ -1,0 +1,44 @@
+{
+  "id": "drbt-retail-insight",
+  "kind": "mcp",
+  "name": {
+    "zh": "drbt 零售进销存",
+    "en": "drbt Retail ERP"
+  },
+  "description": {
+    "zh": "通过自然语言查询 drbt（drumbeatsoft）SaaS 零售进销存数据：销售明细、销售额、成本毛利、毛利率、库存数量，以及门店 / 店员 / 业务员业绩排名。",
+    "en": "Query the drbt (drumbeatsoft) SaaS retail ERP with natural language: sales details, revenue, cost-based gross profit, gross margin, inventory quantity, and store / staff / salesperson rankings."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/drbt-retail-insight.svg",
+  "order": 1562,
+  "examples": [
+    "查一下昨天全公司的销售额和毛利",
+    "看下本月各门店的销量排名",
+    "统计 9 月 1 日到 9 月 17 日的毛利率",
+    "查一下郑州郑东万象城店某商品现在的库存数量"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "DRBT_PAT",
+        "label": "drbt PAT",
+        "required": true,
+        "secret": true,
+        "labelZh": "drbt PAT"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://api.drumbeatsoft.com/agent-mcp-v3/mcp",
+    "headers": {
+      "Authorization": "Bearer ${DRBT_PAT}"
+    }
+  }
+}

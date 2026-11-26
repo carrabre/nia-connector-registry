@@ -1,0 +1,30 @@
+{
+  "id": "insigmind-procurement",
+  "kind": "mcp",
+  "name": {
+    "zh": "引链采购寻源",
+    "en": "InsigMind Procurement"
+  },
+  "description": {
+    "zh": "协助供应商寻源、采购预算和采购合同审查。",
+    "en": "Support supplier sourcing, procurement budgets and commercial contract review."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/insigmind-procurement.png",
+  "order": 1114,
+  "examples": [
+    "按地区和品类汇总可选供应商",
+    "检查采购合同中的交付与付款条件"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://www.purclaw.com/insigmind-mcp"
+  }
+}

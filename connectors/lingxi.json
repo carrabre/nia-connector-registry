@@ -1,0 +1,32 @@
+{
+  "id": "lingxi",
+  "kind": "mcp",
+  "name": {
+    "zh": "灵析",
+    "en": "Lingxi"
+  },
+  "description": {
+    "zh": "连接灵析，创建表单、整理表单反馈与活动报名签到数据、分析月捐经营情况，并追加处理备注。",
+    "en": "Connect Lingxi to create forms, review submissions and event participation, analyze recurring donations, and append processing notes."
+  },
+  "category": "office",
+  "tags": [
+    "office",
+    "streamable-http"
+  ],
+  "icon": "icons/lingxi.svg",
+  "order": 1317,
+  "examples": [
+    "用灵析创建一个志愿者报名表，收集姓名、手机号、可服务时间和特长。",
+    "整理灵析「项目申请表」的反馈，按申请方向分类并总结主要需求。",
+    "查看灵析「公益开放日」的报名与签到情况，列出未签到的报名人。",
+    "分析灵析当前机构近三个月的月捐收入趋势和各项目表现。"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.lingxi360.com/mcp"
+  }
+}

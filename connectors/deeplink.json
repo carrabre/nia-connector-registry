@@ -1,0 +1,32 @@
+{
+  "id": "deeplink",
+  "kind": "mcp",
+  "name": {
+    "zh": "克而瑞地产数据",
+    "en": "CRIC Data"
+  },
+  "description": {
+    "zh": "克而瑞地产数据依托经克而瑞授权、积累近 20 年的中国不动产数据。「问数」覆盖新房、二手房、土地、企业、宏观、长租公寓、产城、康养、商办九大领域，支持自然语言查询、排行、趋势与多城对比；「问知」提供地产、物业、银发领域的政策、研究、企业、法规和运营知识问答。",
+    "en": "CRIC Data provides AI-powered access to nearly 20 years of CRIC-licensed China real estate data. Wenshu supports natural-language queries, rankings, trends, and city comparisons across nine domains, while Wenzhi answers professional questions about real estate, property management, and senior care."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/deeplink.svg",
+  "order": 1151,
+  "examples": [
+    "查一下上海最近一个月的新房成交情况",
+    "对比北京、上海、深圳的二手房挂牌均价",
+    "杭州今年土地成交金额 TOP10 的地块",
+    "解读一下最近的房地产调控政策方向"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.dichanai.com/mcp-server"
+  }
+}

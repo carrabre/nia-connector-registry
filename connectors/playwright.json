@@ -1,0 +1,37 @@
+{
+  "id": "playwright",
+  "kind": "mcp",
+  "name": {
+    "zh": "Playwright",
+    "en": "Playwright"
+  },
+  "description": {
+    "zh": "使用 Microsoft Playwright 在隔离浏览器中执行网页交互和界面测试。",
+    "en": "Use Microsoft Playwright to interact with web pages and test interfaces in an isolated browser."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "stdio"
+  ],
+  "icon": "icons/playwright.png",
+  "order": 12,
+  "examples": [
+    "检查本地测试站点的表单交互",
+    "重现菜单的显示问题并保存截图"
+  ],
+  "auth": {
+    "mode": "none",
+    "docUrl": "https://github.com/microsoft/playwright-mcp"
+  },
+  "mcp": {
+    "transport": "stdio",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@playwright/mcp@0.0.86",
+      "--isolated",
+      "--headless"
+    ]
+  }
+}

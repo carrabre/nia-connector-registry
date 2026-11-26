@@ -1,0 +1,47 @@
+{
+  "id": "processon",
+  "kind": "mcp",
+  "name": {
+    "zh": "ProcessOn",
+    "en": "ProcessOn"
+  },
+  "description": {
+    "zh": "使用 ProcessOn 账户创建和编辑流程图、思维导图等协作图表。",
+    "en": "Create and edit collaborative diagrams such as flowcharts and mind maps with a ProcessOn account."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "stdio"
+  ],
+  "icon": "icons/processon.png",
+  "order": 43,
+  "examples": [
+    "把报销审批流程转换成流程图",
+    "把会议议题整理成思维导图"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "PROCESSON_API_KEY",
+        "label": "ProcessOn API key",
+        "labelZh": "ProcessOn API 密钥",
+        "required": true,
+        "secret": true
+      }
+    ],
+    "docUrl": "https://www.processon.com/setting"
+  },
+  "mcp": {
+    "transport": "stdio",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@processon/mcp-server-processon-node@1.0.10"
+    ],
+    "env": {
+      "PROCESSON_API_KEY": "${PROCESSON_API_KEY}"
+    }
+  }
+}

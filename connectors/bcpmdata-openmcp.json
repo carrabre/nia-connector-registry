@@ -1,0 +1,45 @@
+{
+  "id": "bcpmdata-openmcp",
+  "kind": "mcp",
+  "name": {
+    "zh": "摩熵医药",
+    "en": "Molsci Pharma"
+  },
+  "description": {
+    "zh": "摩熵医药，国内生命科学数据领域头部服务商。数据覆盖生命科学全领域：生物医药（药品全渠道销售数据、全球药物研发竞争情报、临床试验、药政法规等数据）、分子科学（核酸、蛋白序、分子相互作用、化学反应、晶体、谱图等），以及文献、专利数据；并提供个性化定制咨询与 DATA+AI 解决方案。",
+    "en": "Molsci Pharma Data is a leading provider of life science data services in China. Its data spans the full breadth of life sciences: biopharma (omni-channel drug sales data, global drug R&D competitive intelligence, clinical trials, and regulatory affairs data), molecular science (nucleic acids, protein sequences, molecular interactions, chemical reactions, crystal structures, spectra, and more), as well as literature and patent data. Molsci also offers customized consulting and DATA+AI solutions."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "sse"
+  ],
+  "icon": "icons/bcpmdata-openmcp.png",
+  "order": 1372,
+  "examples": [
+    "查询奥希替尼的全球在研企业及各家企业进展",
+    "帮我统计医院终端2025年阿托伐他汀的销售情况",
+    "查询氟替卡松的申报获批情况，几家申报，几家获批",
+    "查询第十批国家集采中选结果里正大天晴的中选品种"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "API_KEY",
+        "label": "API Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "API Key"
+      }
+    ],
+    "docUrl": "https://open.bcpmdata.com"
+  },
+  "mcp": {
+    "transport": "sse",
+    "url": "https://openmcp.bcpmdata.com/general/sse",
+    "headers": {
+      "apiKey": "${API_KEY}"
+    }
+  }
+}

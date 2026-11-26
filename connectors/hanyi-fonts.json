@@ -1,0 +1,32 @@
+{
+  "id": "hanyi-fonts",
+  "kind": "mcp",
+  "name": {
+    "zh": "汉仪字库",
+    "en": "Hanyi Fonts"
+  },
+  "description": {
+    "zh": "检索汉仪字体并了解字体风格和用途。",
+    "en": "Search Hanyi fonts and review their styles and uses."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/hanyi-fonts.png",
+  "order": 66,
+  "examples": [
+    "查看我可以访问的汉仪字体签约主体",
+    "在我的签约主体中搜索黑体",
+    "查看这款字体的授权范围和到期时间",
+    "用汉仪字体预览这段文字"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://hanyi-mcp.hellofont.cn/mcp"
+  }
+}

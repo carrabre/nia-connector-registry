@@ -1,0 +1,30 @@
+{
+  "id": "midpage",
+  "kind": "mcp",
+  "name": {
+    "zh": "Midpage 法律研究",
+    "en": "Midpage Legal Research"
+  },
+  "description": {
+    "zh": "检索美国法律资料，核验引用并辅助起草研究备忘录。",
+    "en": "Search US legal sources, verify citations and prepare research memoranda."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/midpage.png",
+  "order": 1154,
+  "examples": [
+    "查找相关判例并列出裁判要旨",
+    "核验这份美国法律备忘录引用的案例"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://app.midpage.ai/mcp/v3"
+  }
+}

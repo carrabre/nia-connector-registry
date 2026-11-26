@@ -1,0 +1,32 @@
+{
+  "id": "mzl-trademark",
+  "kind": "mcp",
+  "name": {
+    "zh": "摩知轮商标查询",
+    "en": "Trademark Search"
+  },
+  "description": {
+    "zh": "用自然语言检索商标：按名称、申请人、申请号、注册号、尼斯类别、法律状态、日期范围查询，覆盖中国及 110+ 海外国家/地区商标局；并支持以图搜图的图形近似检索。",
+    "en": "Search trademarks with natural language by name, applicant, application/registration number, Nice class, legal status and date range across China and 110+ overseas offices, with image-based similarity search."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/mzl-trademark.svg",
+  "order": 1074,
+  "examples": [
+    "帮我查一下「茅台」这个商标在第 33 类的注册情况",
+    "查申请人「华为技术有限公司」在中国的全部商标",
+    "「星巴克」在美国、欧盟、日本的商标注册情况",
+    "用这张图找一下图形近似的商标（中国 + 马德里）"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://www.mozlen.com/mcp"
+  }
+}

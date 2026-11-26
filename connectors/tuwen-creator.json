@@ -1,0 +1,45 @@
+{
+  "id": "tuwen-creator",
+  "kind": "mcp",
+  "name": {
+    "zh": "智能图文创作",
+    "en": "AI Content Creator"
+  },
+  "description": {
+    "zh": "一句话生成小红书爆款笔记与公众号长图文：主题原创、仿写爆款、大纲扩写、灵感成文、知识库挂载；AI 选题推荐、发布前违禁词体检、话题标签推荐、爆款链接解析；真实 AI 配图与参考图风格复刻；作品管理与按平台格式一键复制发布。文本生成免费，配图按次扣积分。",
+    "en": "Create viral Xiaohongshu notes and WeChat articles from a single sentence: topic writing, viral rewriting, outline expansion, knowledge-base grounded writing, AI topic suggestions, pre-publish compliance check, hashtag recommendations, inspiration link parsing, real AI images and style replication. Text is free; image generation costs credits."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/tuwen-creator.svg",
+  "order": 1420,
+  "examples": [
+    "帮我写一篇一周不重样的减脂便当的小红书笔记",
+    "仿写这篇文章的风格：https://mp.weixin.qq.com/s/xxx",
+    "生成一篇关于独居青年周末治愈清单的图文，配 3 张图",
+    "看看我这周生成了几篇内容，还剩多少积分"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "TUWEN_API_KEY",
+        "label": "API Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "开放 API 密钥",
+        "helpUrl": "https://tuwen.superzixuan.com/privacy"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://tuwen.superzixuan.com/mcp",
+    "headers": {
+      "Authorization": "Bearer ${TUWEN_API_KEY}"
+    }
+  }
+}

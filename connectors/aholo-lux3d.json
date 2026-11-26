@@ -1,0 +1,31 @@
+{
+  "id": "aholo-lux3d",
+  "kind": "mcp",
+  "name": {
+    "zh": "Aholo Lux3D",
+    "en": "Aholo Lux3D"
+  },
+  "description": {
+    "zh": "使用 Aholo Lux3D 的 3D 创作工具。",
+    "en": "Use Aholo Lux3D’s 3D creation tools."
+  },
+  "category": "design",
+  "tags": [
+    "3D",
+    "creative-tools"
+  ],
+  "icon": "icons/aholo-lux3d.png",
+  "auth": {
+    "mode": "nia-oauth",
+    "oauth": {
+      "authorizeUrl": "https://www.aholo3d.cn/oauth/authorize",
+      "clientId": "qY4Kvp0EEtmcZgev",
+      "scope": "get_user_info",
+      "usePkce": true
+    }
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://api.aholo3d.cn/lux3d-mcp/mcp"
+  }
+}

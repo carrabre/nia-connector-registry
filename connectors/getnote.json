@@ -1,0 +1,32 @@
+{
+  "id": "getnote",
+  "kind": "mcp",
+  "name": {
+    "zh": "得到大脑（原 Get 笔记）",
+    "en": "GetNote"
+  },
+  "description": {
+    "zh": "连接得到大脑与 AI：按书名、作者、课程或老师查找笔记和划线，分开读取原文与评论；保存文字、网页和图片，读取录音转写与会议待办，用标签、文件夹和知识库整理信息。",
+    "en": "Find notes and highlights by book, author, course, or teacher; read originals and comments separately, save ideas, and organize knowledge in GetNote."
+  },
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "streamable-http"
+  ],
+  "icon": "icons/getnote.png",
+  "order": 23,
+  "examples": [
+    "找昨天录音台的全部笔记，不要混入手机录音和录音卡",
+    "找《5分钟商学院·基础》的全部划线，把原文和我的评论分开列出",
+    "找《沙之书》的全部划线，并说明查询覆盖范围",
+    "最近3条笔记，每页1条，按时间倒序列出，不要重复"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://openapi.biji.com/mcp"
+  }
+}

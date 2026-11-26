@@ -1,0 +1,32 @@
+{
+  "id": "smartsalary",
+  "kind": "mcp",
+  "name": {
+    "zh": "eRoad·市场人才薪酬数据",
+    "en": "eRoad Market Talent & Compensation Data"
+  },
+  "description": {
+    "zh": "连接薪智（SmartSalary），把外部人才与薪酬市场数据带入现有工作流。随手查询竞品招聘变化、岗位人才供给、市场薪酬和人效指标，为招聘策略、岗位定薪及人才规划获得更清晰的外部参照，让招聘、定薪和人才规划不再只凭经验。",
+    "en": "Connect eRoad to bring external talent and compensation market data into your workflows. Explore competitor hiring changes, talent supply by role, market compensation, and workforce productivity metrics to benchmark recruiting strategy, role pricing, and workforce planning with data instead of experience alone."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/smartsalary.png",
+  "order": 1195,
+  "examples": [
+    "字节跳动、腾讯和阿里云在大模型、AI 基础设施与推理优化岗位上的招聘投入有何差异？请对比职位数量、主要城市、薪酬区间和经验门槛，并注明哪些业务投入判断属于招聘信号推断。",
+    "新能源汽车行业在上海、深圳、合肥和广州的招聘量与平均招聘薪酬分别如何？哪个城市的人才需求最旺、薪酬竞争最强？",
+    "宁德时代、比亚迪和阳光电源在动力电池与储能岗位上的招聘结构有何差异？请对比热招岗位、城市布局、薪酬区间和学历要求。",
+    "汽车、半导体和智能制造行业的年度离职率有何差异？哪些细分行业的人才保留压力更大？"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://ai.smartsalary.cn/smartsalary-mcp/mcp"
+  }
+}

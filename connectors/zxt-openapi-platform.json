@@ -1,0 +1,53 @@
+{
+  "id": "zxt-openapi-platform",
+  "kind": "mcp",
+  "name": {
+    "zh": "中兴通简税",
+    "en": "Zxt Jianshui"
+  },
+  "description": {
+    "zh": "通过自然语言查询企业发票池、查验发票真伪、采集识别发票、勾选认证与入账、处理红字信息确认单，并检测发票风险。需在官网 https://open.quandianfapiao.com/ 开通后获取 openId 与 openKey。",
+    "en": "Query the invoice pool, verify invoice authenticity, recognize invoices via OCR, handle tax certification and accounting, manage red-letter confirmation forms, and detect invoice risks. Obtain openId and openKey after activating at https://open.quandianfapiao.com/."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/zxt-openapi-platform.png",
+  "order": 1305,
+  "examples": [
+    "查询我公司近三个月的进项发票",
+    "帮我查验一下这张发票的真伪，号码是 26117000001393073244",
+    "看看这个月有哪些发票还没认证抵扣",
+    "查询收到的红字信息确认单"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "JXP_OPEN_ID",
+        "label": "Open ID",
+        "required": true,
+        "secret": false,
+        "labelZh": "openId"
+      },
+      {
+        "key": "JXP_OPEN_KEY",
+        "label": "Open Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "openKey"
+      }
+    ],
+    "docUrl": "https://open.quandianfapiao.com/"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.quandianfapiao.com/mcp",
+    "headers": {
+      "x-jxp-open-id": "${JXP_OPEN_ID}",
+      "x-jxp-open-key": "${JXP_OPEN_KEY}"
+    }
+  }
+}

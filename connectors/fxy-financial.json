@@ -1,0 +1,32 @@
+{
+  "id": "fxy-financial",
+  "kind": "mcp",
+  "name": {
+    "zh": "纷析云",
+    "en": "FXY Financial"
+  },
+  "description": {
+    "zh": "用自然语言查账记账：切换账套，查科目余额表、明细账、凭证与报表；按业务描述生成凭证草稿，自动校验借贷、末级科目与辅助核算，确认后入账；支持发票、出纳、结账等扩展查询，写操作均需你确认。",
+    "en": "Query and post accounting data in natural language: switch account sets, view trial balances, ledgers, vouchers and reports; draft vouchers with balance, subject and auxiliary-accounting validation, then save after your confirmation; covers invoices, cashier and period-close lookups, every write needs your approval."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/fxy-financial.svg",
+  "order": 1539,
+  "examples": [
+    "我名下有哪些账套？切到上海分公司那家",
+    "查一下本月银行存款余额",
+    "看看应收账款明细账，哪几家客户还欠着钱",
+    "列出 8 月的凭证，摘要里带「货款」的"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://f3.fenxi365.com/api/mcp"
+  }
+}

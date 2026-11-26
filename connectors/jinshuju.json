@@ -1,0 +1,30 @@
+{
+  "id": "jinshuju",
+  "kind": "mcp",
+  "name": {
+    "zh": "金数据",
+    "en": "Jinshuju"
+  },
+  "description": {
+    "zh": "创建和管理表单，查询与维护收集到的数据。",
+    "en": "Create and manage forms and query or update submitted data."
+  },
+  "category": "office",
+  "tags": [
+    "office",
+    "streamable-http"
+  ],
+  "icon": "icons/jinshuju.png",
+  "order": 49,
+  "examples": [
+    "创建一份包含姓名、部门和场次的活动报名表",
+    "按部门统计本周新增报名人数"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://jinshuju.net/mcp"
+  }
+}

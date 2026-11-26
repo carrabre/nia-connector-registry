@@ -1,0 +1,30 @@
+{
+  "id": "tripo-3d",
+  "kind": "mcp",
+  "name": {
+    "zh": "Tripo 3D",
+    "en": "Tripo 3D"
+  },
+  "description": {
+    "zh": "使用 Tripo 生成 3D 模型和素材。",
+    "en": "Generate 3D models and assets with Tripo."
+  },
+  "category": "design",
+  "tags": [
+    "3D",
+    "asset-generation"
+  ],
+  "icon": "icons/tripo-3d.svg",
+  "auth": {
+    "mode": "nia-oauth",
+    "oauth": {
+      "authorizeUrl": "https://developers.tripo3d.com/mcp/authorize",
+      "clientId": "eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..8lFTTs55MUnc9-HX.BZIOydI1c-M7pAtDQ6WyUJ-huboqb5pmZ7v8QDjWwVfx_0B-eWJVBVT4JpJhhwSVl4JdSutexpnyYLRZHs_6pZ5ztCqE9BWep7X2DLBlmLsvwQynh1ENOfa66CAXcEKLcdCEjvwIT6_vvJtuwqrpAheqat043xjFbYBt2fsisw.vmX5Hq_VQdQCktXQMoD7dA",
+      "usePkce": true
+    }
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://developers.tripo3d.com/mcp"
+  }
+}

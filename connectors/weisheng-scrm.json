@@ -1,0 +1,49 @@
+{
+  "id": "weisheng-scrm",
+  "kind": "mcp",
+  "name": {
+    "zh": "微盛企微管家SCRM",
+    "en": "Weisheng SCRM"
+  },
+  "description": {
+    "zh": "查询或管理企业微信中的客户信息、客户标签、客户群、营销素材、活码、群发、跟进记录、联系人、商机、汇报、抽奖、客户日程、聊天记录等业务能力。",
+    "en": "Query or manage WeCom (WeChat Work) business capabilities: customer info, tags, groups, marketing assets, QR codes, campaigns, follow-ups, contacts, opportunities, reports, lucky draws, schedules, chat records and more."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "stdio"
+  ],
+  "icon": "icons/weisheng-scrm.png",
+  "order": 1035,
+  "examples": [
+    "帮我查询一下我上周新增了几个客户",
+    "创建我的员工活码，欢迎语设置为：您好👋，很高兴为您服务！有任何需求随时和我说～",
+    "我下午要去拜访张三这个客户，请整理他的客户画像信息，帮我准备一下",
+    "帮我给最新添加的客户，根据沟通内容和需求，生成几个跟进任务给对应员工，包含跟进目标、话术"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "SCRM_APP_KEY",
+        "label": "APP KEY",
+        "required": true,
+        "secret": true,
+        "labelZh": "APP KEY"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "stdio",
+    "command": "npx",
+    "args": [
+      "-y",
+      "mcp-server-weisheng-scrm@latest"
+    ],
+    "env": {
+      "SCRM_APP_KEY": "${SCRM_APP_KEY}",
+      "SCRM_BASE_URL": "https://open.wshoto.com"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "zhenghe-data-tk-assistant",
+  "kind": "mcp",
+  "name": {
+    "zh": "郑和数据TK智能助手",
+    "en": "Zhenghe Data TK Intelligent Assistant"
+  },
+  "description": {
+    "zh": "通过郑和数据查询和分析 TikTok 商品、行业、达人、视频、直播间与店铺，覆盖23国站点，支持商品深度研究、机会选品与竞争店铺拆解三类结论型分析场景。",
+    "en": "Use Zhenghe Data to analyze TikTok products, markets, creators, content, livestreams, and shops."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/zhenghe-data-tk-assistant.svg",
+  "order": 1304,
+  "examples": [
+    "帮我分析这个 TikTok 商品最近为什么增长。",
+    "帮我找 5 个美国美妆类目值得测试的商品。",
+    "帮我拆解这个竞争对手店铺的增长策略。"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "MCP_KEY",
+        "label": "Zhenghe MCP Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "郑和 MCP Key"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.zhenghedata.com/mcp",
+    "headers": {
+      "Authorization": "Bearer ${MCP_KEY}"
+    }
+  }
+}

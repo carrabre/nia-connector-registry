@@ -1,0 +1,32 @@
+{
+  "id": "deployx-dxc",
+  "kind": "cli",
+  "name": {
+    "zh": "DeployX 内容工作台",
+    "en": "DeployX Content Workbench"
+  },
+  "description": {
+    "zh": "通过 DxC 的受控内容工作流研究、写作、审校并创建微信公众号草稿。",
+    "en": "Research, write, review, and create WeChat Official Account drafts through the controlled DxC workflow."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "command-line"
+  ],
+  "icon": "icons/deployx-dxc.png",
+  "order": 1370,
+  "examples": [
+    "围绕这个主题开始一篇微信公众号文章",
+    "继续我上次没有完成的文章"
+  ],
+  "auth": {
+    "mode": "cli-auth"
+  },
+  "cli": {
+    "binary": "dxc",
+    "install": "npm install -g @deployxai/dxc@0.3.28",
+    "authCommand": "dxc auth start --auth-output raw-url --timeout 300",
+    "checkCommand": "dxc auth status --json"
+  }
+}

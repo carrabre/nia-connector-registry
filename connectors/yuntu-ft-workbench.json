@@ -1,0 +1,31 @@
+{
+  "id": "yuntu-ft-workbench",
+  "kind": "mcp",
+  "name": {
+    "zh": "云图外贸工作台",
+    "en": "Yuntu FT Workbench"
+  },
+  "description": {
+    "zh": "查询外贸业务数据并管理客户跟进。",
+    "en": "Look up foreign trade data and manage customer follow-ups."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/yuntu-ft-workbench.svg",
+  "order": 1255,
+  "examples": [
+    "把刚才的买家报告保存到外贸工作台",
+    "存到工作台",
+    "帮我把这个买家的全球搜索情报保存到工作台"
+  ],
+  "auth": {
+    "mode": "none"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://ft.tzyuntu.cn/api/mcp"
+  }
+}

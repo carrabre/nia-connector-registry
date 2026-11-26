@@ -1,0 +1,31 @@
+{
+  "id": "musicbuddy",
+  "kind": "mcp",
+  "name": {
+    "zh": "腾讯音乐·音乐搭子",
+    "en": "TME Music Mate"
+  },
+  "description": {
+    "zh": "腾讯音乐人智能创作平台",
+    "en": "Tencent Musician AI Creation Platform"
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/musicbuddy.png",
+  "order": 68,
+  "examples": [
+    "我想做歌，先帮我找一个主题",
+    "根据我的粉丝画像推荐创作方向",
+    "帮我精修这首歌的歌词和编曲"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://www.musicbuddy.cn/agent/api/mcp"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "3chat",
+  "kind": "mcp",
+  "name": {
+    "zh": "3Chat 私域客户运营",
+    "en": "3Chat Customer Engagement"
+  },
+  "description": {
+    "zh": "筛选客户并整理已连接渠道的客户跟进工作。",
+    "en": "Segment customers and manage follow-up across connected messaging channels."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/3chat.png",
+  "order": 1117,
+  "examples": [
+    "列出昨天新增的客户并按来源分组",
+    "根据最近互动为林女士起草一条跟进消息"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://app.3chatai.cn/mcp"
+  }
+}

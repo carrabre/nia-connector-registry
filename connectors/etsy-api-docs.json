@@ -1,0 +1,30 @@
+{
+  "id": "etsy-api-docs",
+  "kind": "mcp",
+  "name": {
+    "zh": "Etsy API 开发助手",
+    "en": "Etsy API Reference"
+  },
+  "description": {
+    "zh": "查询 Etsy Open API 的接口文档、数据模型和授权范围。",
+    "en": "Look up Etsy Open API endpoints, data models and authorization scopes."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/etsy-api-docs.png",
+  "order": 58,
+  "examples": [
+    "查询读取商品详情所需的字段和权限",
+    "确认创建商品时有哪些必填参数"
+  ],
+  "auth": {
+    "mode": "none"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.api.etsycloud.com/mcp"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "baidu-maps",
+  "kind": "mcp",
+  "name": {
+    "zh": "百度地图",
+    "en": "Baidu Maps"
+  },
+  "description": {
+    "zh": "接入百度地图位置服务：地点检索与详情、路线规划（驾车/骑行/步行/公交）、批量算路、地址正逆解析、实时路况、天气查询、行政区划与地图调起；同时提供 BMapGL 前端与 WebAPI 服务端的开发指引。",
+    "en": "Baidu Maps location services: place search, route planning, geocoding, live traffic and weather, plus BMapGL and WebAPI development guides."
+  },
+  "category": "travel-map",
+  "tags": [
+    "travel-map",
+    "streamable-http"
+  ],
+  "icon": "icons/baidu-maps.png",
+  "order": 3,
+  "examples": [
+    "帮我规划从北京西站到故宫的驾车路线",
+    "西湖附近适合带孩子的餐厅有哪些",
+    "写一个 BMapGL 页面显示多个 Marker"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "BAIDU_MAP_AK",
+        "label": "AK",
+        "required": true,
+        "secret": true,
+        "labelZh": "AK"
+      }
+    ],
+    "docUrl": "https://lbsyun.baidu.com/apiconsole/key"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.map.baidu.com/mcp?ak=${BAIDU_MAP_AK}"
+  }
+}

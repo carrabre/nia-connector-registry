@@ -1,0 +1,31 @@
+{
+  "id": "qiaocai-finance",
+  "kind": "mcp",
+  "name": {
+    "zh": "翘财",
+    "en": "QiaoCai"
+  },
+  "description": {
+    "zh": "通过自然语言查询翘财 SaaS 的会计科目、凭证明细和余额报表，辅助记账核对、凭证审核与余额检查。",
+    "en": "Query account subjects, voucher details, and subject/auxiliary balances from QiaoCai SaaS via natural language."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "sse"
+  ],
+  "icon": "icons/qiaocai-finance.svg",
+  "order": 1576,
+  "examples": [
+    "帮我查一下会计科目列表，关键字“银行”",
+    "查一下凭证 V2026090001 的明细",
+    "看看今年以来各科目的期末余额"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "sse",
+    "url": "https://www.weihaiqiaocai.com/finsaas-ai/sse"
+  }
+}

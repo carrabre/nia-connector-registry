@@ -1,0 +1,30 @@
+{
+  "id": "volcengine-short-drama",
+  "kind": "mcp",
+  "name": {
+    "zh": "火山引擎短剧制片",
+    "en": "Volcengine Short Drama Production"
+  },
+  "description": {
+    "zh": "整理剧本、制作分镜并规划视频生成、剪辑和配音流程。",
+    "en": "Analyze scripts, create storyboards and plan video generation, editing and dubbing."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/volcengine-short-drama.png",
+  "order": 1126,
+  "examples": [
+    "把这段短剧剧本拆成分镜",
+    "为现有片段整理旁白和配音脚本"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://sjuv3rq2se9nhinoq4uuo.apigateway-cn-beijing.volceapi.com/short-drama/mcp"
+  }
+}

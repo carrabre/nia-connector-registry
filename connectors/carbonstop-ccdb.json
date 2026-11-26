@@ -1,0 +1,31 @@
+{
+  "id": "carbonstop-ccdb",
+  "kind": "mcp",
+  "name": {
+    "zh": "碳阻迹 CCDB 碳因子查询",
+    "en": "Carbonstop CCDB Emission Factors"
+  },
+  "description": {
+    "zh": "碳阻迹（Carbonstop）CCDB 碳排放因子与排放系数查询、比较和匹配。当用户需要电力、天然气、柴油、汽油、煤炭、水泥、钢材、铝材、塑料、运输、包装或食品等活动与材料的真实排放因子（emission factor），或为产品碳足迹（PCF / carbon footprint）、企业碳核算及生命周期评价（LCA）查找和选择因子时使用。支持按国家/地区、年份等条件检索，核对单位、系统边界、技术规格及数据来源，并比较候选因子的适用性。",
+    "en": "Search and compare CCDB emission factors for carbon accounting, product carbon footprints and LCA, with traceable sources and factor detail links."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/carbonstop-ccdb.png",
+  "order": 1437,
+  "examples": [
+    "查找中国电力排放因子，列出单位、适用年份和数据来源。",
+    "比较原生铝与再生铝的候选排放因子，说明系统边界和适用条件。",
+    "查找柴油运输相关的排放因子，并提供 Carbon Agent 详情链接。"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://gateway.carbonstop.com/mcp/ccdb"
+  }
+}

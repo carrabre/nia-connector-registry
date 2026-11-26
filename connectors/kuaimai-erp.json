@@ -1,0 +1,30 @@
+{
+  "id": "kuaimai-erp",
+  "kind": "mcp",
+  "name": {
+    "zh": "快麦 ERP",
+    "en": "Kuaimai ERP"
+  },
+  "description": {
+    "zh": "检索已开放的 ERP 接口，并查询库存与订单。",
+    "en": "Discover available ERP operations and look up inventory and orders."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/kuaimai-erp.png",
+  "order": 1123,
+  "examples": [
+    "查询这款商品在各仓的可用库存",
+    "列出今日待发货的订单"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://open-cli.kuaimai.com/mcp"
+  }
+}

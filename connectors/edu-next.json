@@ -1,0 +1,32 @@
+{
+  "id": "edu-next",
+  "kind": "mcp",
+  "name": {
+    "zh": "Edu Next",
+    "en": "Edu Next"
+  },
+  "description": {
+    "zh": "面向清华大学环境学院课程的 AI 教学平台，支持课程、学习任务、教学资料、成果草稿、评价反馈与学习进展协作。",
+    "en": "AI teaching for Tsinghua University School of Environment courses, tasks, feedback, and progress."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/edu-next.svg",
+  "order": 1202,
+  "examples": [
+    "检查一下 Edu Next 连接",
+    "看看我正在教授的课程",
+    "帮我创建下周的课前学习任务",
+    "看看我最近有哪些学习任务要完成"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://app.edunext.world/mcp"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "scnet-omni-ocr",
+  "kind": "mcp",
+  "name": {
+    "zh": "SCNet图文识别",
+    "en": "SCNet OMNI OCR"
+  },
+  "description": {
+    "zh": "一站式文档智能处理平台，基于曙光超算互联网国产算力底座，提供三大核心能力：(1) 高精度OCR文字识别与信息提取——支持印刷体/手写文字、印章、表格识别，覆盖财务票据、个人证照、行业资质、金融单据等多场景结构化字段抽取；(2) 高精度文档解析——自研模型驱动，还原整页版式，从目录、段落、表格到公式、化学分子式、图片、印章，拆解为带层级的结构化Markdown数据；(3) 文档格式转换——支持PDF转Word、图片转Word、图片转PPT等多类型互转，高保真还原排版。适用于科研、金融、政务、法律、制造等行业。",
+    "en": "An all-in-one document intelligence platform powered by Sugon Supercomputing's domestic infrastructure with three core capabilities: (1) High-precision OCR & data extraction — printed/handwritten text, seals, tables, and structured field extraction from invoices, IDs, qualifications, and financial documents; (2) High-fidelity document parsing — reconstructs full-page layouts (TOC, paragraphs, tables, formulas, chemical structures, images, seals) into hierarchical structured Markdown; (3) Document format conversion — PDF-to-Word, image-to-Word, image-to-PPT with high-fidelity layout preservation. Ideal for research, finance, government, legal, and manufacturing."
+  },
+  "category": "office",
+  "tags": [
+    "office",
+    "streamable-http"
+  ],
+  "icon": "icons/scnet-omni-ocr.svg",
+  "order": 1485,
+  "examples": [
+    "识别图片中的文字信息",
+    "帮我识别这张增值税发票中的信息",
+    "帮我把这份学术论文PDF解析成结构化数据",
+    "将这份招标文件中所有的内容都整理出来，尤其是表格信息"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://scnet-omni-ocr.ksai.scnet.cn:58043/mcp"
+  }
+}

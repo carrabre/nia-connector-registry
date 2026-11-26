@@ -1,0 +1,30 @@
+{
+  "id": "coros",
+  "kind": "mcp",
+  "name": {
+    "zh": "COROS 高驰",
+    "en": "COROS"
+  },
+  "description": {
+    "zh": "查看运动记录、圈数、分段与训练负荷。",
+    "en": "Access workouts, laps, splits and training load."
+  },
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "streamable-http"
+  ],
+  "icon": "icons/coros.png",
+  "order": 66,
+  "examples": [
+    "汇总过去四周的跑量和训练负荷",
+    "对比最近两次长跑的配速与心率"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcpcn.coros.com/mcp"
+  }
+}

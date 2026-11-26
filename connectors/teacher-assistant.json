@@ -1,0 +1,32 @@
+{
+  "id": "teacher-assistant",
+  "kind": "mcp",
+  "name": {
+    "zh": "企鹅教师助手",
+    "en": "Penguin Teacher Assistant"
+  },
+  "description": {
+    "zh": "企鹅教师助手负责处理基础性工作，基于课标和教学方法协助快速生成课程大纲、教案、课件及多模态教学资源，从而让教师腾出更多时间在课堂上进行创新",
+    "en": "Penguin Teacher Assistant handles foundational tasks, leveraging curriculum standards and teaching methodologies to rapidly generate lesson outlines, lesson plans, courseware, and multimodal teaching resources, thereby freeing up more time for teachers to innovate in the classroom."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/teacher-assistant.png",
+  "order": 1101,
+  "examples": [
+    "帮我准备一节小学四年级数学《分数的初步认识》的课程",
+    "分析一下本周班级学生的作业完成情况",
+    "推荐几个关于光合作用的教学视频",
+    "根据学生错题生成一份针对性的练习卷"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://aiteach.qq.com/mcp"
+  }
+}

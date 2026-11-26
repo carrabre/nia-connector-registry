@@ -1,0 +1,32 @@
+{
+  "id": "lingyi-mcp",
+  "kind": "mcp",
+  "name": {
+    "zh": "零一运营",
+    "en": "Lingyi Ops"
+  },
+  "description": {
+    "zh": "零一运营独家知识库：7大行业的视频号/私域的爆款内容案例库 + 零一300万份运营实战文档萃取。",
+    "en": "Lingyi Ops exclusive knowledge base for viral WeChat Channels and private-traffic content. Case libraries across 7 industries, distilled from 3 million Lingyi hands-on operations documents."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/lingyi-mcp.svg",
+  "order": 1123,
+  "examples": [
+    "帮我快拆一个视频号账号",
+    "帮我拆解一条视频号视频",
+    "帮我出一份今日热点选题",
+    "帮我把文案去一下 AI 味"
+  ],
+  "auth": {
+    "mode": "none"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://service.lingyishuke.com/api/v1/skill-provider/mcp"
+  }
+}

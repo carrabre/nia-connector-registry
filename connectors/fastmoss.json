@@ -1,0 +1,31 @@
+{
+  "id": "fastmoss",
+  "kind": "mcp",
+  "name": {
+    "zh": "FastMoss",
+    "en": "FastMoss"
+  },
+  "description": {
+    "zh": "FastMoss 官方出品的 TikTok Shop 数据分析工具，覆盖商品、达人、店铺、MCN、短视频、直播、广告、类目市场与榜单数据，支持爆品挖掘、选品研究、达人筛选、竞品分析、店铺诊断、内容策略和投放效果评估。",
+    "en": "FastMoss is an official TikTok Shop data analytics tool for analyzing and interpreting ecommerce data across products, creators, shops, MCN agencies, short videos, livestreams, ads, categories, markets, and rankings. Use it to discover breakout products, research product opportunities, find creators, analyze competitors, diagnose shops, shape content strategy, and evaluate advertising performance."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/fastmoss.png",
+  "order": 1178,
+  "examples": [
+    "帮我找美国 TikTok Shop 美妆类目最近一周增长最快的商品，并说明适合跟卖的原因。",
+    "分析这个商品的带货达人和爆款视频，给出达人建联优先级。",
+    "对比这几家 TikTok Shop 竞品店铺的销量、商品结构和增长机会。"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.fastmoss.com/mcp"
+  }
+}

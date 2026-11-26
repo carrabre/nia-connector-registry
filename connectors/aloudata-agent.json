@@ -1,0 +1,44 @@
+{
+  "id": "aloudata-agent",
+  "kind": "mcp",
+  "name": {
+    "zh": "Aloudata Agent",
+    "en": "Aloudata Agent"
+  },
+  "description": {
+    "zh": "连接 Aloudata Agent，以自然语言检索指标、查询指标与明细数据，支持趋势、对比和维度分析。",
+    "en": "Query metrics and detailed data with Aloudata Agent using natural language, with trend, comparison, and dimensional analysis."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/aloudata-agent.png",
+  "order": 1552,
+  "examples": [
+    "有哪些可以查询的指标？它们的定义和统计口径是什么？",
+    "查看某个业务指标上个月的总量和每日变化趋势。",
+    "按业务维度拆分指标，对比各组的表现。",
+    "查看某个业务指标上个月的同比和环比变化。"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "API_KEY",
+        "label": "Personal Aloudata Agent API key",
+        "required": true,
+        "secret": true,
+        "labelZh": "Aloudata Agent 个人 ApiKey"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://gateway.can.aloudata.com/mcp",
+    "headers": {
+      "Authorization": "Bearer ${API_KEY}"
+    }
+  }
+}

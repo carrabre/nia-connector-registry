@@ -1,0 +1,30 @@
+{
+  "id": "matelab",
+  "kind": "mcp",
+  "name": {
+    "zh": "MatElab",
+    "en": "MatElab"
+  },
+  "description": {
+    "zh": "面向科研全流程组织实验记录、数据与可追溯分析工作流，按任务调用已接入的专业工具。",
+    "en": "Organize research workflows across lab records, data analysis, evidence review, reporting, and archiving with the connected tools."
+  },
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "streamable-http"
+  ],
+  "icon": "icons/matelab.png",
+  "order": 1512,
+  "examples": [
+    "基于我有权访问的实验记录和分析结果，整理带来源、方法和输入范围的可追溯研究报告。",
+    "对这批显微图像和 PXRD 数据进行分析，把结果与方法、输入文件及来源记录关联起来。"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://matelab.iphy.ac.cn/mcp"
+  }
+}

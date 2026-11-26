@@ -1,0 +1,32 @@
+{
+  "id": "joyrec",
+  "kind": "mcp",
+  "name": {
+    "zh": "JOY 录音卡",
+    "en": "JOY Recorder"
+  },
+  "description": {
+    "zh": "连接 JOY A1 录音卡与 AI：查找录音、读取转写与 AI 纪要、汇总会议内容，并生成跟进邮件与待办事项",
+    "en": "Connect JOY A1 recorder with AI: find recordings, read transcripts and AI notes, summarize meetings, and draft follow-ups and to-dos"
+  },
+  "category": "office",
+  "tags": [
+    "office",
+    "streamable-http"
+  ],
+  "icon": "icons/joyrec.svg",
+  "order": 1484,
+  "examples": [
+    "我最近的录音都有哪些",
+    "上周的会都聊了什么",
+    "把今天这条录音整理成纪要",
+    "从录音里提取待办事项"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://joylink.sziton.com/mcp"
+  }
+}

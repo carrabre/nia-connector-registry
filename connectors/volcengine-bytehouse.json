@@ -1,0 +1,30 @@
+{
+  "id": "volcengine-bytehouse",
+  "kind": "mcp",
+  "name": {
+    "zh": "火山引擎 ByteHouse",
+    "en": "Volcengine ByteHouse"
+  },
+  "description": {
+    "zh": "探索云数仓数据，查看慢查询、失败任务和计算组指标。",
+    "en": "Explore warehouse data and inspect slow queries, failed jobs and compute-group metrics."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/volcengine-bytehouse.png",
+  "order": 1145,
+  "examples": [
+    "汇总今天最慢的十条查询",
+    "找出失败任务所用的计算组和近一小时资源指标"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://sd3ha4i5i1qglqpgj47bv.apigateway-cn-beijing.volceapi.com/mcp"
+  }
+}

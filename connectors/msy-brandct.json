@@ -1,0 +1,44 @@
+{
+  "id": "msy-brandct",
+  "kind": "mcp",
+  "name": {
+    "zh": "马上赢品牌CT",
+    "en": "Mashangying BrandCT"
+  },
+  "description": {
+    "zh": "用自然语言查询马上赢品牌CT的指标、维度、探索表与看板数据，支持类目检索、字段查找、指标取数与维度取值枚举。",
+    "en": "Query Mashangying BrandCT metrics, dimensions, explores and dashboards with natural language, including field discovery and dimension value search."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/msy-brandct.svg",
+  "order": 1409,
+  "examples": [
+    "查询饮料的所有四级类目",
+    "帮我找一下销售相关的指标字段",
+    "跑一下上个月各品牌的成交额"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "BRANDCT_PAT",
+        "label": "Personal access token",
+        "required": true,
+        "secret": true,
+        "labelZh": "个人访问令牌"
+      }
+    ],
+    "docUrl": "https://x.brandct.com/generalSettings/personalAccessTokens"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp-x.brandct.com/mcp",
+    "headers": {
+      "x-api-key": "${BRANDCT_PAT}"
+    }
+  }
+}

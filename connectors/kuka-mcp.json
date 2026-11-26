@@ -1,0 +1,31 @@
+{
+  "id": "kuka-mcp",
+  "kind": "mcp",
+  "name": {
+    "zh": "KUKA库卡专家",
+    "en": "KUKA Expert"
+  },
+  "description": {
+    "zh": "库卡官方智能客服：把用户关于库卡工业机器人、协作机器人、自动化方案、产品选型、型号参数等问题，转交库卡智能问答客服并返回解答。",
+    "en": "KUKA official intelligent service: answer questions about KUKA industrial robots, cobots, automation solutions, product selection and specifications."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/kuka-mcp.svg",
+  "order": 74,
+  "examples": [
+    "库卡有哪些工业机器人产品系列？",
+    "帮我推荐一款负载 10kg 的协作机器人",
+    "KR 600 系列机器人的参数是什么？"
+  ],
+  "auth": {
+    "mode": "none"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.kukacenter.com/mcp"
+  }
+}

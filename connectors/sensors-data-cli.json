@@ -1,0 +1,34 @@
+{
+  "id": "sensors-data-cli",
+  "kind": "cli",
+  "name": {
+    "zh": "神策数据 CLI",
+    "en": "Sensors Data CLI"
+  },
+  "description": {
+    "zh": "通过神策 CLI 查询和管理数据：元数据查询、事件/漏斗/留存/归因等标准分析、只读 SQL、看板与书签、标签与分群管理及受控写入；首次使用前须在本机完成 CLI 配置。",
+    "en": "Query and manage Sensors data via the Sensors CLI: metadata queries, standard analytics (events, funnels, retention, attribution), read-only SQL, dashboards and bookmarks, tag and segment management, plus controlled writes. Local CLI configuration is required before first use."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "command-line"
+  ],
+  "icon": "icons/sensors-data-cli.svg",
+  "order": 63,
+  "examples": [
+    "查询当前项目最近七天的活跃用户趋势",
+    "查看某个标签的定义和状态",
+    "帮我跑一个注册流程的漏斗分析"
+  ],
+  "auth": {
+    "mode": "cli-auth"
+  },
+  "cli": {
+    "binary": "sensors",
+    "install": "python -m pip install --quiet --disable-pip-version-check --upgrade https://jfrog.sensorsdata.cn/artifactory/dragon-release/com.sensorsdata.sai/sensors_cli/sensors_cli-2.0.2-py3-none-any.whl",
+    "versionCommand": "sensors --version",
+    "authCommand": "sensors connector auth",
+    "checkCommand": "sensors connector status"
+  }
+}

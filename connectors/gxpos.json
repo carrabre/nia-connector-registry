@@ -1,0 +1,32 @@
+{
+  "id": "gxpos",
+  "kind": "mcp",
+  "name": {
+    "zh": "弓鲸零售",
+    "en": "Gongjing Retail"
+  },
+  "description": {
+    "zh": "连接弓鲸零售 AGI 能力平台，通过自然语言管理店铺，能力包括商品管理、会员、营销活动、货品进销存、门店管理、员工等业务。",
+    "en": "Connect to the Gongjing Retail AGI platform for natural language-based store management. Features cover products, members, marketing, inventory, store ops, and staff."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/gxpos.png",
+  "order": 1595,
+  "examples": [
+    "查询门店近 7 天所有门店的销售数据",
+    "按门店统计畅销款和滞销款",
+    "根据A门店库存和零售查询近7天数据，生成门店经营报告",
+    "查询各门店的库存情况，分析出来各门店的滞销款"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://erp.ebosserp.cn/mcp"
+  }
+}

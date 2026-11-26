@@ -1,0 +1,32 @@
+{
+  "id": "fz-agents-tsp",
+  "kind": "mcp",
+  "name": {
+    "zh": "番知票务经营助手",
+    "en": "FanZhi Ticketing Insights"
+  },
+  "description": {
+    "zh": "查询番知票务云店铺项目、订单、会员、财务、渠道与分销数据，并生成经营日报、项目复盘和结算对账结果。",
+    "en": "Query the project, order, member, financial, channel and distribution data of the Fanzhiyun store, and generate business daily reports, project reviews and settlement reconciliation results."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/fz-agents-tsp.svg",
+  "order": 1381,
+  "examples": [
+    "帮我查一下本月演出票房销售总额是多少钱？一共售出多少张票？",
+    "查一下「xx演出」项目各渠道的票房和实时余票情况？",
+    "近7天核销总金额及票数",
+    "订单 2026xxxx 的票核销状态"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.fanzhi.cn/mcp"
+  }
+}

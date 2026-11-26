@@ -1,0 +1,68 @@
+{
+  "id": "kuaixiaotong-agent",
+  "kind": "mcp",
+  "name": {
+    "zh": "快消通Agent",
+    "en": "Kuaixiaotong Agent"
+  },
+  "description": {
+    "zh": "通过自然语言交互管理快消通系统。依托数据接口能力，提供多维度数据分析，涵盖经营分析、业务分析、产品分析、客户意向研判、库存优化等场景；在授权范围内，可对接 ERP 系统完成数据采集，打通业务数据孤岛。",
+    "en": "Manage the Kuaixiaotong system via natural language. Powered by data API capabilities, it delivers multi-dimensional analytics across business operations, sales, products, customer intent, and inventory optimization; within authorized scope, it connects to ERP systems for data collection to bridge business data silos."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/kuaixiaotong-agent.png",
+  "order": 1434,
+  "examples": [
+    "查一下上个月商城的商品销量排行",
+    "查一下上个月 ERP 口径的商品销售额",
+    "客户「XX商贸」的采购都送到哪些门店",
+    "生成商城Q3季度的报告，要包含去年的对比"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "TID",
+        "label": "Tenant ID",
+        "required": true,
+        "secret": false,
+        "labelZh": "租户 ID"
+      },
+      {
+        "key": "USERID",
+        "label": "User ID",
+        "required": true,
+        "secret": false,
+        "labelZh": "用户 ID"
+      },
+      {
+        "key": "ACCESS_KEY_ID",
+        "label": "AccessKey ID",
+        "required": true,
+        "secret": false,
+        "labelZh": "AccessKey ID"
+      },
+      {
+        "key": "ACCESS_KEY_SECRET",
+        "label": "AccessKey Secret",
+        "required": true,
+        "secret": true,
+        "labelZh": "AccessKey Secret"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://wxcomhelper.ajxt.net/api/mcp",
+    "headers": {
+      "x-tid": "${TID}",
+      "x-userid": "${USERID}",
+      "x-access-key-id": "${ACCESS_KEY_ID}",
+      "x-access-key-secret": "${ACCESS_KEY_SECRET}"
+    }
+  }
+}

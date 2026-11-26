@@ -1,0 +1,41 @@
+{
+  "id": "tencent-map",
+  "kind": "mcp",
+  "name": {
+    "zh": "腾讯地图",
+    "en": "Tencent Map"
+  },
+  "description": {
+    "zh": "接入腾讯地图各类位置服务，包括地点搜索、路线规划（驾车/公交/步行/骑行）、地址正逆解析、沿途搜索和天气查询等。",
+    "en": "Access Tencent Map location services via MCP, including place search, route planning (driving/transit/walking/cycling), geocoding, reverse geocoding, along-route search, and weather query."
+  },
+  "category": "travel-map",
+  "tags": [
+    "travel-map",
+    "sse"
+  ],
+  "icon": "icons/tencent-map.png",
+  "order": 10,
+  "examples": [
+    "亚洲金融大厦附近有什么美食",
+    "从腾讯北京总部大楼去西二旗地铁沿途哪里有加油站？",
+    "从北京天安门去首都机场T3有多远，打车需要多长时间？",
+    "北京市朝阳区的天气怎么样？"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "TENCENT_MAP_KEY",
+        "label": "Tencent Map Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "Key"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "sse",
+    "url": "https://mcp.map.qq.com/sse?key=${TENCENT_MAP_KEY}&format=0"
+  }
+}

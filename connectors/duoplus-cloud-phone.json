@@ -1,0 +1,32 @@
+{
+  "id": "duoplus-cloud-phone",
+  "kind": "mcp",
+  "name": {
+    "zh": "DuoPlus 云手机",
+    "en": "DuoPlus Cloud Phone"
+  },
+  "description": {
+    "zh": "查看和管理 DuoPlus 云手机实例。",
+    "en": "View and manage DuoPlus cloud phone instances."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/duoplus-cloud-phone.png",
+  "order": 1572,
+  "examples": [
+    "列出当前团队的云手机，并查询它们的开机状态",
+    "启动我选定的云手机，然后查询最新状态",
+    "查询指定云手机已安装的应用",
+    "查看当前团队余额和自动化任务"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.duoplus.net/mcp"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "pubmed",
+  "kind": "mcp",
+  "name": {
+    "zh": "PubMed 文献检索",
+    "en": "PubMed Literature Search"
+  },
+  "description": {
+    "zh": "使用第三方 MCP 检索 PubMed 文献，查看题录、摘要、PMID 和全文链接。",
+    "en": "Search PubMed via a third-party MCP server for citations, abstracts, PMIDs and full-text links."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/pubmed.png",
+  "order": 21,
+  "examples": [
+    "检索近五年有关偏头痛预防的系统综述",
+    "按发表日期列出检索结果的 PMID 与摘要"
+  ],
+  "auth": {
+    "mode": "none"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://pubmed.caseyjhand.com/mcp"
+  }
+}

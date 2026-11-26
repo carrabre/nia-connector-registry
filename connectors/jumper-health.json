@@ -1,0 +1,31 @@
+{
+  "id": "jumper-health",
+  "kind": "mcp",
+  "name": {
+    "zh": "京柏健康",
+    "en": "JUMPER Health"
+  },
+  "description": {
+    "zh": "读取在京柏健康的血压、血氧、体重、体温及胎心等记录。",
+    "en": "Read shared JUMPER Health records: blood pressure, oxygen, weight, temperature and fetal monitoring."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/jumper-health.png",
+  "order": 1435,
+  "examples": [
+    "总结一下我最近的健康状况",
+    "我最近血压正常吗？",
+    "帮我看看最近一个月的体重变化"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://care-mcp.jumper-health.com/"
+  }
+}

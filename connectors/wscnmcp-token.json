@@ -1,0 +1,44 @@
+{
+  "id": "wscnmcp-token",
+  "kind": "mcp",
+  "name": {
+    "zh": "华尔街见闻",
+    "en": "Wall Street CN"
+  },
+  "description": {
+    "zh": "查询华尔街见闻资讯和 A 股异动归因。",
+    "en": "Look up Wall Street CN news and drivers of unusual A-share moves."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/wscnmcp-token.png",
+  "order": 20,
+  "examples": [
+    "今天有什么重要的财经资讯",
+    "今天有哪些大涨股",
+    "帮我查一下今天宁德时代为什么大涨"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "WSCN_API_KEY",
+        "label": "Wscn Api Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "Access Token"
+      }
+    ],
+    "docUrl": "https://wallstreetcn.com/org-mcp/token"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://xgb-mcp-api.xuangubao.cn/mcp",
+    "headers": {
+      "Authorization": "Bearer ${WSCN_API_KEY}"
+    }
+  }
+}

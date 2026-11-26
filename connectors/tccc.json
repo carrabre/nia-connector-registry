@@ -1,0 +1,57 @@
+{
+  "id": "tccc",
+  "kind": "mcp",
+  "name": {
+    "zh": "腾讯云联络中心",
+    "en": "Tencent Cloud Contact Center"
+  },
+  "description": {
+    "zh": "通过自然语言管理腾讯云联络中心 TCCC：应用实例、座席、技能组、号码、通话记录与语音 AI 智能体，并可检索官方文档。",
+    "en": "Manage Tencent Cloud Contact Center (TCCC) with natural language: applications, agents, skill groups, numbers, call records and voice AI agents, plus official docs search."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "stdio"
+  ],
+  "icon": "icons/tccc.svg",
+  "order": 1489,
+  "examples": [
+    "我有哪些 TCCC 应用，当前购买了多少个座席？",
+    "查一下这个应用下有哪些座席和技能组",
+    "把最近 24 小时的通话记录拉出来",
+    "帮我创建一个语音 AI 智能体，用于医疗慢病用药回访"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "TENCENTCLOUD_SECRET_ID",
+        "label": "SecretId",
+        "required": true,
+        "secret": true,
+        "labelZh": "SecretId"
+      },
+      {
+        "key": "TENCENTCLOUD_SECRET_KEY",
+        "label": "SecretKey",
+        "required": true,
+        "secret": true,
+        "labelZh": "SecretKey"
+      }
+    ],
+    "docUrl": "https://console.cloud.tencent.com/cam/capi"
+  },
+  "mcp": {
+    "transport": "stdio",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@tencentcloud/tccc-mcp-server"
+    ],
+    "env": {
+      "TENCENTCLOUD_SECRET_ID": "${TENCENTCLOUD_SECRET_ID}",
+      "TENCENTCLOUD_SECRET_KEY": "${TENCENTCLOUD_SECRET_KEY}"
+    }
+  }
+}

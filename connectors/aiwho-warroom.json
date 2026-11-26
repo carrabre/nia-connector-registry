@@ -1,0 +1,32 @@
+{
+  "id": "aiwho-warroom",
+  "kind": "mcp",
+  "name": {
+    "zh": "AIWHO 指挥台",
+    "en": "AIWHO War Room"
+  },
+  "description": {
+    "zh": "面向多 AI 协同的指挥台：把多个智能体与 GitHub、Grafana、Sentry、CI 的运行状态统一收口到作战室大屏，紧急事件自动触发语音播报，无需盯屏、无需来回切换窗口。",
+    "en": "Push alerts, task completion, new to-dos and blocking notices to the AIWHO War Room dashboard, with voice broadcast for urgent events."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/aiwho-warroom.svg",
+  "order": 1375,
+  "examples": [
+    "把这条构建失败的告警推到指挥台，标成紧急",
+    "推一条测试消息到指挥台，看看通不通",
+    "紧急告警要语音播报，其它级别只上屏不出声",
+    "帮我确认指挥台的自动播报装好了没，没装就装上"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://wr.aiwho.cn/api/v2/mcp"
+  }
+}

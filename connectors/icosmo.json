@@ -1,0 +1,32 @@
+{
+  "id": "icosmo",
+  "kind": "mcp",
+  "name": {
+    "zh": "icosmo 备案数据",
+    "en": "icosmo Filing Data"
+  },
+  "description": {
+    "zh": "查询icosmo内的化妆品备案数据，按产品、品牌、成分、生产企业检索。",
+    "en": "Search icosmo cosmetics filings by product, brand, ingredient or manufacturer."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/icosmo.png",
+  "order": 1593,
+  "examples": [
+    "搜索珀莱雅最近备案的护肤品，列出产品名、备案号和备案时间",
+    "蕴能集光曜净洁颜霜的备案情况和完整配方",
+    "含烟酰胺的美白精华有哪些，按备案时间从新到旧列 10 个",
+    "科丝美诗（中国）化妆品有限公司给哪些品牌代工，主要做什么品类"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://data.sappscie.com/v1/mcp"
+  }
+}

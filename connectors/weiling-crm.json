@@ -1,0 +1,31 @@
+{
+  "id": "weiling-crm",
+  "kind": "mcp",
+  "name": {
+    "zh": "卫瓴·协同 CRM",
+    "en": "WeiLing Collaboration CRM"
+  },
+  "description": {
+    "zh": "用自然语言查客户、看商机、写跟进，一句话分析总结客户情况。",
+    "en": "Look up customers, review opportunities, and log follow-ups in natural language — and get a customer summary in one sentence."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/weiling-crm.svg",
+  "order": 1609,
+  "examples": [
+    "帮我总结分析这个客户 XXX",
+    "给 XXX 写一条跟进记录：今天电话沟通了续约事宜",
+    "帮忙总结一下本月新建商机的推进情况"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://scrm-wx.weiling.cn/mcp"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "lawstar-legal-research",
+  "kind": "mcp",
+  "name": {
+    "zh": "法律之星法规检索",
+    "en": "Lawstar Legal Research"
+  },
+  "description": {
+    "zh": "查询中国大陆法律法规：按语义找相关法条、按法律名+条号取原文、按标题/地域列法规清单、核验法条引用真伪（幻觉识别）。有效治理大模型在法律领域的幻觉和时效问题。数据来自法律之星法规库。",
+    "en": "Query Chinese mainland laws: retrieve statute articles by name and article number, semantic search, list statutes by title/region, and verify legal citations against the Lawstar database."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/lawstar-legal-research.png",
+  "order": 1568,
+  "examples": [
+    "查一下民法典第一千零七十九条的原文",
+    "受贿罪怎么量刑？有什么法律规定",
+    "列一下北京市的房屋租赁相关法规",
+    "核验一下这句话里引用的刑法第二百六十四条是否准确"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "API_KEY",
+        "label": "API Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "API Key"
+      }
+    ],
+    "docUrl": "https://open.law-star.com/guide"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://api.law-star.com/mcp/point",
+    "headers": {
+      "Authorization": "Bearer ${API_KEY}"
+    }
+  }
+}

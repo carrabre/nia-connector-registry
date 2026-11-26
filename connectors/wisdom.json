@@ -1,0 +1,32 @@
+{
+  "id": "wisdom",
+  "kind": "mcp",
+  "name": {
+    "zh": "慧思听",
+    "en": "wisdom"
+  },
+  "description": {
+    "zh": "连接慧思听与 AI：浏览查找录音、读取转写和 AI 摘要、汇总会议纪要，并生成待办事项。",
+    "en": "Connect wisdom recordings with AI. Find recordings, read transcripts and AI summaries, and turn meetings into clear notes and action items."
+  },
+  "category": "office",
+  "tags": [
+    "office",
+    "streamable-http"
+  ],
+  "icon": "icons/wisdom.svg",
+  "order": 1450,
+  "examples": [
+    "查找本周会议名称包含“项目评审”的会议内容",
+    "周一周会的待办事项有哪些？",
+    "读取这场会议的转写，按说话人整理观点",
+    "帮我把这周的会议记录汇总成一份周报"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://api.wisdomuse.com/domestic/mcp"
+  }
+}

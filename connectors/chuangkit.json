@@ -1,0 +1,32 @@
+{
+  "id": "chuangkit",
+  "kind": "mcp",
+  "name": {
+    "zh": "创客贴 AI 创作",
+    "en": "Chuangkit"
+  },
+  "description": {
+    "zh": "一键调用创客贴强大的AI在线设计能力，一句话生成专业营销设计，覆盖海报、品牌logo、封面配图、小红书图文，电商等设计场景，支持图文分层可编辑，点选改字，让设计小白轻松做图做视频！",
+    "en": "Call Chuangkit's powerful AI online design capabilities in one click to create professional marketing designs from a single prompt. It covers posters, brand logos, cover images, Xiaohongshu graphics, e-commerce designs and more, with editable layered text and visuals plus point-and-click text editing, making it easy for anyone to create images and videos."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/chuangkit.svg",
+  "order": 35,
+  "examples": [
+    "设计一张课后托管招生海报，托管时间16:00-20:00",
+    "为我的咖啡品牌“COFFEE CAT”，输出一套简笔画风格品牌vi设计",
+    "以“云南7日游攻略”为主题，设计一张竖版旅游线路图",
+    "附件是我的产品照片，输出一套用于淘宝店铺的电商套图"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://gw.chuangkit.com/aigc/api/agent/mcp"
+  }
+}

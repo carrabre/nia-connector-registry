@@ -1,0 +1,45 @@
+{
+  "id": "meo-xiaoyuan",
+  "kind": "mcp",
+  "name": {
+    "zh": "出海精灵·小元",
+    "en": "Xiaoyuan AI"
+  },
+  "description": {
+    "zh": "面向中国外贸企业的 AI 出海助手：搜买家、盘客户、查同行、看市场数据，给出买家清单与跟进建议。",
+    "en": "AI export assistant for Chinese companies: find buyers, review customers, research peers and markets, and deliver buyer lists with follow-up advice."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/meo-xiaoyuan.png",
+  "order": 1181,
+  "examples": [
+    "帮我找德国做咖啡机采购的买家，并看联系人",
+    "按公司名查一下这家客户的一客一档和出口国",
+    "我们类目在美国有哪些同行展商",
+    "查 HS 847130 近三年中国对美国的出口额"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "API_KEY",
+        "label": "API Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "API Key"
+      }
+    ],
+    "docUrl": "https://xyconsole.tradechina.com/key"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp_xy.tradechina.com/mcp",
+    "headers": {
+      "Authorization": "Bearer ${API_KEY}"
+    }
+  }
+}

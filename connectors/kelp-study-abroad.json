@@ -1,0 +1,43 @@
+{
+  "id": "kelp-study-abroad",
+  "kind": "mcp",
+  "name": {
+    "zh": "KELP 留学AI",
+    "en": "KELP Study Abroad AI"
+  },
+  "description": {
+    "zh": "专为留学顾问打造：智能网申、择校规划与文书打磨，直连 KELP 顾问宝与全球名校录取案例库。",
+    "en": "AI Copilot for Study Abroad Advisors: application, school planning, and dossier archiving with real offer cases."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/kelp-study-abroad.svg",
+  "order": 1565,
+  "examples": [
+    "帮我查询香港大学金融硕士的申请要求与截止时间",
+    "学生本科211均分86想申请英国QS前50，检索相似真实录取案例",
+    "将本地电脑上的学生张三在读证明与成绩单归档入库到顾问宝"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "KELP_TOKEN",
+        "label": "Kelp Token",
+        "required": true,
+        "secret": true,
+        "labelZh": "KELP 访问凭据 (Token)"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://api.kelpoffer.com/api/v1/mcp",
+    "headers": {
+      "Authorization": "Bearer ${KELP_TOKEN}"
+    }
+  }
+}

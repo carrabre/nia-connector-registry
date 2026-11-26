@@ -1,0 +1,41 @@
+{
+  "id": "tushare",
+  "kind": "mcp",
+  "name": {
+    "zh": "Tushare",
+    "en": "Tushare"
+  },
+  "description": {
+    "zh": "Tushare 金融数据服务，支持 A股、指数、ETF/基金、财务、估值、资金流、公告新闻、板块概念与宏观数据等研究工作。",
+    "en": "Tushare provides financial data for research, covering A-shares, indices, ETFs/funds, financials, valuations, capital flows, announcements and news, sector concepts, and macroeconomic data."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/tushare.svg",
+  "order": 46,
+  "examples": [
+    "获取沪深300指数最新的行情数据",
+    "帮我查询最近三天涨势最好的10只股票",
+    "看下茅台今年以来涨了多少",
+    "帮我找高 ROE 低负债的公司"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "TUSHARE_TOKEN",
+        "label": "Tushare Token",
+        "required": true,
+        "secret": true,
+        "labelZh": "Tushare Token"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://api.tushare.pro/mcp/?token=${TUSHARE_TOKEN}"
+  }
+}

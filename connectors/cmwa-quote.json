@@ -1,0 +1,32 @@
+{
+  "id": "cmwa-quote",
+  "kind": "mcp",
+  "name": {
+    "zh": "招财多元宝",
+    "en": "CMWA Multi-Linked Quote"
+  },
+  "description": {
+    "zh": "招商财富多元挂钩业务场外衍生品询价报价工具。当用户提到「询价」「报价」「待报价结构」「拉取询价单」「今日询价」「招财多元宝」时使用，通过自然语言查询询价需求、提交报价、导出 Excel，并打开询价报价完成可视化操作。",
+    "en": "CMWA multi-linked business OTC derivatives inquiry and quote tool. Use when the user mentions inquiry, quote, pending quote structures, today's inquiries, or 招财多元宝. Queries OTC derivatives inquiries, submits quotes, exports Excel, and opens the inquiry quote page for visual operations."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/cmwa-quote.svg",
+  "order": 1297,
+  "examples": [
+    "查一下今天的询价",
+    "看看还有哪些待报价的结构",
+    "帮我打开询价报价",
+    "把这批报价导成 Excel"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://t.cmwachina.com/its-enquiry-wx/mcp"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "notion",
+  "kind": "mcp",
+  "name": {
+    "zh": "Notion",
+    "en": "Notion"
+  },
+  "description": {
+    "zh": "搜索、读取与更新 Notion 页面、数据库记录和评论。",
+    "en": "Search, read and update Notion pages, database records and comments."
+  },
+  "category": "office",
+  "tags": [
+    "office",
+    "streamable-http"
+  ],
+  "icon": "icons/notion.png",
+  "order": 11,
+  "examples": [
+    "找出工作区中最近更新的入职手册",
+    "在项目数据库里列出本周到期但尚未完成的任务"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.notion.com/mcp"
+  }
+}

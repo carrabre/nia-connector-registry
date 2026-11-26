@@ -1,0 +1,32 @@
+{
+  "id": "lingmao-scm-cloud",
+  "kind": "mcp",
+  "name": {
+    "zh": "领猫 SCM Cloud",
+    "en": "Lingmao SCM Cloud"
+  },
+  "description": {
+    "zh": "用自然语言查询和操作领猫 SCM Cloud 服装供应链系统：采购单、款式档案、物料、仓储、质检、财务共 56 个模块，按模块授权，写操作全程审计；内置业务知识库问答，字段口径与操作前提有据可依。",
+    "en": "Natural-language access to Lingmao SCM Cloud: purchase orders, styles, materials, warehousing, QC."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/lingmao-scm-cloud.svg",
+  "order": 1538,
+  "examples": [
+    "查一下本月还没审核的采购单有哪些",
+    "把采购单 PO2026080001 的物料到位情况列出来",
+    "款式 STY-1024 的 SKU 和吊牌价是多少",
+    "预约单的可入库数量是怎么算的"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.scm321.com/scm-cloud/mcp"
+  }
+}

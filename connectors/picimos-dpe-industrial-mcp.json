@@ -1,0 +1,37 @@
+{
+  "id": "picimos-dpe-industrial-mcp",
+  "kind": "mcp",
+  "name": {
+    "zh": "DPE 数字样机",
+    "en": "DPE Digital Prototype Editor"
+  },
+  "description": {
+    "zh": "DPE赋形是国产自研的AI原生Web3D数字样机与数字孪生开发平台，面向能源和智能制造，以轻量化、跨终端、多并发能力，支撑数字样机、仿真培训、数字化交付及数字孪生业务应用的构建与发布。",
+    "en": "DPE Fuxing is an independently developed Chinese AI-native Web3D platform for digital prototypes and digital twins. Serving energy and intelligent manufacturing, it supports the creation and publication of digital prototypes, simulation training, digital handover and digital-twin applications through lightweight, cross-device and concurrent-use capabilities."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "stdio"
+  ],
+  "icon": "icons/picimos-dpe-industrial-mcp.svg",
+  "order": 1382,
+  "examples": [
+    "按给出的尺寸创建参数化模型和基础几何，组织可编辑场景。",
+    "修改指定模型的材质与演示序列，检查实际播放效果。",
+    "制作设备图表和控制按钮，保存后重新打开继续编辑。"
+  ],
+  "auth": {
+    "mode": "none"
+  },
+  "mcp": {
+    "transport": "stdio",
+    "command": "npx",
+    "args": [
+      "--yes",
+      "--package",
+      "https://dp.picimos.com/mcp/packages/dpe-mcp-gateway-7.9.175-9b90cea9297a47ab.tgz",
+      "dpe-mcp-gateway"
+    ]
+  }
+}

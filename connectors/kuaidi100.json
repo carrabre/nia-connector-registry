@@ -1,0 +1,42 @@
+{
+  "id": "kuaidi100",
+  "kind": "mcp",
+  "name": {
+    "zh": "快递100",
+    "en": "Kuaidi100"
+  },
+  "description": {
+    "zh": "通过自然语言完成物流轨迹查询、快递单号识别、时效与运费预估。",
+    "en": "Query logistics tracking, identify carriers by waybill number, and estimate delivery time and shipping cost with natural language."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/kuaidi100.svg",
+  "order": 7,
+  "examples": [
+    "查一下单号 12345678 的最新物流轨迹",
+    "帮我识别这个单号 75280943769321 是哪家快递",
+    "顺丰从深圳到杭州寄 3kg,大概多少钱?",
+    "圆通从北京寄到上海,几天能到?"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "KUAIDI100_API_KEY",
+        "label": "API Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "API Key"
+      }
+    ],
+    "docUrl": "https://api.kuaidi100.com/manager/v2/query/overview"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://api.kuaidi100.com/mcp/streamable?key=${KUAIDI100_API_KEY}"
+  }
+}

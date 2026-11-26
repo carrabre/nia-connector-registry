@@ -1,0 +1,34 @@
+{
+  "id": "emr-query",
+  "kind": "cli",
+  "name": {
+    "zh": "弹性MapReduce",
+    "en": "Elastic MapReduce"
+  },
+  "description": {
+    "zh": "通过CLI实现弹性 MapReduce 集群、节点、服务、作业、监控、YARN 调度、自动扩缩容、用户与配置等查询。",
+    "en": "Query Elastic MapReduce (EMR) clusters, nodes, services, jobs, monitoring, YARN scheduling, auto-scaling, users, and configurations via CLI."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "command-line"
+  ],
+  "icon": "icons/emr-query.svg",
+  "order": 1059,
+  "examples": [
+    "查看我所有的 EMR 集群列表",
+    "查询集群 emr-e3orculh 的节点信息",
+    "获取最近一天的 Spark 查询任务",
+    "查看集群的巡检结果和 EMR 事件"
+  ],
+  "auth": {
+    "mode": "cli-auth"
+  },
+  "cli": {
+    "binary": "tccli",
+    "install": "python -m pip install --upgrade tccli",
+    "versionCommand": "tccli --version",
+    "authCommand": "tccli auth login"
+  }
+}

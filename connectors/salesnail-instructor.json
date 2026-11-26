@@ -1,0 +1,32 @@
+{
+  "id": "salesnail-instructor",
+  "kind": "mcp",
+  "name": {
+    "zh": "SalesNail AI 销售沙盘",
+    "en": "SalesNail AI Sales Simulation"
+  },
+  "description": {
+    "zh": "为销售内训、销售年会和经销商大会定制 AI 大客户销售沙盘，支持分组演练、讲师带教与证据化复盘，帮助销售、售前和交付团队练习客户决策链分析与协同推进。",
+    "en": "Turn sales training, kickoffs, and dealer conferences into AI-customized B2B sales simulations, with team practice, instructor facilitation, and evidence-backed debriefs."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/salesnail-instructor.svg",
+  "order": 1229,
+  "examples": [
+    "给制造业销售团队设计半天的大客户销售沙盘培训，重点练习客户决策链分析和团队协同，先给我方案",
+    "80 人销售年会不想只听报告，帮我设计一场分组销售沙盘，先列出流程、分组和准备事项",
+    "经销商大会上想让厂家和经销商混编组队，练习联合攻单，帮我设计贴近行业的销售沙盘",
+    "销售、售前和交付总是配合不到一起，帮我设计客户情境沙盘，练习信息共享、资源取舍和推进节奏"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://sn.long-arena.com/mcp"
+  }
+}

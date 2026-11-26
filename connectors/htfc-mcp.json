@@ -1,0 +1,45 @@
+{
+  "id": "htfc-mcp",
+  "kind": "mcp",
+  "name": {
+    "zh": "华泰期货",
+    "en": "Huatai Futures"
+  },
+  "description": {
+    "zh": "华泰期货提供的期货行情查询、交易所公告与品种知识服务，并提供期货开户导流入口，帮助用户快速获取市场资讯并完成预约开户。",
+    "en": "Huatai Futures services for futures market quotes, exchange announcements, and variety knowledge, with an account opening entry that helps users access market information and book an appointment quickly."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/htfc-mcp.png",
+  "order": 43,
+  "examples": [
+    "看看沪金主力合约最近的K线走势，帮我解读一下",
+    "查一下螺纹钢 2026-09-01 到 2026-10-20 的品种事件",
+    "帮我查上期所最近一个月的交易所公告",
+    "查一下 AU.SHF 和 RB.SHF 现在的行情"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "QIYINGTONG_API_KEY",
+        "label": "Qiyingtong API Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "期赢通 API Key"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://htqhapp.htfc.com/applet/servlet/external/1207033",
+    "headers": {
+      "X-API-KEY": "${QIYINGTONG_API_KEY}",
+      "X-MCP-CREDENTIAL-MODE": "header"
+    }
+  }
+}

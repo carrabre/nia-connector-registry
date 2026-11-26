@@ -1,0 +1,43 @@
+{
+  "id": "pack-bi",
+  "kind": "mcp",
+  "name": {
+    "zh": "派可BI",
+    "en": "Pack BI"
+  },
+  "description": {
+    "zh": "通过自然语言查询派可BI中的指标：搜索指标、查看维度与度量、按条件取数，并返回结构化结果。",
+    "en": "Query Pack BI with natural language: search metrics, inspect dimensions and measures, and run structured queries."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/pack-bi.svg",
+  "order": 1418,
+  "examples": [
+    "派可BI里有哪些指标",
+    "查一下「商品发布量分析」的维度和度量",
+    "按公司看每家的收入是多少"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "BI_SECRET_KEY",
+        "label": "MCP Secret Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "MCP 密钥"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://portal.packbi.com/dw/bimcp/mcp",
+    "headers": {
+      "Authorization": "Bearer ${BI_SECRET_KEY}"
+    }
+  }
+}

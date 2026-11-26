@@ -1,0 +1,31 @@
+{
+  "id": "lxcloud",
+  "kind": "mcp",
+  "name": {
+    "zh": "励销CRM",
+    "en": "LX Client"
+  },
+  "description": {
+    "zh": "用自然语言查询和录入励销CRM线索、客户、商机、合同、产品、回款开票、跟进记录等业务数据，轻松搞定销售全链路工作。",
+    "en": "Use natural language to query and enter business data such as leads, customers, opportunities, contracts, products, payment collection and invoicing, follow-up records, and more in LXCRM."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/lxcloud.png",
+  "order": 1245,
+  "examples": [
+    "搜一下上周新增了多少客户",
+    "把我名下超过30天没跟进的客户列举出来",
+    "把上传的资料内容写入跟进记录"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.weiwenjia.com/mcp-servers/lxcloud"
+  }
+}

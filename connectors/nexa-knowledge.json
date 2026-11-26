@@ -1,0 +1,65 @@
+{
+  "id": "nexa-knowledge",
+  "kind": "mcp",
+  "name": {
+    "zh": "Nexa Knowledge",
+    "en": "Nexa Knowledge"
+  },
+  "description": {
+    "zh": "Nexa Knowledge MCP：用自然语言查询 Nexa Knowledge 中的数据表、业务数据和业务知识。",
+    "en": "Nexa Knowledge MCP: query tables, data and business knowledge in Nexa Knowledge with natural language."
+  },
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "stdio"
+  ],
+  "icon": "icons/nexa-knowledge.png",
+  "order": 1527,
+  "examples": [
+    "我能查哪些数据世界，每个里面有哪些表",
+    "按国家统计发票总金额，取前 5",
+    "客户表和发票表怎么关联，各有哪些字段",
+    "知识库里关于退款规则是怎么写的"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "TENCENTCLOUD_SECRET_ID",
+        "label": "Tencentcloud Secret Id",
+        "required": true,
+        "secret": true,
+        "labelZh": "SecretId"
+      },
+      {
+        "key": "TENCENTCLOUD_SECRET_KEY",
+        "label": "Tencentcloud Secret Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "SecretKey"
+      },
+      {
+        "key": "NEXA_ENDPOINT",
+        "label": "API Endpoint",
+        "required": true,
+        "secret": true,
+        "labelZh": "API 地址"
+      }
+    ],
+    "docUrl": "https://console.cloud.tencent.com/cam/capi"
+  },
+  "mcp": {
+    "transport": "stdio",
+    "command": "npx",
+    "args": [
+      "-y",
+      "nexa-knowledge-mcp@0.1.0-beta.1"
+    ],
+    "env": {
+      "TENCENTCLOUD_SECRET_ID": "${TENCENTCLOUD_SECRET_ID}",
+      "TENCENTCLOUD_SECRET_KEY": "${TENCENTCLOUD_SECRET_KEY}",
+      "NEXA_ENDPOINT": "${NEXA_ENDPOINT}"
+    }
+  }
+}

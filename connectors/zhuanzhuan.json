@@ -1,0 +1,32 @@
+{
+  "id": "zhuanzhuan",
+  "kind": "mcp",
+  "name": {
+    "zh": "转转二手助手",
+    "en": "Zhuanzhuan Assistant"
+  },
+  "description": {
+    "zh": "买卖二手用转转。可找二手好物、查成交行情、拍照估价上门回收，支持手机数码、奢侈品、兴趣好物与二手车。",
+    "en": "Buy and sell used goods on Zhuanzhuan. Find listings, check market prices and trends, or snap a photo for valuation with door-to-door pickup."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/zhuanzhuan.svg",
+  "order": 12,
+  "examples": [
+    "帮我找一台预算三千到四千的 iPhone 15",
+    "这台 iPhone 15 能卖多少钱",
+    "查一下 iPhone 15 Pro 256G 的二手行情",
+    "帮我看看我的订单和物流"
+  ],
+  "auth": {
+    "mode": "none"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.zhuanzhuan.com/zai/zai-transfer"
+  }
+}

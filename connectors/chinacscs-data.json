@@ -1,0 +1,44 @@
+{
+  "id": "chinacscs-data",
+  "kind": "mcp",
+  "name": {
+    "zh": "中证数智-企业数据查询",
+    "en": "CSCS Enterprise Data Query"
+  },
+  "description": {
+    "zh": "一站式企业数据查询：工商登记、股东投资、司法涉诉、行政处罚、财务报表与财务指标、企业舆情、区域经济指标。支持自然语言直接提问，70+ 个数据工具智能匹配，无需构造查询参数。",
+    "en": "One-stop enterprise data queries: business registration, shareholders, litigation, administrative penalties, financial statements and indicators, corporate news, and regional economic indicators. Ask in natural language — 70+ data tools smart-matched with no query parameters needed."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/chinacscs-data.png",
+  "order": 1394,
+  "examples": [
+    "查询贵州茅台的工商登记信息和股东构成",
+    "查看某企业近三年的财务报表和主要财务指标",
+    "帮我排查某公司有没有失信记录和行政处罚"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "CSCS_API_KEY",
+        "label": "Cscs Api Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "API Key"
+      }
+    ],
+    "docUrl": "https://ds.chinacscs.com/dashboard/api-keys"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://ds-mcp.chinacscs.com/common_query",
+    "headers": {
+      "Authorization": "${CSCS_API_KEY}"
+    }
+  }
+}

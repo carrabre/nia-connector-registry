@@ -1,0 +1,32 @@
+{
+  "id": "investoday-finance-data",
+  "kind": "mcp",
+  "name": {
+    "zh": "今日投资金融数据",
+    "en": "Investoday Financial Data"
+  },
+  "description": {
+    "zh": "查询 A 股、港股、基金、指数、行情、财务、公告、研报、宏观经济、板块主题和产业链等金融数据与投研信息。",
+    "en": "Query Chinese financial-market and investment-research data, including A-shares, Hong Kong stocks, funds, indices, quotes, financials, announcements, research reports, macroeconomics, sectors, themes, and industry chains."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/investoday-finance-data.png",
+  "order": 1194,
+  "examples": [
+    "查询贵州茅台最近一个月的行情走势",
+    "用折线图对比沪深 300 和中证 500 最近一年的表现",
+    "查看宁德时代最近一期财务数据和估值指标",
+    "查询本周表现最强的申万一级行业"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://data-api.investoday.net/data/mcp"
+  }
+}

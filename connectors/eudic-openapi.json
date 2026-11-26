@@ -1,0 +1,52 @@
+{
+  "id": "eudic-openapi",
+  "kind": "mcp",
+  "name": {
+    "zh": "欧路词典系列",
+    "en": "Eudic Dictionaries"
+  },
+  "description": {
+    "zh": "通过自然语言管理欧路词典、法语助手、德语助手或西语助手中的生词本、笔记、例句和个人语料。",
+    "en": "Manage vocabulary lists, notes, example sentences, and personal vocabulary in Eudic dictionary apps."
+  },
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "streamable-http"
+  ],
+  "icon": "icons/eudic-openapi.png",
+  "order": 40,
+  "examples": [
+    "查看我的生词本分类",
+    "把这篇文章里的重点词汇整理出来",
+    "把 abandon 加入默认生词本并附上这个例句",
+    "查看最近 30 天还没收藏到生词本的语料"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "EUDIC_TOKEN",
+        "label": "OpenAPI Token",
+        "required": true,
+        "secret": true,
+        "labelZh": "OpenAPI Token"
+      },
+      {
+        "key": "EUDIC_LANGUAGE",
+        "label": "App language",
+        "required": true,
+        "secret": false,
+        "labelZh": "应用语言"
+      }
+    ],
+    "docUrl": "https://my.eudic.net/OpenAPI/Authorization"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://api.frdic.com/${EUDIC_LANGUAGE}/mcp",
+    "headers": {
+      "Authorization": "NIS ${EUDIC_TOKEN}"
+    }
+  }
+}

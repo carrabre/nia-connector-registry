@@ -1,0 +1,60 @@
+{
+  "id": "saas-mcp",
+  "kind": "mcp",
+  "name": {
+    "zh": "机械指挥官",
+    "en": "Machine Commander"
+  },
+  "description": {
+    "zh": "查询机械指挥官租户内的业务数据和报表。",
+    "en": "Query tenant business data and reports in Machine Commander."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/saas-mcp.png",
+  "order": 1561,
+  "examples": [
+    "我是谁，当前在哪个租户",
+    "这个租户有哪些角色",
+    "查一下本月的超速报警",
+    "列出昨天的全部机械报警"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "SAAS_USERNAME",
+        "label": "Account",
+        "required": true,
+        "secret": false,
+        "labelZh": "账号"
+      },
+      {
+        "key": "SAAS_PASSWORD",
+        "label": "Password",
+        "required": true,
+        "secret": true,
+        "labelZh": "密码"
+      },
+      {
+        "key": "SAAS_TENANT_ID",
+        "label": "Tenant ID",
+        "required": false,
+        "secret": false,
+        "labelZh": "租户 ID"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://saas-gateway.zhgcloud.com/saas-ext-mcp/mcp",
+    "headers": {
+      "X-Saas-Username": "${SAAS_USERNAME}",
+      "X-Saas-Password": "${SAAS_PASSWORD}",
+      "X-Saas-Tenant-Id": "${SAAS_TENANT_ID}"
+    }
+  }
+}

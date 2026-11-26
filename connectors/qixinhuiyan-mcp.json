@@ -1,0 +1,31 @@
+{
+  "id": "qixinhuiyan-mcp",
+  "kind": "mcp",
+  "name": {
+    "zh": "启信慧眼",
+    "en": "Qixinhuiyan"
+  },
+  "description": {
+    "zh": "通过启信慧眼 MCP 接入企业全景数据能力，支持用户用自然语言完成企业搜索、工商画像、风险识别、经营动态、知识产权等商业情报分析。",
+    "en": "Connect to Qixinhuiyan's comprehensive enterprise data capabilities through Qixinhuiyan MCP, enabling users to use natural language for company search, business profiling, risk identification, business updates, intellectual property, and other business intelligence analysis."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/qixinhuiyan-mcp.png",
+  "order": 78,
+  "examples": [
+    "查询上海合合信息科技股份有限公司的注册信息",
+    "查询上海合合信息科技股份有限公司的股东信息",
+    "查询上海合合信息科技股份有限公司近30天的招投标信息"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.qixin.com/mcp"
+  }
+}

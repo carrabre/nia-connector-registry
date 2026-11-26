@@ -1,0 +1,32 @@
+{
+  "id": "datahub",
+  "kind": "mcp",
+  "name": {
+    "zh": "DataHub",
+    "en": "DataHub"
+  },
+  "description": {
+    "zh": "用自然语言发现并运行 Data App，跟踪执行状态与费用，读取结构化结果并管理历史运行。",
+    "en": "Discover and run Data Apps, track execution and costs, and retrieve structured results."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/datahub.png",
+  "order": 1242,
+  "examples": [
+    "帮我找一个能采集电商商品信息的 Data App",
+    "查看这个 Data App 的输入参数、输出字段和计费方式",
+    "用这些参数运行 Data App，最多返回 100 条数据",
+    "查看刚才那次运行的状态和费用"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp-v2.bazhuayu.com/"
+  }
+}

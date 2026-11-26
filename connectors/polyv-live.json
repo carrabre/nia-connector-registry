@@ -1,0 +1,30 @@
+{
+  "id": "polyv-live",
+  "kind": "mcp",
+  "name": {
+    "zh": "保利威直播助手",
+    "en": "POLYV Live"
+  },
+  "description": {
+    "zh": "管理直播频道、观看条件、商品和回放，并查询直播数据。",
+    "en": "Manage livestream channels, viewing rules, products and replays, and query performance data."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/polyv-live.png",
+  "order": 63,
+  "examples": [
+    "查找上周公开课的直播回放",
+    "汇总最近三场直播的观看人数"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://labs-api.polyv.net/mcp"
+  }
+}

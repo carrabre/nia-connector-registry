@@ -1,0 +1,31 @@
+{
+  "id": "58pic-qiantu-ai",
+  "kind": "mcp",
+  "name": {
+    "zh": "千图 AI",
+    "en": "Qiantu AI"
+  },
+  "description": {
+    "zh": "检索设计素材并生成和编辑图像。",
+    "en": "Find design assets and generate or edit images."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/58pic-qiantu-ai.png",
+  "order": 33,
+  "examples": [
+    "搜索适合秋季营销海报的正版素材，并给出三种创意方向",
+    "生成一张 16:9 的科技发布会主视觉，先说明预计积分消耗",
+    "读取我的海报工作流，保留原有节点结构并创建一个春日版本"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.58pic.com/mcp"
+  }
+}

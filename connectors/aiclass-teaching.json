@@ -1,0 +1,31 @@
+{
+  "id": "aiclass-teaching",
+  "kind": "mcp",
+  "name": {
+    "zh": "腾讯未来教室",
+    "en": "Tencent Future Classroom"
+  },
+  "description": {
+    "zh": "接入腾讯未来教室（aiclass）：查询未来教室课程列表、把 AI 生成的图片以「教学打卡」发布到未来教室小程序、对输出结果提交反馈。",
+    "en": "Access Tencent Future Classroom (aiclass): list your courses, publish AI-generated images as study check-in posts, and submit feedback on results."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/aiclass-teaching.png",
+  "order": 1168,
+  "examples": [
+    "查看我在未来教室的课程",
+    "把这几张图片发布到XX课程的教学打卡",
+    "对这个结果不满意，我要反馈"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://aiclass.qq.com/mcp"
+  }
+}

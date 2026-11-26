@@ -1,0 +1,30 @@
+{
+  "id": "jushuitan-workorder",
+  "kind": "mcp",
+  "name": {
+    "zh": "聚工单审核助手",
+    "en": "Jushuitan Work Order Review"
+  },
+  "description": {
+    "zh": "巡检待审核工单，核对图片与工单内容并整理审核建议。",
+    "en": "Review pending work orders, compare images with work order records and suggest checks."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/jushuitan-workorder.png",
+  "order": 1124,
+  "examples": [
+    "汇总待审核工单及各自的主要异常",
+    "检查这张退货图片与工单描述是否一致"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://dbaojob.erp321.com/mcp/workorder"
+  }
+}

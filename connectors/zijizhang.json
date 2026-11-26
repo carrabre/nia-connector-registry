@@ -1,0 +1,33 @@
+{
+  "id": "zijizhang",
+  "kind": "cli",
+  "name": {
+    "zh": "自记账",
+    "en": "ZijiZhang"
+  },
+  "description": {
+    "zh": "连接自记账，处理记账待办事项，完成记账报税，实时查企业账、财务报表。",
+    "en": "Connect to self-booking, handle booking tasks, complete booking and tax filing, and check enterprise accounts and financial statements in real time."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "command-line"
+  ],
+  "icon": "icons/zijizhang.png",
+  "order": 80,
+  "examples": [
+    "绑定我的自记账账号并列出公司待办",
+    "查一下珠海公司 2026 年 4 月的待办清单",
+    "生成 2026 年 3 月的工资单"
+  ],
+  "auth": {
+    "mode": "cli-auth"
+  },
+  "cli": {
+    "binary": "zijizhang-cli",
+    "install": "python -m pip install --upgrade zijizhang-cli",
+    "authCommand": "zijizhang-cli account create_auth_url",
+    "checkCommand": "zijizhang-cli account get_cpy_list"
+  }
+}

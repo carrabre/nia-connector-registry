@@ -1,0 +1,30 @@
+{
+  "id": "tencent-cloudbase",
+  "kind": "mcp",
+  "name": {
+    "zh": "腾讯云 CloudBase",
+    "en": "Tencent CloudBase"
+  },
+  "description": {
+    "zh": "管理云开发资源，包括数据库、云函数、云存储和应用部署。",
+    "en": "Manage cloud application resources including databases, functions, storage and deployments."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/tencent-cloudbase.png",
+  "order": 16,
+  "examples": [
+    "列出 CloudBase 环境及每个环境的云函数",
+    "检查当前云托管服务的部署状态"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://tcb-api.cloud.tencent.com/mcp/v1"
+  }
+}

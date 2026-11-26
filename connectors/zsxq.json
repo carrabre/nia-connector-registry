@@ -1,0 +1,35 @@
+{
+  "id": "zsxq",
+  "kind": "cli",
+  "name": {
+    "zh": "知识星球",
+    "en": "Zsxq"
+  },
+  "description": {
+    "zh": "用自然语言管理知识星球：浏览星球内容、发帖评论、搜索主题、回答问题、管理笔记、查看用户信息。",
+    "en": "Manage Zsxq knowledge communities with natural language: browse groups, post topics, comment, answer questions, search content, manage notes, and view user profiles."
+  },
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "command-line"
+  ],
+  "icon": "icons/zsxq.svg",
+  "order": 22,
+  "examples": [
+    "列出我加入的所有星球",
+    "帮我在「生财有术」搜索关于「跨境电商」的主题",
+    "帮我发一篇帖子，标题是「今天的学习心得」",
+    "查看我的知识星球用户资料"
+  ],
+  "auth": {
+    "mode": "cli-auth"
+  },
+  "cli": {
+    "binary": "zsxq-cli",
+    "install": "npm install -g zsxq-cli",
+    "versionCommand": "zsxq-cli --version",
+    "authCommand": "zsxq-cli auth login --no-wait",
+    "checkCommand": "zsxq-cli auth status"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ofdh-doc-convert",
+  "kind": "mcp",
+  "name": {
+    "zh": "OFD 文档转换",
+    "en": "OFD Document Converter"
+  },
+  "description": {
+    "zh": "调用 ofdh.cn 在线转换服务，支持 OFD 与 PDF、Word、图片互转，并可提取 OFD 正文文本，适用于政务、企业等国产版式文档场景。",
+    "en": "Convert between OFD, PDF, Word and images via the ofdh.cn online service, and extract text from OFD documents for government, enterprise and other Chinese e-document scenarios."
+  },
+  "category": "office",
+  "tags": [
+    "office",
+    "streamable-http"
+  ],
+  "icon": "icons/ofdh-doc-convert.svg",
+  "order": 1266,
+  "examples": [
+    "把这份 OFD 文件转成 PDF",
+    "帮我提取这份 OFD 文档里的全部文字",
+    "把这个 PDF 转换成国产 OFD 格式",
+    "把 OFD 转成 Word 方便我编辑"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "API_KEY",
+        "label": "API Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "API Key"
+      }
+    ],
+    "docUrl": "https://www.ofdh.cn/mcp-keys"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://www.ofdh.cn/mcp",
+    "headers": {
+      "Authorization": "Bearer ${API_KEY}"
+    }
+  }
+}

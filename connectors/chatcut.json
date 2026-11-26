@@ -1,0 +1,35 @@
+{
+  "id": "chatcut",
+  "kind": "mcp",
+  "name": {
+    "zh": "ChatCut",
+    "en": "ChatCut"
+  },
+  "description": {
+    "zh": "通过本地桥接操作 ChatCut 剪辑工作区。需在同一台 macOS 或 Windows 设备安装并打开桌面应用。",
+    "en": "Connect to a local ChatCut editing workspace. Requires the desktop app to be installed and opened on the same Mac or Windows device."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "stdio"
+  ],
+  "icon": "icons/chatcut.png",
+  "order": 1163,
+  "examples": [
+    "整理当前视频项目里的素材",
+    "根据这段口播规划分段和字幕"
+  ],
+  "auth": {
+    "mode": "none",
+    "docUrl": "https://www.npmjs.com/package/chatcut-desktop-mcp"
+  },
+  "mcp": {
+    "transport": "stdio",
+    "command": "npx",
+    "args": [
+      "-y",
+      "chatcut-desktop-mcp@0.1.1"
+    ]
+  }
+}

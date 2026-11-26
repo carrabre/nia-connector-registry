@@ -1,0 +1,29 @@
+{
+  "id": "wolters-kluwer-law",
+  "kind": "mcp",
+  "name": {
+    "zh": "威科先行",
+    "en": "WoltersKluwer"
+  },
+  "description": {
+    "zh": "威科先行依托全面、准确、及时更新的法规、案例等法律数据研发的MCP服务，支持语义检索、关键词检索等场景。",
+    "en": "Built on Wolters Kluwer China's authoritative and real-time legal database, MCP service facilitates diverse search capabilities such as semantic and keyword retrieval."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "examples": [
+    "检索与试用期解除劳动合同相关的现行法规，列出条文出处。",
+    "查找近三年关于竞业限制补偿的裁判案例，整理争议焦点和法院认定。"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.wkinfo.com.cn/mcp-servers/integrated/"
+  },
+  "order": 49
+}

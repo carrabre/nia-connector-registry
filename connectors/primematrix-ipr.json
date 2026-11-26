@@ -1,0 +1,44 @@
+{
+  "id": "primematrix-ipr",
+  "kind": "mcp",
+  "name": {
+    "zh": "质数幻方·知识产权",
+    "en": "Prime Matrix Intellectual Property"
+  },
+  "description": {
+    "zh": "提供企业专利、作品著作权、软件著作权、商标和网站备案等公开知识产权信息查询服务。",
+    "en": "Query public corporate intellectual-property data including patents, work copyrights, software copyrights, trademarks, and internet-service registrations."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/primematrix-ipr.svg",
+  "order": 1403,
+  "examples": [
+    "查询某企业公开的专利信息",
+    "查看某企业的软件著作权和作品著作权",
+    "汇总某企业的商标及网站备案信息"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "API_KEY",
+        "label": "Api Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "API Key"
+      }
+    ],
+    "docUrl": "https://mcp.yidian.cn/dashboard/api-keys"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.yidian.cn/mcp/ipr",
+    "headers": {
+      "Authorization": "Bearer ${API_KEY}"
+    }
+  }
+}

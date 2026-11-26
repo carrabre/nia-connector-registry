@@ -1,0 +1,31 @@
+{
+  "id": "beishujiang",
+  "kind": "mcp",
+  "name": {
+    "zh": "背书匠",
+    "en": "Beishujiang"
+  },
+  "description": {
+    "zh": "根据 PDF 或文字材料进行背书挖空、分块、知识点提取和出题，并生成离线背书页面及答题卡片。",
+    "en": "Create recitation exercises and quizzes from PDFs or text, and generate offline learning pages."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/beishujiang.svg",
+  "order": 1537,
+  "examples": [
+    "把这篇文章关键词挖空 40%，生成背书页面。",
+    "根据这段材料出 10 道单选题，生成答题卡片。",
+    "提取这份材料的知识点，按重要程度排序。"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://aibg.api.hnzsjkj.com/fame-bsj-api/mcp"
+  }
+}

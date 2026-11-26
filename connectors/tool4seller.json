@@ -1,0 +1,32 @@
+{
+  "id": "tool4seller",
+  "kind": "mcp",
+  "name": {
+    "zh": "tool4seller 亚马逊运营助手",
+    "en": "tool4seller"
+  },
+  "description": {
+    "zh": "连接亚马逊经营数据，分析销售、利润与库存，并在确认后创建或调整广告。",
+    "en": "Connect your Amazon seller data to analyze performance and create or adjust ads with your confirmation."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/tool4seller.png",
+  "order": 1567,
+  "examples": [
+    "查看我的店铺最近七天的销售额和利润",
+    "检查哪些商品有缺货或库存积压风险",
+    "查看最近30天的投放表现，把ACoS高于50%的正向投放竞价下调10%，先展示计划，等我确认后再执行",
+    "帮我为新品创建一套SP自动广告，先询问缺失信息，每个写入阶段先展示计划并等待确认"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://das-server.tool4seller.cn/mcp"
+  }
+}

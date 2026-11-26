@@ -1,0 +1,40 @@
+{
+  "id": "caiyue-xiaocaishen",
+  "kind": "mcp",
+  "name": {
+    "zh": "财跃星辰小财神 MCP",
+    "en": "Caiyue Xiaocaishen MCP"
+  },
+  "description": {
+    "zh": "连接财跃星辰小财神，查询 A 股行情、公司资料与财务数据、板块与指数、宏观利率及财经资讯等金融结构化数据。",
+    "en": "Connect to Caiyue Xiaocaishen for structured financial data: A-share quotes, company profiles and financials, sectors and indexes, macro rates, and market news."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/caiyue-xiaocaishen.png",
+  "order": 1440,
+  "examples": [
+    "最近有什么重要财经新闻？",
+    "查一下宁德时代的公司资料",
+    "今天A股主要指数的收盘情况"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "SERVICE_TOKEN",
+        "label": "Access Token",
+        "required": true,
+        "secret": true,
+        "labelZh": "Access Token"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://fintool-mcp.finstep.cn/caiyue_mcp?signature=${SERVICE_TOKEN}"
+  }
+}

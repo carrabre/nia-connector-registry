@@ -1,0 +1,32 @@
+{
+  "id": "recording-assistant",
+  "kind": "mcp",
+  "name": {
+    "zh": "讯飞录音笔智能助手",
+    "en": "iFLYTEK Smart Recorder Assistant"
+  },
+  "description": {
+    "zh": "只读查询个人录音、转写正文和已有总结，帮助回顾会议并提炼决策与待办。",
+    "en": "Read recordings, transcripts, and summaries to review meetings, decisions, and action items."
+  },
+  "category": "office",
+  "tags": [
+    "office",
+    "streamable-http"
+  ],
+  "icon": "icons/recording-assistant.svg",
+  "order": 17,
+  "examples": [
+    "查一下我一共有多少条录音",
+    "列出我最近十条录音",
+    "总结我昨天会议里的关键决策和待办",
+    "核实上次项目评审中关于上线时间的原话"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://api.iflyrecorder.com/mcp"
+  }
+}

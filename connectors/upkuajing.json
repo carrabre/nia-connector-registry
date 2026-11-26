@@ -1,0 +1,32 @@
+{
+  "id": "upkuajing",
+  "kind": "mcp",
+  "name": {
+    "zh": "跨境魔方",
+    "en": "UpKuajing"
+  },
+  "description": {
+    "zh": "搜索全球企业、职业联系人、海关贸易记录和地图商户，按需补全联系方式、分析贸易关系。数据查询可能收费，执行前展示实时价格并确认。",
+    "en": "Search companies, contacts and trade records. Paid queries require a quote and confirmation."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/upkuajing.svg",
+  "order": 1486,
+  "examples": [
+    "查找美国制冰机相关企业，先说明查询方案和最高费用。",
+    "根据海关贸易记录寻找采购制冰机的美国采购商。",
+    "为我选中的企业补全邮箱和电话，先确认费用。",
+    "查看我的跨境魔方账户余额和可用额度。"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.upkuajing.com/mcp"
+  }
+}

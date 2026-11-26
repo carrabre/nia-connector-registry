@@ -1,0 +1,47 @@
+{
+  "id": "flightradar24",
+  "kind": "mcp",
+  "name": {
+    "zh": "Flightradar24",
+    "en": "Flightradar24"
+  },
+  "description": {
+    "zh": "使用 Flightradar24 API 查询航空器、航班和飞行轨迹。",
+    "en": "Use the Flightradar24 API to look up aircraft, flights and tracks."
+  },
+  "category": "travel-map",
+  "tags": [
+    "travel-map",
+    "stdio"
+  ],
+  "icon": "icons/flightradar24.png",
+  "order": 41,
+  "examples": [
+    "查询指定航班的最新位置与状态",
+    "汇总指定机场附近的实时航班"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "FR24_API_KEY",
+        "label": "Flightradar24 API key",
+        "labelZh": "Flightradar24 API 密钥",
+        "required": true,
+        "secret": true
+      }
+    ],
+    "docUrl": "https://fr24api.flightradar24.com"
+  },
+  "mcp": {
+    "transport": "stdio",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@flightradar24/fr24api-mcp@1.0.2"
+    ],
+    "env": {
+      "FR24_API_KEY": "${FR24_API_KEY}"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "360-ai-cloud-disk",
+  "kind": "mcp",
+  "name": {
+    "zh": "360 AI 云盘",
+    "en": "360 AI Cloud Drive"
+  },
+  "description": {
+    "zh": "浏览、搜索并整理云盘里的文件和文件夹。",
+    "en": "Browse, search and organize files and folders in 360 AI Cloud Drive."
+  },
+  "category": "office",
+  "tags": [
+    "office",
+    "streamable-http"
+  ],
+  "icon": "icons/360-ai-cloud-disk.png",
+  "order": 42,
+  "examples": [
+    "找出云盘中最近更新的项目方案",
+    "按文件类型整理此文件夹中的资料"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.yunpan.com/mcp"
+  }
+}

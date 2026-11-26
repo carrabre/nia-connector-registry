@@ -1,0 +1,35 @@
+{
+  "id": "gaia-ai-workforce",
+  "kind": "cli",
+  "name": {
+    "zh": "盖雅 AI 人效专家",
+    "en": "Gaia AI Workforce Expert"
+  },
+  "description": {
+    "zh": "查询人效、排班与工时数据。",
+    "en": "Look up workforce productivity, scheduling, and time data."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "command-line"
+  ],
+  "icon": "icons/gaia-ai-workforce.svg",
+  "order": 1296,
+  "examples": [
+    "我今天考勤怎么样？",
+    "我下周一上班吗？未来两周排班帮我看看",
+    "帮我请明天一天育儿假",
+    "我昨天早上忘打卡了，帮我补一下"
+  ],
+  "auth": {
+    "mode": "cli-auth"
+  },
+  "cli": {
+    "binary": "gaia",
+    "install": "npx --yes @gaiaworks/gaia-cli@latest install",
+    "versionCommand": "gaia version",
+    "authCommand": "gaia login --browser",
+    "checkCommand": "gaia status --json"
+  }
+}

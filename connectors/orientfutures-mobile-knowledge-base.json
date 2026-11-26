@@ -1,0 +1,31 @@
+{
+  "id": "orientfutures-mobile-knowledge-base",
+  "kind": "mcp",
+  "name": {
+    "zh": "东证期货",
+    "en": "Orient Futures"
+  },
+  "description": {
+    "zh": "接入东证期货MCP服务，一句话检索经审核的期货知识、交易制度、风险投教、合约资料和开户注册说明，助力您高效进行投资决策。",
+    "en": "Connect to the Orient Futures MCP service for one-prompt access to reviewed futures knowledge, trading rules, risk education, contract data and account-opening guidance."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/orientfutures-mobile-knowledge-base.png",
+  "order": 44,
+  "examples": [
+    "期货逐日盯市是什么意思，请用通俗例子解释",
+    "主力合约、主力连续和具体月份合约有什么区别",
+    "我是期货新手，开始参与前需要完成哪些开户注册步骤"
+  ],
+  "auth": {
+    "mode": "none"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://commosmart.orientfutures.com/mcp/knowledge-base"
+  }
+}

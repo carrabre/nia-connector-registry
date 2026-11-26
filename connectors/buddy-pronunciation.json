@@ -1,0 +1,31 @@
+{
+  "id": "buddy-pronunciation",
+  "kind": "mcp",
+  "name": {
+    "zh": "流利说·英语发音精评",
+    "en": "LAIX Pronunciation Assessment"
+  },
+  "description": {
+    "zh": "对照英文原文评测朗读录音，查看发音、流利度与朗读完整度评分；定位值得重练的单词和音素，并获得具体的练习建议。适合英文会议、演讲准备和日常跟读。",
+    "en": "Assess English reading for pronunciation, fluency and completeness; spot words and sounds to practise."
+  },
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "streamable-http"
+  ],
+  "icon": "icons/buddy-pronunciation.png",
+  "order": 41,
+  "examples": [
+    "我有一段英文会议发言录音和稿件，帮我评评发音和流利度。",
+    "这段英语我读得怎么样？请找出最值得重练的三个单词。",
+    "请对照原文分析我的英文朗读，告诉我哪些音需要加强、怎么练。"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://buddy-server.llsapp.com/mcp"
+  }
+}

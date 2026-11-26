@@ -1,0 +1,31 @@
+{
+  "id": "liyeyun-ai-xuanzhi",
+  "kind": "mcp",
+  "name": {
+    "zh": "立业云 AI 选址助手",
+    "en": "Liyeyun AI Site Selection Agent"
+  },
+  "description": {
+    "zh": "立业云 AI 选址助手，覆盖全国1万+产业园区、140 + 维度真实房源信息，自然语言提交需求，最快 30 秒生成厂房 / 仓库 / 办公定制选址方案，支持 VR 实景看房，一键直连专属选址顾问，助力企业扩产落地",
+    "en": "Liyeyun AI Site‑Selection Assistant. It includes real‑property data of over 10,000 industrial parks nationwide with 140‑dimensional information. Submit requirements in natural language to generate customized site‑selection plans for factories, warehouses and offices in as fast as 30 seconds. It supports VR on‑site property viewing and one‑click connection to dedicated site‑selection consultants to help enterprises expand and land projects."
+  },
+  "category": "travel-map",
+  "tags": [
+    "travel-map",
+    "streamable-http"
+  ],
+  "icon": "icons/liyeyun-ai-xuanzhi.svg",
+  "order": 1480,
+  "examples": [
+    "帮我在北京找200平左右的办公室",
+    "推荐上海适合做生物医药的1000平厂房",
+    "我要在廊坊找层高8米以上、2000平左右的厂房"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://lyy-mcp-platform-prod.liyeyun.com/mcp/lyy-pc-home-api-provider"
+  }
+}

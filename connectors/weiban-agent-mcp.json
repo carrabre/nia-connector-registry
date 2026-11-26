@@ -1,0 +1,43 @@
+{
+  "id": "weiban-agent-mcp",
+  "kind": "mcp",
+  "name": {
+    "zh": "微伴助手",
+    "en": "Weiban Assistant"
+  },
+  "description": {
+    "zh": "通过自然语言查询授权范围内的员工、客户、消息存档和工单，获取业务上下文并执行经确认的受控操作。",
+    "en": "Query authorized customer, staff, archived chat and work order data with natural language, with explicit approval for writes."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/weiban-agent-mcp.png",
+  "order": 1274,
+  "examples": [
+    "查询我最近的客户聊天，整理需要跟进的事项。",
+    "查询这个客户的资料，并说明哪些数据尚不完整。",
+    "列出最近的工单，查看指定工单的处理状态。"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "WEIBAN_AGENT_SECRET",
+        "label": "Employee Agent Secret",
+        "required": true,
+        "secret": true,
+        "labelZh": "员工 Agent Secret"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.weibanzhushou.com/mcp",
+    "headers": {
+      "Authorization": "Bearer ${WEIBAN_AGENT_SECRET}"
+    }
+  }
+}

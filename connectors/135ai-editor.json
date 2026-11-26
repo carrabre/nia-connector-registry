@@ -1,0 +1,31 @@
+{
+  "id": "135ai-editor",
+  "kind": "mcp",
+  "name": {
+    "zh": "135AI 排版",
+    "en": "135 Editor AI HTML Formatting"
+  },
+  "description": {
+    "zh": "一句话，文章自动排好。 理解内容 → 匹配风格 → 推荐模板 → 自动配图排版。 不用学排版，也不用在多个工具之间来回切换。",
+    "en": "Understands your content → matches the style → recommends a template → auto-illustrates and lays out the article — no layout skills needed, no switching between tools."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/135ai-editor.png",
+  "order": 34,
+  "examples": [
+    "把这篇文章用 135 AI 排版，风格正式简洁，适合政务公众号",
+    "帮我把这篇活动推文排得更有设计感，并推荐合适的模板",
+    "按 https://xxx.com 这个链接的风格，重新排版我这篇稿子"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://www.135editor.com/ai_html_mcp/mcp"
+  }
+}

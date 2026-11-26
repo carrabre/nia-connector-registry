@@ -1,0 +1,31 @@
+{
+  "id": "metaso-h3-video",
+  "kind": "mcp",
+  "name": {
+    "zh": "秘塔 H3 视频生成",
+    "en": "Metaso H3 Video"
+  },
+  "description": {
+    "zh": "通过文字、图片及参考素材生成 H3 视频，查询生成进度、历史任务与账户积分。",
+    "en": "Generate H3 videos from text and reference media; check task progress, history, and credits."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/metaso-h3-video.svg",
+  "order": 53,
+  "examples": [
+    "生成一段 6 秒、768P、16:9 的海边日落视频",
+    "用这张图片作为首帧生成视频，先帮我确认生成参数",
+    "查看我的 H3 积分和最近的视频生成任务"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://metaso.cn/api/mcp/video"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "bayuegua-patent",
+  "kind": "mcp",
+  "name": {
+    "zh": "八月瓜知识产权智能 MCP（专利）",
+    "en": "Bayuegua IP Intelligence MCP (Patent)"
+  },
+  "description": {
+    "zh": "八月瓜知识产权智能 MCP（专利）。提供中国及全球专利的检索与详情查询，覆盖结构化指令检索、语义检索、以图搜专利，以及单件专利的著录项、权利要求、说明书、附图、同族、引用/被引用、相关文献与技术问题功效分析。适用于专利检索、技术溯源、侵权比对与技术拆解等场景。所有查询均为只读操作。",
+    "en": "Bayuegua IP intelligence MCP for patents. Search and inspect Chinese and global patents: structured instruction search, semantic search, image-to-patent search, plus bibliography, claims, description, figures, patent family, citations, related literature, and technical problem/effect analysis. Built for patent search, technology tracing, infringement comparison and technical teardown. All operations are read-only."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/bayuegua-patent.svg",
+  "order": 1331,
+  "examples": [
+    "查找动力电池热失控防控与液冷散热相关专利",
+    "查 CN106816668A 的著录项、权利要求和技术功效",
+    "宁德时代近三年在固态电池领域有哪些专利布局",
+    "CN106816668A 在海外有哪些同族"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "BAYUEGUA_API_KEY",
+        "label": "Bayuegua Api Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "API Key"
+      }
+    ],
+    "docUrl": "https://www.bayuegua.com/"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.bayuegua.com/api/v6qb6r/mcp?apikey=${BAYUEGUA_API_KEY}"
+  }
+}

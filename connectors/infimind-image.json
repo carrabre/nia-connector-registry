@@ -1,0 +1,56 @@
+{
+  "id": "infimind-image",
+  "kind": "mcp",
+  "name": {
+    "zh": "极睿电商生图",
+    "en": "Infimind Ecommerce Images"
+  },
+  "description": {
+    "zh": "生成商品主图、详情页与种草拼图，并查询任务结果。",
+    "en": "Generate product images, detail pages and promotional collages and track jobs."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "stdio"
+  ],
+  "icon": "icons/infimind-image.png",
+  "order": 1162,
+  "examples": [
+    "用这张商品图生成两套详情页草稿",
+    "查看上一批商品图的生成进度"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "MCP_TOKEN",
+        "label": "Ecommerce Generator token",
+        "labelZh": "电商生图访问令牌",
+        "required": true,
+        "secret": true
+      },
+      {
+        "key": "API_URL",
+        "label": "Ecommerce Generator API address",
+        "labelZh": "电商生图 API 地址",
+        "required": true,
+        "secret": false,
+        "placeholder": "https://aigc-next.ecpro.com"
+      }
+    ],
+    "docUrl": "https://aigc-next.ecpro.com"
+  },
+  "mcp": {
+    "transport": "stdio",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@infimind/image-mcp-cli@1.0.9"
+    ],
+    "env": {
+      "MCP_TOKEN": "${MCP_TOKEN}",
+      "API_URL": "${API_URL}"
+    }
+  }
+}

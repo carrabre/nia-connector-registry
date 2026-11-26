@@ -1,0 +1,59 @@
+{
+  "id": "fuma-ai-callout",
+  "kind": "mcp",
+  "name": {
+    "zh": "福马AI外呼任务",
+    "en": "Fuma AI Callout Tasks"
+  },
+  "description": {
+    "zh": "创建并查询外呼任务，跟踪拨打结果。",
+    "en": "Create and track outbound call tasks and view results."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/fuma-ai-callout.svg",
+  "order": 1118,
+  "examples": [
+    "帮我查询可用的手机智能体",
+    "帮我查询可分配的成员列表",
+    "用智能体创建一个外呼任务，名单包含张三 13800138000"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "ACCESS_TOKEN",
+        "label": "Access Token",
+        "required": true,
+        "secret": true,
+        "labelZh": "凭证"
+      },
+      {
+        "key": "ORG_CODE",
+        "label": "orgCode",
+        "required": true,
+        "secret": false,
+        "labelZh": "组织编码"
+      },
+      {
+        "key": "LOGIN_NAME",
+        "label": "loginName",
+        "required": true,
+        "secret": false,
+        "labelZh": "登录名"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://services.vcrm.vip:60610/mcp",
+    "headers": {
+      "access-token": "${ACCESS_TOKEN}",
+      "orgCode": "${ORG_CODE}",
+      "loginName": "${LOGIN_NAME}"
+    }
+  }
+}

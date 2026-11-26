@@ -1,0 +1,32 @@
+{
+  "id": "youhaoyun-restaurant-mcp",
+  "kind": "mcp",
+  "name": {
+    "zh": "有好云餐饮系统",
+    "en": "YouhaoRMS"
+  },
+  "description": {
+    "zh": "通过自然语言查询餐饮门店经营数据，包括营业收入分析、时段餐段汇总、菜品销售汇总，以及品牌/门店/菜品等基础数据查询。",
+    "en": "Query restaurant branch operations via natural language, including revenue analysis, meal-period summaries, dish sales summaries, and master data lookups (brand, branch, dish)."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "sse"
+  ],
+  "icon": "icons/youhaoyun-restaurant-mcp.svg",
+  "order": 1441,
+  "examples": [
+    "查询本月各门店的营业收入",
+    "按菜品大类汇总上周的实收金额",
+    "帮我查一下这个品牌下所有门店清单",
+    "看看上周各门店销量前十的菜品"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "sse",
+    "url": "https://mcp.youhaosoft.com/mcp/sse"
+  }
+}

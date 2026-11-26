@@ -1,0 +1,44 @@
+{
+  "id": "byteda",
+  "kind": "mcp",
+  "name": {
+    "zh": "百搭AI",
+    "en": "Byteda AI"
+  },
+  "description": {
+    "zh": "一句话，万物皆可设计。通过自然语言生成营销海报、电商主图等设计图片。",
+    "en": "AI Design Platform. Generate posters and design images from a single sentence."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/byteda.svg",
+  "order": 1606,
+  "examples": [
+    "帮我设计一张营销海报图片，图片比例3:4",
+    "生成一张夏日促销电商主图，突出限时优惠",
+    "为新品设计一张小红书配图，风格清新"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "BYTEDA_API_KEY",
+        "label": "Byteda Api Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "API Key"
+      }
+    ],
+    "docUrl": "https://www.byteda.net"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://api.byteda.net/byte-da/mcp",
+    "headers": {
+      "Authorization": "Bearer ${BYTEDA_API_KEY}"
+    }
+  }
+}

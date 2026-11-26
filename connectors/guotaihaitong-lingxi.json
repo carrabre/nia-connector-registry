@@ -1,0 +1,32 @@
+{
+  "id": "guotaihaitong-lingxi",
+  "kind": "mcp",
+  "name": {
+    "zh": "国泰海通灵犀",
+    "en": "guotaihaitong-lingxi"
+  },
+  "description": {
+    "zh": "通过自然语言查询A股、港股、美股行情与K线，获取公司财务和宏观数据，进行选股与策略回测，检索国泰海通研报、上市公司公告和财经资讯，跟踪市场情绪、灵犀异动与股债风向，并管理自选股、盯盘与智投策略。",
+    "en": "Guotai Haitong Securities' Lingxi MCP, powered by the Lingxi model: A-share/HK/US quotes and K-lines, company financials and macro data, screening and backtesting, research reports and announcements, financial news, market sentiment and anomalies, equity-bond rotation, watchlist and monitoring, and smart-investment strategies."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/guotaihaitong-lingxi.png",
+  "order": 42,
+  "examples": [
+    "查一下贵州茅台最新股价和最近三个月的日K线",
+    "帮我筛选低估值高股息的A股，并对选股结果做近一年回测",
+    "今天A股市场情绪怎么样，有哪些板块异动？",
+    "把宁德时代加入我的灵犀盯盘分组"
+  ],
+  "auth": {
+    "mode": "none"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://zx.app.gtja.com:8443/mcp/doubao"
+  }
+}

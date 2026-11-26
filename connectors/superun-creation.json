@@ -1,0 +1,38 @@
+{
+  "id": "superun-creation",
+  "kind": "cli",
+  "name": {
+    "zh": "superun",
+    "en": "superun"
+  },
+  "description": {
+    "zh": "通过对话创建和持续完善应用，完成需求、设计、研发、测试、发布与运营。",
+    "en": "Create and improve applications through conversation, from requirements and design to development, checks, publishing, and operations."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "command-line"
+  ],
+  "icon": "icons/superun-creation.png",
+  "order": 1448,
+  "examples": [
+    "帮我使用 superun 创建一个 CRM 系统，管理客户信息、销售跟进和成交记录",
+    "帮我使用 superun 制作一份产品介绍 PPT，展示产品定位、核心功能和应用场景",
+    "帮我使用 superun 继续完善我的 CRM 系统，增加客户跟进提醒和销售数据看板"
+  ],
+  "auth": {
+    "mode": "cli-auth"
+  },
+  "cli": {
+    "binary": "superun-ai",
+    "install": {
+      "darwin": "npm install -g superun-ai-cli@latest",
+      "linux": "npm install -g superun-ai-cli@latest",
+      "win32": "npm.cmd install -g superun-ai-cli@latest"
+    },
+    "versionCommand": "superun-ai version",
+    "authCommand": "superun-ai auth login",
+    "checkCommand": "superun-ai auth status"
+  }
+}

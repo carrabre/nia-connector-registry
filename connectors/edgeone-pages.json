@@ -1,0 +1,33 @@
+{
+  "id": "edgeone-pages",
+  "kind": "cli",
+  "name": {
+    "zh": "EdgeOne Makers",
+    "en": "EdgeOne Makers"
+  },
+  "description": {
+    "zh": "将项目部署到 EdgeOne Makers 并返回线上访问地址，支持全栈、云函数、AI Agent 等开发场景。",
+    "en": "Deploy the project to EdgeOne Makers and return the live access URL. Supports full-stack development, cloud functions, AI Agent, and other development scenarios."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "command-line"
+  ],
+  "icon": "icons/edgeone-pages.png",
+  "order": 1029,
+  "examples": [
+    "开发个番茄时钟并部署到 EdgeOne Makers",
+    "把当前静态站点部署到 EdgeOne Makers，并告诉我线上访问地址。"
+  ],
+  "auth": {
+    "mode": "cli-auth"
+  },
+  "cli": {
+    "binary": "edgeone",
+    "install": "npm install -g edgeone@latest",
+    "versionCommand": "edgeone -v",
+    "authCommand": "edgeone login",
+    "checkCommand": "edgeone whoami"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "nova-ai",
+  "kind": "mcp",
+  "name": {
+    "zh": "Nova AI",
+    "en": "Nova"
+  },
+  "description": {
+    "zh": "用自然语言驱动 Nova 完成原创短剧创意、参考剧本迭代改编与润色、剧集统筹表生成与角色/场景/道具出图、分镜提示词与分镜批量生成视频、广告视频创意；支持把对话中附的剧本文件与产品图上传到 Nova。",
+    "en": "Drive Nova via natural language to create original short-drama scripts, iterate, adapt and polish reference scripts, generate episode breakdown sheets and character/scene/prop images, write storyboard prompts and batch-generate storyboard videos, and produce ad-video creatives; attached script files and product images can be uploaded into Nova."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/nova-ai.png",
+  "order": 1575,
+  "examples": [
+    "新建一个叫「高端广告视觉全案」的项目",
+    "把这个剧本文件上传到我的 Nova 剧本库",
+    "用「60集狼人契约婚姻」这句灵感创作一部原创短剧",
+    "把这部参考剧本改编迭代成新的短剧剧本"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.shanhaix.com/mcp"
+  }
+}

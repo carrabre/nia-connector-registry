@@ -1,0 +1,50 @@
+{
+  "id": "qijingke-scrm",
+  "kind": "mcp",
+  "name": {
+    "zh": "企鲸客SCRM",
+    "en": "qijingke SCRM"
+  },
+  "description": {
+    "zh": "查询或管理企业微信中的组织与人员、客户信息、客户标签、客户群等业务能力。",
+    "en": "Query or manage WeCom (WeChat Work) business capabilities: organization and staff, customers, customer tags, and customer chat groups."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "stdio"
+  ],
+  "icon": "icons/qijingke-scrm.png",
+  "order": 1610,
+  "examples": [
+    "查一下我的客户列表",
+    "给客户张三打上「重点跟进」标签",
+    "查一下我负责的客户群有哪些",
+    "看看这个客户群最近有哪些客户进群"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "SCRM_APP_KEY",
+        "label": "APP KEY",
+        "required": true,
+        "secret": true,
+        "labelZh": "APP KEY"
+      }
+    ],
+    "docUrl": "https://www.qijingke.com/"
+  },
+  "mcp": {
+    "transport": "stdio",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@dhcc-npm/mcp-server-qijingke-scrm@latest"
+    ],
+    "env": {
+      "SCRM_APP_KEY": "${SCRM_APP_KEY}",
+      "SCRM_BASE_URL": "https://api.qijingke.com"
+    }
+  }
+}

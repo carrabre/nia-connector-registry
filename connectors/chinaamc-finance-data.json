@@ -1,0 +1,32 @@
+{
+  "id": "chinaamc-finance-data",
+  "kind": "mcp",
+  "name": {
+    "zh": "华夏基金",
+    "en": "chinaamc"
+  },
+  "description": {
+    "zh": "提供市场指数、华夏基金产品数据、投教内容和华夏市场观点，帮助用户高效获取专业信息，更好地理解市场、认识产品。",
+    "en": "Brings together market index data, ChinaAMC fund information, investor education resources and ChinaAMC's market insights to make financial markets and investment products easier to understand."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/chinaamc-finance-data.svg",
+  "order": 19,
+  "examples": [
+    "有哪些跟踪半导体行业的指数？",
+    "华夏成长的业绩和持仓情况如何？",
+    "基金定投和一次性投资有什么区别？",
+    "A股市场最近什么观点？"
+  ],
+  "auth": {
+    "mode": "none"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.chinaamc.com/mcp"
+  }
+}

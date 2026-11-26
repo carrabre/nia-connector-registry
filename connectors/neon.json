@@ -1,0 +1,30 @@
+{
+  "id": "neon",
+  "kind": "mcp",
+  "name": {
+    "zh": "Neon",
+    "en": "Neon"
+  },
+  "description": {
+    "zh": "管理 Postgres 项目和分支，检查表结构、查询日志并执行 SQL。",
+    "en": "Manage Postgres projects and branches, inspect schemas and logs, and execute SQL."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/neon.png",
+  "order": 40,
+  "examples": [
+    "列出测试分支里的表和索引",
+    "查看开发数据库最近的错误日志"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.neon.tech/mcp"
+  }
+}

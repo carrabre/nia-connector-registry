@@ -1,0 +1,31 @@
+{
+  "id": "tencent-yaoxiang-bi",
+  "kind": "mcp",
+  "name": {
+    "zh": "腾讯健康药箱企业数据洞察",
+    "en": "Tencent Health Medicine Box Enterprise Data Insight"
+  },
+  "description": {
+    "zh": "通过药箱企业数据洞察MCP，支持查询合作药企的药箱品牌主页数据，支持进行数据分析及洞察，指引品牌宣传及运营策略。",
+    "en": "Query partner pharma brands' Medicine Box brand-page data via the Medicine Box enterprise data insight service. Supports data analysis and insight generation to guide brand promotion and operational strategy."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/tencent-yaoxiang-bi.png",
+  "order": 1165,
+  "examples": [
+    "帮我生成<药品名>2026年度的数据洞察报告",
+    "查询<药品名>2026年1-6月的月均扫码人数",
+    "帮我生成<药品名>2026上半年「整体市场规模和药箱用户分析」的数据报告"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://data.eyao.qq.com/mcp"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "volcengine-emr",
+  "kind": "mcp",
+  "name": {
+    "zh": "火山引擎 EMR",
+    "en": "Volcengine EMR"
+  },
+  "description": {
+    "zh": "查看 EMR 作业、集群和告警，利用日志与指标开展排查。",
+    "en": "Inspect EMR jobs, clusters and alerts and troubleshoot using logs and metrics."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/volcengine-emr.png",
+  "order": 1143,
+  "examples": [
+    "列出最近失败的 Serverless 作业",
+    "根据日志和指标查找这个队列拥塞的原因"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://slj08unr59m2pv33uor9s.apigateway-cn-beijing.volceapi.com/mcp"
+  }
+}

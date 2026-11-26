@@ -1,0 +1,42 @@
+{
+  "id": "bayuegua-trademark",
+  "kind": "mcp",
+  "name": {
+    "zh": "八月瓜知识产权智能 MCP（商标）",
+    "en": "Bayuegua IP Intelligence MCP (Trademark)"
+  },
+  "description": {
+    "zh": "八月瓜知识产权智能 MCP（商标）。提供中国大陆、国际（马德里/WIPO）及中国港澳台商标的检索与详情查询，覆盖条件组合检索、以图样搜商标，以及单件商标的详情、评审文书、公告与办理流程。适用于商标检索、近似排查、注册状态查询与流程跟踪等场景。国内、国际、港澳台为三个独立数据库，需按库分别调用对应工具。所有查询均为只读操作。",
+    "en": "Bayuegua IP intelligence MCP for trademarks. Search and inspect Chinese mainland, international (Madrid/WIPO) and Hong Kong / Macao / Taiwan trademarks: combined-condition search, image-based trademark search, plus detail records, review decisions, announcements and prosecution process. Built for trademark search, similarity screening, status lookup and process tracking. The mainland, international and HK/Macao/Taiwan datasets are three separate databases and must be queried with their respective tools. All operations are read-only."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/bayuegua-trademark.svg",
+  "order": 1333,
+  "examples": [
+    "查一下\"云雀\"这个商标有没有被注册过",
+    "用这张 logo 图找近似的中国商标",
+    "华为在第 9 类注册了哪些商标",
+    "查商标注册号 12345678 的当前状态和办理流程"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "BAYUEGUA_API_KEY",
+        "label": "Bayuegua Api Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "API Key"
+      }
+    ],
+    "docUrl": "https://www.bayuegua.com/"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.bayuegua.com/api/q8mfg1/mcp?apikey=${BAYUEGUA_API_KEY}"
+  }
+}

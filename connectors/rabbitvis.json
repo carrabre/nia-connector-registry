@@ -1,0 +1,31 @@
+{
+  "id": "rabbitvis",
+  "kind": "mcp",
+  "name": {
+    "zh": "RabbitVis",
+    "en": "RabbitVis"
+  },
+  "description": {
+    "zh": "将数据转换为可视化图表。",
+    "en": "Turn data into visual charts."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/rabbitvis.png",
+  "order": 1315,
+  "examples": [
+    "帮我在 RabbitVis 生成一张新品发布海报",
+    "找到我昨天的海报，修改标题并导出",
+    "根据这些商品图创建电商详情页，并展示实际生成结果"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://rabbitvis.rabbitpre.com/mcp"
+  }
+}

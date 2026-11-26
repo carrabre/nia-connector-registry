@@ -1,0 +1,32 @@
+{
+  "id": "duoguan-fengchao",
+  "kind": "mcp",
+  "name": {
+    "zh": "夺冠蜂巢",
+    "en": "Duoguan Fengchao"
+  },
+  "description": {
+    "zh": "一站式 AI 内容生产与自媒体运营平台，支持热点选题、短视频制作与脚本创作、口播文案、情景短剧和双人对话创作，以及公众号文章、小红书图文等社交媒体内容创作，并提供 AI 配图、图片生成、播客制作、AI 配音、音频生成、视频封装和多账号运营，适用于短视频创作、新媒体内容生产与社交媒体运营。",
+    "en": "An all-in-one AI content creation and social media management platform for trend research, short-form video production and scripts, spoken copy, skits and dialogue writing, WeChat Official Account articles, Xiaohongshu posts, and other social media content. It also supports AI image generation, podcast production, AI voiceover, audio generation, video packaging, and multi-account publishing for video creators and social media teams."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/duoguan-fengchao.svg",
+  "order": 1105,
+  "examples": [
+    "我是做财税服务的，帮我写一条有冲突、能吸引老板咨询的短视频文案",
+    "帮我找一个最近适合做短视频的热点，并改编成口播文案",
+    "把这个选题做成一条 15 秒双人情景短剧，使用极速体验",
+    "把这段文案生成一张适合发布的配图，并给我 3 个视觉方案"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://fc.duoguan.com/mcp"
+  }
+}

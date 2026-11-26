@@ -1,0 +1,33 @@
+{
+  "id": "esign",
+  "kind": "cli",
+  "name": {
+    "zh": "e签宝",
+    "en": "eSign"
+  },
+  "description": {
+    "zh": "通过自然语言使用e签宝，完成合同起草、总结、条款问答、比对与审查，发起电子签署，查询合同进度，并处理签署、审批、下载和撤回等合同管理事项。",
+    "en": "Draft, summarize, compare, and review contracts, answer contract questions, initiate electronic signing, and manage contract workflows and approvals with eSign."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "command-line"
+  ],
+  "icon": "icons/esign.svg",
+  "order": 29,
+  "examples": [
+    "帮我起草一份采购合同，我是买方",
+    "对比这两份合同，列出修改的条款和关键差异",
+    "查一下有哪些合同待我签署、哪些任务待我审批"
+  ],
+  "auth": {
+    "mode": "cli-auth"
+  },
+  "cli": {
+    "binary": "esign",
+    "install": "npm install -g @esign-ai/esign-cli",
+    "authCommand": "esign auth login",
+    "checkCommand": "esign auth status"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "yztx-mcp",
+  "kind": "mcp",
+  "name": {
+    "zh": "云装天下",
+    "en": "Yztx"
+  },
+  "description": {
+    "zh": "通过自然语言安全查询云装天下中的客户、工地、订单、审批、财务及材料业务数据。支持客户状态流转、报备跟进与审批通过等写操作。",
+    "en": "Securely query customers, construction sites, orders, approvals, finance and material data in the Yztx system through natural language. Supports write operations such as customer status conversion, reporting, follow-up and approval."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/yztx-mcp.png",
+  "order": 1611,
+  "examples": [
+    "查询今天新增的客户",
+    "查看姓名为xxx的客户详情",
+    "查询今天所有需要审批的流程",
+    "查询流程ID为xxx的审批流程详情"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.cloudcubic.net:3101/mcp"
+  }
+}

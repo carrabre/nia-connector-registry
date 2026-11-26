@@ -1,0 +1,31 @@
+{
+  "id": "tongzhou-fin-research",
+  "kind": "mcp",
+  "name": {
+    "zh": "同舟金融研究",
+    "en": "Tongzhou Financial Research"
+  },
+  "description": {
+    "zh": "连接公开行情、研报检索、行业图谱与同舟投研材料，为股市研究提供可复核证据。",
+    "en": "Connects market data, research, industry graphs, and Tongzhou evidence for public-equity analysis."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/tongzhou-fin-research.png",
+  "order": 1051,
+  "examples": [
+    "分析半导体设备行业近期景气和估值变化",
+    "梳理一则政策事件对产业链上下游的影响",
+    "对比一家公司的行情、公告和机构观点"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp-gateway.textmind-gz.com/mcp/tongzhou-research"
+  }
+}

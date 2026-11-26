@@ -1,0 +1,44 @@
+{
+  "id": "ycrm-mcp",
+  "kind": "mcp",
+  "name": {
+    "zh": "有成CRM-MCP",
+    "en": "YCRM-MCP"
+  },
+  "description": {
+    "zh": "有成CRM 智能服务：查询、新增、更新业务对象数据（如客户），查询表单字段与模板元数据，检索部门与人员信息，处理审批流程（查询待办、同意、拒绝），以及上传文件到企业 OSS。",
+    "en": "Query and write CRM business object data (e.g. customers), inspect form fields and templates, browse departments and users, process approval flows (list pending items, pass or refuse), and upload files."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/ycrm-mcp.svg",
+  "order": 1506,
+  "examples": [
+    "查询名称包含\"腾讯\"的客户列表",
+    "帮我新增一条客户数据",
+    "查一下我待审批的流程，并展示第一条的详情",
+    "销售部有哪些在职人员"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "YCRM_API_KEY",
+        "label": "Ycrm Api Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "API Key"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://crm-mcp.superboss.cc/mcp",
+    "headers": {
+      "X-Api-Key": "${YCRM_API_KEY}"
+    }
+  }
+}

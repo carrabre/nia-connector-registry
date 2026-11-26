@@ -1,0 +1,32 @@
+{
+  "id": "huibo-yqz-crm",
+  "kind": "mcp",
+  "name": {
+    "zh": "云千载 CRM",
+    "en": "Yunqianzai CRM"
+  },
+  "description": {
+    "zh": "连接慧博云千载 CRM，用自然语言查询交易报表、会员与积分、人群圈选、在线营销、短信与企微数据。",
+    "en": "Connect Huibo Yunqianzai CRM to query trade reports, members and points, audiences, online marketing, SMS and WeCom data with natural language."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/huibo-yqz-crm.svg",
+  "order": 1483,
+  "examples": [
+    "看看今天各渠道的交易概况",
+    "查一下上个月新客和老客的销售情况",
+    "帮我圈一批近30天未回购的高价值客户",
+    "查询短信通道余额和近7天发送量"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://yqz-mcp.jkcrm.cn/mcp"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "riskbird-credit",
+  "kind": "mcp",
+  "name": {
+    "zh": "企业信用查询（风鸟）",
+    "en": "RiskBird Business Credit"
+  },
+  "description": {
+    "zh": "按企业全称或统一社会信用代码查询登记摘要、主要人员和风险统计。",
+    "en": "Look up registration summaries, key personnel and risk counts by registered name or credit code."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/riskbird-credit.png",
+  "order": 1111,
+  "examples": [
+    "按统一社会信用代码查询这家公司的登记摘要",
+    "列出该企业主要人员和风险信息分类"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.bdocredit.com/mcp"
+  }
+}

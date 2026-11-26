@@ -1,0 +1,32 @@
+{
+  "id": "aidd-saas",
+  "kind": "mcp",
+  "name": {
+    "zh": "AI尽调助手",
+    "en": "AIDD SaaS"
+  },
+  "description": {
+    "zh": "银行对公授信尽调智能分析平台，提供进件识别、行业分析、企业画像、经营分析、财务分析和报告生成等主要环节支持。",
+    "en": "Bank corporate credit due diligence platform with intake recognition, industry analysis, company profiling, business analysis, financial analysis and report generation capabilities."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/aidd-saas.svg",
+  "order": 1164,
+  "examples": [
+    "帮我分析[公司名称]的财务状况",
+    "生成[公司名称]的尽调报告",
+    "识别并整理这些进件材料",
+    "分析[公司名称]所在行业的整体情况"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://aidd-saas.txfc.cloud/mcp"
+  }
+}

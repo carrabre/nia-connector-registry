@@ -1,0 +1,44 @@
+{
+  "id": "jiuliang-198-health-connector",
+  "kind": "mcp",
+  "name": {
+    "zh": "198智能健康",
+    "en": "198 Smart Health"
+  },
+  "description": {
+    "zh": "连接9两健康198智能系统（真数据版）：198评估报告、个性化干预方案、健康趋势、风险分层、随访工作台、运营看板、企业健康年报、脱敏数据导出、产品推荐等12项能力；授权先行·只读合规·绝不编造。",
+    "en": "Connect to the 9Liang Health 198 Smart System with real production data: 198 assessment reports, personalized care plans, health trends, risk stratification, follow-up workbench, operations dashboard, enterprise health reports, anonymized export, and product recommendations (12 tools; consent-based, read-only, zero fabrication)."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/jiuliang-198-health-connector.svg",
+  "order": 1428,
+  "examples": [
+    "查看客户743的198评估报告",
+    "客户745今天的个性化健康方案",
+    "今天有哪些客户需要跟进",
+    "生成我们公司的年度健康报告"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "API_KEY",
+        "label": "API Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "API Key"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://api.198.jiuliang-health.asia/mcp/",
+    "headers": {
+      "Authorization": "Bearer ${API_KEY}"
+    }
+  }
+}

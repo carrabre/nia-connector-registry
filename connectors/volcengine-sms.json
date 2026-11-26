@@ -1,0 +1,30 @@
+{
+  "id": "volcengine-sms",
+  "kind": "mcp",
+  "name": {
+    "zh": "火山引擎短信",
+    "en": "Volcengine SMS"
+  },
+  "description": {
+    "zh": "管理短信资源和群发任务，查询短信送达结果。",
+    "en": "Manage SMS resources and bulk messaging jobs, and check delivery results."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/volcengine-sms.png",
+  "order": 1120,
+  "examples": [
+    "列出待审核的短信签名和模板",
+    "统计这批短信的送达率和失败原因"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://sms.mcp.volcbiz.com/mcp"
+  }
+}

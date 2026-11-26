@@ -1,0 +1,32 @@
+{
+  "id": "24haowan-space",
+  "kind": "mcp",
+  "name": {
+    "zh": "活页",
+    "en": "LivePage"
+  },
+  "description": {
+    "zh": "把 AI 做好的日报、周报、行业动态、演示稿、邀请函发成微信链接和小程序卡片，分享到微信群和朋友圈；每天定时推送到微信，同一链接持续更新，看得到谁看了，邀请函能收报名。",
+    "en": "LivePage turns what your AI makes (daily briefs, weekly reports, industry news, decks, invitations) into a WeChat link and a mini-program card you can share to WeChat groups and Moments. Push a new edition to your WeChat on a schedule at the same link, see who read it, and collect sign-ups on an invitation."
+  },
+  "category": "office",
+  "tags": [
+    "office",
+    "streamable-http"
+  ],
+  "icon": "icons/24haowan-space.svg",
+  "order": 1198,
+  "examples": [
+    "根据你对我和我工作的了解，每天早上 8 点帮我整理一份我需要关注的行业动态，用活页推送到我微信",
+    "每天收盘后帮我整理一份 A 股复盘，用活页更新同一个链接并推送到我微信",
+    "帮我写一份本周工作报告，用活页发成微信链接给同事，明天告诉我谁看了",
+    "做一张周六团建聚餐邀请函，用活页分享到微信群，大家点开就能报名"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://space.24haowan.com/mcp"
+  }
+}

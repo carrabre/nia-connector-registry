@@ -1,0 +1,29 @@
+{
+  "id": "serviceone",
+  "kind": "mcp",
+  "name": {
+    "zh": "瑞云服务云",
+    "en": "ReCloud ServiceONE"
+  },
+  "description": {
+    "zh": "用自然语言创建服务单、派工、排查故障、生成服务报告及查询备件，让售后服务处理更高效。",
+    "en": "Create service orders, assign technicians, troubleshoot faults, generate service reports, and check spare parts — all in natural language, making after-sales service faster and more efficient."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "examples": [
+    "为上海门店新建一个设备故障服务单，故障现象是设备通电后无法启动。",
+    "查一下型号为 A100 的替换电源模块还有没有库存。"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://ap6.fscloud.com.cn/mcp/serviceone"
+  },
+  "order": 5000
+}

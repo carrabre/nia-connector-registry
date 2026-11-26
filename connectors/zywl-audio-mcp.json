@@ -1,0 +1,32 @@
+{
+  "id": "zywl-audio-mcp",
+  "kind": "mcp",
+  "name": {
+    "zh": "极算魔方AI",
+    "en": "Jisuan Mofang AI"
+  },
+  "description": {
+    "zh": "将录音转为文本并提取内容摘要。",
+    "en": "Transcribe recordings and extract summaries."
+  },
+  "category": "office",
+  "tags": [
+    "office",
+    "streamable-http"
+  ],
+  "icon": "icons/zywl-audio-mcp.png",
+  "order": 1376,
+  "examples": [
+    "查找我最近 7 天的录音文件，按时间和主题列出",
+    "搜索所有提到“产品上线时间”的录音，整理相关内容并标注文件来源",
+    "读取《渠道试销复盘与价格讨论》，提炼客户反馈、风险点和改进建议",
+    "为最近30天的录音生成归档方案，先不要修改文件"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://app-mcp.zyfaiot.com/mcp"
+  }
+}

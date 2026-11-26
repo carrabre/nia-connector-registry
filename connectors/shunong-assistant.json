@@ -1,0 +1,34 @@
+{
+  "id": "shunong-assistant",
+  "kind": "cli",
+  "name": {
+    "zh": "数字农人",
+    "en": "Shunong Assistant"
+  },
+  "description": {
+    "zh": "通过 CLI 授权使用数字农人企业账号，配合业务技能查询和分析企业数据，查看授权状态或退出连接。",
+    "en": "Authorize a Shunong company account and use the CLI with Digital Farmer business skills to query and analyze company data."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "command-line"
+  ],
+  "icon": "icons/shunong-assistant.svg",
+  "order": 1225,
+  "examples": [
+    "连接数字农人，我要选择本次使用的企业",
+    "检查数字农人是否已经登录",
+    "退出当前数字农人连接"
+  ],
+  "auth": {
+    "mode": "cli-auth"
+  },
+  "cli": {
+    "binary": "sznr-cli",
+    "install": "npm install -g sznr-cli@latest --no-audit --no-fund",
+    "versionCommand": "sznr-cli --version",
+    "authCommand": "sznr-cli auth login",
+    "checkCommand": "sznr-cli auth status"
+  }
+}

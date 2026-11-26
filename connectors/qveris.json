@@ -1,0 +1,31 @@
+{
+  "id": "qveris",
+  "kind": "mcp",
+  "name": {
+    "zh": "QVeris",
+    "en": "QVeris"
+  },
+  "description": {
+    "zh": "通过一个 MCP 连接，发现、检查并调用 10,000+ 个实时数据、工具与外部服务能力。",
+    "en": "Discover, inspect, and call 10,000+ verified real-time data, tool, and external-service capabilities through one MCP connection."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/qveris.png",
+  "order": 1180,
+  "examples": [
+    "查询苹果公司最新股价，并说明数据来源和更新时间",
+    "发现可以查询上海未来七天天气的能力，先检查参数再调用",
+    "查找适合提取 PDF 表格的工具，并比较成功率、延迟和费用"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.qveris.cn/mcp"
+  }
+}

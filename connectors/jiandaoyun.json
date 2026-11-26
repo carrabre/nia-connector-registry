@@ -1,0 +1,32 @@
+{
+  "id": "jiandaoyun",
+  "kind": "mcp",
+  "name": {
+    "zh": "简道云",
+    "en": "JianDaoYun"
+  },
+  "description": {
+    "zh": "简道云零代码平台连接器，自然语言对话创建企业应用、沉淀表单、数据、处理流程审批，查询企业业务数据进行深度分析，帮助企业快速基于真实业务数据进行AI改造",
+    "en": "Jiandaoyun’s no-code platform connector enables users to create enterprise applications through natural-language conversations, build and manage forms and data, process workflow approvals, and query and deeply analyze business data—helping enterprises rapidly achieve AI transformation based on real business data."
+  },
+  "category": "office",
+  "tags": [
+    "office",
+    "streamable-http"
+  ],
+  "icon": "icons/jiandaoyun.svg",
+  "order": 55,
+  "examples": [
+    "查一下本周我还未处理的待办。",
+    "帮我找一下我负责的、还没跟进的客户名单。",
+    "汇总项目任务表中本周到期但未完成的任务，按负责人生成催办清单。",
+    "查找本周的售后工单，归纳高频问题并生成问题分类汇总。"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.jiandaoyun.com/mcp"
+  }
+}

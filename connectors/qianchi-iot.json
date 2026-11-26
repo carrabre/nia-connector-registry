@@ -1,0 +1,44 @@
+{
+  "id": "qianchi-iot",
+  "kind": "mcp",
+  "name": {
+    "zh": "千尺物联",
+    "en": "Qianchi IoT"
+  },
+  "description": {
+    "zh": "连接千尺物联(跃峰售水系统)管理数据：查询经销商组织、会员卡与优惠券、消费/充值/扣款订单、设备状态与故障知识库、经营报表与趋势统计；也支持开卡、充值、扣款、挂失、设备参数下发等写操作，写操作执行前会向用户确认。",
+    "en": "Connect to Qianchi IoT (Yuefeng water vending system) management data: dealer organizations, membership cards and coupons, consumption/recharge/deduction orders, device status and fault knowledge base, business reports and trend statistics. Write operations such as issuing cards, recharging, deducting, reporting a card lost, and pushing device parameters are also supported, with user confirmation required before every write."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/qianchi-iot.png",
+  "order": 1555,
+  "examples": [
+    "查一下我名下有多少张会员卡",
+    "看看有没有离线的设备，顺便查下这台机器的故障码是什么意思",
+    "统计上个月的充值报表",
+    "上个月哪台设备卖得最好"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "SERVICE_TOKEN",
+        "label": "Access Token",
+        "required": true,
+        "secret": true,
+        "labelZh": "账号AI秘钥"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://ysmcp.yueshuidz.cn:44301/mcp",
+    "headers": {
+      "Authorization": "Basic ${SERVICE_TOKEN}"
+    }
+  }
+}

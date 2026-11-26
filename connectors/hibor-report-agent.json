@@ -1,0 +1,45 @@
+{
+  "id": "hibor-report-agent",
+  "kind": "mcp",
+  "name": {
+    "zh": "慧博投研 MCP",
+    "en": "Hibor Research MCP"
+  },
+  "description": {
+    "zh": "支持慧博研报、公告检索，覆盖宏观至个股维度，可调取研报内容、分析师观点及个股公告等信息，辅助投研解读和问答交互。",
+    "en": "Supports retrieval of Hibor research reports and announcements, covering dimensions from macroeconomics to individual stocks. It can access report content, analyst opinions and company announcements to support investment research interpretation and Q&A interaction."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "sse"
+  ],
+  "icon": "icons/hibor-report-agent.png",
+  "order": 1559,
+  "examples": [
+    "总结一下最近券商对银行板块的主要观点",
+    "搜索关于黄金价格走势的相关研报，并总结核心观点",
+    "最近有哪些研报提到了英伟达？",
+    "新能源车行业近期有哪些主要投资观点？"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "HIBOR_RESEARCH_TOKEN",
+        "label": "Hibor Research Token",
+        "required": true,
+        "secret": true,
+        "labelZh": "慧博投研服务 Token"
+      }
+    ],
+    "docUrl": "https://www.hibor.com.cn/mcp/"
+  },
+  "mcp": {
+    "transport": "sse",
+    "url": "https://llmai.hibor.com.cn/api/rag-mcp/sse",
+    "headers": {
+      "Authorization": "Bearer ${HIBOR_RESEARCH_TOKEN}"
+    }
+  }
+}

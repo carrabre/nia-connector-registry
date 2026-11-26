@@ -1,0 +1,45 @@
+{
+  "id": "dnb-global-data",
+  "kind": "mcp",
+  "name": {
+    "zh": "邓白氏查全球",
+    "en": "D&B Global Search"
+  },
+  "description": {
+    "zh": "通过自然语言查询邓白氏全球企业档案、财务数据、风险洞察、企业关联及最终受益人（UBO）等商业洞察。",
+    "en": "Access Dun & Bradstreet global business intelligence such as company profile, financial data, risk insights, corporate linkages and UBO through natural language."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/dnb-global-data.png",
+  "order": 48,
+  "examples": [
+    "查询 Microsoft Corporation 的企业档案",
+    "查看 Apple Inc. 的信用备忘录",
+    "搜索香港地区名为Chow Tai Fook的企业",
+    "查询 Tesla 的公司负责人与联系人"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "DNB_ACCESS_TOKEN",
+        "label": "D&B Access Token",
+        "required": true,
+        "secret": true,
+        "labelZh": "D&B Access Token"
+      }
+    ],
+    "docUrl": "https://openapi.dnbcha.com/agent/globalsearch/login"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://plus.dnb.com/v2/mcp",
+    "headers": {
+      "Authorization": "Bearer ${DNB_ACCESS_TOKEN}"
+    }
+  }
+}

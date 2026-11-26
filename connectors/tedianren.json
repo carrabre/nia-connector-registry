@@ -1,0 +1,51 @@
+{
+  "id": "tedianren",
+  "kind": "mcp",
+  "name": {
+    "zh": "特点人",
+    "en": "Tediaren Talent Assessment"
+  },
+  "description": {
+    "zh": "查询企业人才测评数据：人才检索、组织/部门信息、测评报告与解读。",
+    "en": "Query enterprise talent assessment data: talent search, org/department info, assessment reports and interpretations."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "sse"
+  ],
+  "icon": "icons/tedianren.png",
+  "order": 1411,
+  "examples": [
+    "帮我查找市场部的人才",
+    "分析一下这个部门的测评报告",
+    "查看某位候选人的测评解读"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "TEDIANREN_API_KEY",
+        "label": "API Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "API Key"
+      },
+      {
+        "key": "COMPANY_NAME",
+        "label": "Company Name",
+        "required": true,
+        "secret": false,
+        "labelZh": "公司名称"
+      }
+    ],
+    "docUrl": "https://ai.tedianren.com/open/v1/skills.md"
+  },
+  "mcp": {
+    "transport": "sse",
+    "url": "https://ai.tedianren.com/mcp",
+    "headers": {
+      "Authorization": "Bearer ${TEDIANREN_API_KEY}"
+    }
+  }
+}

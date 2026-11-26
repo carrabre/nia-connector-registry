@@ -1,0 +1,32 @@
+{
+  "id": "open-g7-com-cn",
+  "kind": "mcp",
+  "name": {
+    "zh": "G7易流开发者平台",
+    "en": "G7 Yiliu Open Platform"
+  },
+  "description": {
+    "zh": "通过 G7易流开发者平台的接口，查询车辆、司机、位置轨迹、IoT 实时与历史数据、安全事件、场站围栏等业务数据。",
+    "en": "Query vehicles, drivers, trips, IoT telemetry, safety events and geofences on the G7 Yiliu open platform. Read-only APIs called in three steps: search, describe, query."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/open-g7-com-cn.svg",
+  "order": 1563,
+  "examples": [
+    "帮我查一下公司现在有哪些车辆，列出前 10 辆",
+    "川A99999 现在在哪？速度和方向是多少",
+    "查一下昨天的超速事件",
+    "统计一下这周每辆车的行驶里程"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://open.g7.com.cn/open-mcp/mcp"
+  }
+}

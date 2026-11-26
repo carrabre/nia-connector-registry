@@ -1,0 +1,44 @@
+{
+  "id": "xt-ai-tool-center-token",
+  "kind": "mcp",
+  "name": {
+    "zh": "小题 AI 工具中心",
+    "en": "XT AI Tool Center"
+  },
+  "description": {
+    "zh": "调用小题提供的 AI 与内容工具，并按实际使用量计费。",
+    "en": "Use XT AI and content tools with usage-based billing."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/xt-ai-tool-center-token.svg",
+  "order": 1546,
+  "examples": [
+    "搜索小红书关键词下的热门笔记",
+    "分析这张图片中的内容",
+    "根据要求生成一张宣传配图"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "MCP_API_KEY",
+        "label": "MCP Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "MCP Key"
+      }
+    ],
+    "docUrl": "https://xtharness.com/api-keys"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://middle-aitool.gbotai.cn/mcp",
+    "headers": {
+      "Authorization": "Bearer ${MCP_API_KEY}"
+    }
+  }
+}

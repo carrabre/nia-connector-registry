@@ -1,0 +1,30 @@
+{
+  "id": "ifeng-finance",
+  "kind": "mcp",
+  "name": {
+    "zh": "凤凰财经",
+    "en": "Ifeng Finance"
+  },
+  "description": {
+    "zh": "查询凤凰财经的全球财经快报、财经热榜和最新要闻。",
+    "en": "Retrieve breaking financial news, trending stories and market headlines from Ifeng Finance."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/ifeng-finance.png",
+  "order": 37,
+  "examples": [
+    "汇总今天全球市场的主要财经快讯",
+    "列出财经热榜上与政策相关的报道"
+  ],
+  "auth": {
+    "mode": "none"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.deliver.ifeng.com/mcp"
+  }
+}

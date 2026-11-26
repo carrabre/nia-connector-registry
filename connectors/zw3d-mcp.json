@@ -1,0 +1,35 @@
+{
+  "id": "zw3d-mcp",
+  "kind": "mcp",
+  "name": {
+    "zh": "中望3D MCP",
+    "en": "ZW3D MCP"
+  },
+  "description": {
+    "zh": "用自然语言驱动中望3D，让设计回归思考本身。",
+    "en": "Drive ZW3D with natural language and return design to pure ideation."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "stdio"
+  ],
+  "icon": "icons/zw3d-mcp.svg",
+  "order": 65,
+  "examples": [
+    "帮我用中望3D画一个边长为10cm的正方体",
+    "用中望3D创建一个长120mm、宽80mm、厚10mm的矩形法兰盘：中心开一个直径40mm的通孔，四角各开一个直径8mm的安装孔",
+    "（上传工程图截图）请根据我上传的二维机械工程图，在中望3D 2027中还原为可编辑的参数化三维模型"
+  ],
+  "auth": {
+    "mode": "none"
+  },
+  "mcp": {
+    "transport": "stdio",
+    "command": "npx",
+    "args": [
+      "-y",
+      "zw3d-mcp"
+    ]
+  }
+}

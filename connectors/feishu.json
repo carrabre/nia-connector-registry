@@ -1,0 +1,36 @@
+{
+  "id": "feishu",
+  "kind": "cli",
+  "name": {
+    "zh": "飞书",
+    "en": "Feishu"
+  },
+  "description": {
+    "zh": "使用飞书官方命令行工具查询和管理消息、文档、多维表格、日历及任务。首次登录前需运行 lark-cli config init 配置应用。",
+    "en": "Use the official Feishu CLI to work with messages, documents, Base, calendars and tasks. Run lark-cli config init before signing in for the first time."
+  },
+  "category": "office",
+  "tags": [
+    "office",
+    "command-line"
+  ],
+  "icon": "icons/feishu.png",
+  "order": 4,
+  "examples": [
+    "查找飞书知识库中最新的差旅报销制度并整理要点",
+    "列出我下周的会议与未完成的待办",
+    "汇总项目群本周讨论的待决事项"
+  ],
+  "auth": {
+    "mode": "cli-auth",
+    "docUrl": "https://github.com/larksuite/cli"
+  },
+  "cli": {
+    "binary": "lark-cli",
+    "install": "npx @larksuite/cli@latest install",
+    "versionCommand": "lark-cli --version",
+    "authCommand": "lark-cli auth login --recommend",
+    "checkCommand": "lark-cli auth status",
+    "docsUrl": "https://github.com/larksuite/cli"
+  }
+}

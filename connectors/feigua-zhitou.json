@@ -1,0 +1,30 @@
+{
+  "id": "feigua-zhitou",
+  "kind": "mcp",
+  "name": {
+    "zh": "飞瓜智投",
+    "en": "Feigua Zhitou"
+  },
+  "description": {
+    "zh": "查询直播场次、成交、广告投放和商品表现。",
+    "en": "Look up livestream sessions, sales, ad spend and product performance."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/feigua-zhitou.png",
+  "order": 1116,
+  "examples": [
+    "梳理昨天直播间的流量和成交表现",
+    "比较本周两场直播的商品转化率"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://xs-zhitou.51zhitou.cn/mcp"
+  }
+}

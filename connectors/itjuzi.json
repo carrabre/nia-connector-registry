@@ -1,0 +1,43 @@
+{
+  "id": "itjuzi",
+  "kind": "mcp",
+  "name": {
+    "zh": "IT 桔子",
+    "en": "IT Juzi"
+  },
+  "description": {
+    "zh": "检索创投企业、融资事件、行业标签和投资机构。",
+    "en": "Search venture-backed companies, funding rounds, sectors and investors."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/itjuzi.png",
+  "order": 51,
+  "examples": [
+    "列出最近获融资的国内机器人公司",
+    "比较两家投资机构在医疗行业的投资记录"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "ITJUZI_API_KEY",
+        "label": "API Key",
+        "labelZh": "API 密钥",
+        "required": true,
+        "secret": true
+      }
+    ],
+    "docUrl": "https://mcp.itjuzi.com"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.itjuzi.com/mcp",
+    "headers": {
+      "Authorization": "Bearer ${ITJUZI_API_KEY}"
+    }
+  }
+}

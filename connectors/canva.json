@@ -1,0 +1,30 @@
+{
+  "id": "canva",
+  "kind": "mcp",
+  "name": {
+    "zh": "Canva 可画",
+    "en": "Canva"
+  },
+  "description": {
+    "zh": "查找、创作和批量填充设计，并导出演示文稿和社交媒体素材。",
+    "en": "Find, create, bulk-fill and export designs for presentations and social media."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/canva.png",
+  "order": 14,
+  "examples": [
+    "为季度复盘创建一套可编辑的演示文稿",
+    "用同一模板为三个活动生成社交媒体海报"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.canva.cn/mcp"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "rhinobird",
+  "kind": "mcp",
+  "name": {
+    "zh": "莱诺鸟",
+    "en": "Rhinobird"
+  },
+  "description": {
+    "zh": "莱诺鸟，助力品牌新品开发与电商营销的 AI 创作助手。从市场洞察、产品概念到包装设计，探索新品方向；围绕产品生成电商详情图、场景图、广告海报和营销视频，让产品创意与营销内容高效落地。",
+    "en": "Rhinobird is an AI creative assistant for new product development and e-commerce marketing. Explore new product opportunities through market insights, product concepts, and packaging design, then create e-commerce detail images, lifestyle visuals, ad posters, and marketing videos."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/rhinobird.svg",
+  "order": 1513,
+  "examples": [
+    "为一款主打舒缓保湿的身体乳构思产品概念和包装设计",
+    "根据这款产品，帮我生成一组电商详情图",
+    "用这个产品制作一条UGC网红带货的广告视频"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://www.lainuoniao.com/api/v1/explorer/mcp"
+  }
+}

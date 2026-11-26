@@ -1,0 +1,32 @@
+{
+  "id": "caoliao-qrcode",
+  "kind": "mcp",
+  "name": {
+    "zh": "草料二维码",
+    "en": "Caoliao QRCode"
+  },
+  "description": {
+    "zh": "读取并分析你组织在草料二维码里的数据：按指标出数、看分布趋势、下钻到具体记录，也能看码被扫了多少次、多少人扫，以及浏览码、表单与分区。只读不改数据，需组织管理员授权。",
+    "en": "Analyze your Caoliao QRCode organization data: metrics, trends, record drill-down, QR scan volume, codes and forms. Read-only; org admin authorizes."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/caoliao-qrcode.svg",
+  "order": 25,
+  "examples": [
+    "这个月我们的码被扫了多少次、多少人扫，哪些码扫得最多",
+    "这个月各巡检计划完成得怎么样，还有多少逾期没做",
+    "上个月设备点检结果异常的有多少条，分别是哪些设备",
+    "哪些贴了码的资产最近 14 天没有记录，最后一次是什么时候"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://open.cli.im/mcp"
+  }
+}

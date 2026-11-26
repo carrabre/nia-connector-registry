@@ -1,0 +1,51 @@
+{
+  "id": "zfs-fssc-ai",
+  "kind": "mcp",
+  "name": {
+    "zh": "中兴新云AI智报",
+    "en": "ZTC AI Assistant"
+  },
+  "description": {
+    "zh": "财务云 AI 报销助手：用自然语言完成报销申请、发票查询识别、报销单查询与费用审批等操作。",
+    "en": "ZTE FSSC AI reimbursement assistant: file reimbursements, recognize and query invoices, query expense bills and approve via natural language."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "sse"
+  ],
+  "icon": "icons/zfs-fssc-ai.png",
+  "order": 1036,
+  "examples": [
+    "帮我查询本月已提交的报销单",
+    "创建一张去北京出差的差旅报销单",
+    "我有一笔餐费要报销，帮我走流程"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "ZFS_LOGIN_KEY",
+        "label": "FSSC Account",
+        "required": true,
+        "secret": true,
+        "labelZh": "财务云账号"
+      },
+      {
+        "key": "ZFS_PASSWORD",
+        "label": "FSSC Password",
+        "required": true,
+        "secret": true,
+        "labelZh": "财务云密码"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "sse",
+    "url": "https://mcpdemo.ztccloud.com.cn/sse",
+    "headers": {
+      "X-Zfs-Login-Key": "${ZFS_LOGIN_KEY}",
+      "X-Zfs-Login-Password": "${ZFS_PASSWORD}"
+    }
+  }
+}

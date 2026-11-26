@@ -1,0 +1,32 @@
+{
+  "id": "haoxinqing-mood",
+  "kind": "mcp",
+  "name": {
+    "zh": "好心情心理健康",
+    "en": "HaoXinQing Mental Health"
+  },
+  "description": {
+    "zh": "好心情心理健康服务：记录每日情绪并查看趋势与分布统计，浏览专业心理测评量表，获取正念冥想放松内容。适用于情绪管理、心理健康自测与放松减压场景。",
+    "en": "HaoXinQing mental health service: track daily emotions with trend and distribution stats, browse professional psychological assessment scales, and access guided meditation content."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/haoxinqing-mood.svg",
+  "order": 1388,
+  "examples": [
+    "帮我记录一下今天的情绪，有点焦虑，中等强度",
+    "看看我这周的情绪变化趋势",
+    "有哪些心理测评量表可以做？",
+    "推荐一个冥想音频帮我放松一下"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://goodmood.haoxinqing.cn/hxq-agent/mcp"
+  }
+}

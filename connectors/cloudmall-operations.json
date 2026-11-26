@@ -1,0 +1,32 @@
+{
+  "id": "cloudmall-operations",
+  "kind": "mcp",
+  "name": {
+    "zh": "云MALL运营",
+    "en": "CloudMall Operations"
+  },
+  "description": {
+    "zh": "查询云MALL业务数据（订单/商品/会员/促销/分销/门店/物流/直播/装修页面/素材库），执行商品发布/上下架/隐藏、分销佣金与提现审核、导购与弹窗互动等运营操作，分析经营指标并生成报告。",
+    "en": "Query CloudMall business data (orders, products, members, promotions, distribution, stores, logistics, live streaming, decorated pages, and the material library), execute operations such as product publishing/shelving/hiding, distributor commission and withdrawal review, guide and popup management, and analyze operating metrics to generate reports."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/cloudmall-operations.svg",
+  "order": 1172,
+  "examples": [
+    "查一下今天的待发货订单",
+    "现在有哪些进行中的促销活动",
+    "查一下最近 7 天新增的会员",
+    "查一下库存不足的商品有哪些"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://admin.rmall-solution.com/mcp"
+  }
+}

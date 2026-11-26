@@ -1,0 +1,45 @@
+{
+  "id": "sellfox-mcp",
+  "kind": "mcp",
+  "name": {
+    "zh": "赛狐ERP",
+    "en": "SellfoxERP"
+  },
+  "description": {
+    "zh": "通过自然语言查询和管理赛狐ERP的数据，涵盖店铺、订单、利润报表、多平台结算单以及亚马逊 SP 广告的查询与调整。",
+    "en": "Query and manage SellfoxERP data: shops, orders, profit reports, multi-platform settlements and Amazon SP advertising."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/sellfox-mcp.svg",
+  "order": 1346,
+  "examples": [
+    "列出我在赛狐ERP的全部店铺",
+    "查询最近 7 天的订单列表",
+    "看一下本月 Temu 全托管各店铺的利润",
+    "把广告活动 12345 的每日预算调整为 200"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "SELLFOX_MCP_KEY",
+        "label": "Sellfox Mcp Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "MCP KEY"
+      }
+    ],
+    "docUrl": "https://www.sellfox.com/help/features/sellfoxMCP"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://api-mcp.sellfox.com/mcp",
+    "headers": {
+      "X-MCP-Key": "${SELLFOX_MCP_KEY}"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "variflight-mcp",
+  "kind": "mcp",
+  "name": {
+    "zh": "飞常准",
+    "en": "VariFlight"
+  },
+  "description": {
+    "zh": "查询航班动态、运行分析、逐航班机票与价格、机场与航司服务，以及当前用户的行程、统计和航班关注信息。用户身份由 C 端 MCP Key 确定。",
+    "en": "Query flight status, operational analysis, per-flight tickets and fares, airport and airline services, plus trips, statistics, and followed flights for the currently authenticated user."
+  },
+  "category": "travel-map",
+  "tags": [
+    "travel-map",
+    "streamable-http"
+  ],
+  "icon": "icons/variflight-mcp.png",
+  "order": 15,
+  "examples": [
+    "查询 MU5330 明天的航班动态。",
+    "分析我下一趟航班的延误和取消风险。",
+    "查询明天北京到上海每个航班的机票价格和售罄状态。",
+    "查询下周上海到东京的往返价格参考。"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "VARIFLIGHT_MCP_KEY",
+        "label": "User MCP Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "用户 MCP Key"
+      }
+    ],
+    "docUrl": "https://cmcp.variflight.com/"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://c-gw.variflight.com/chat_message/mcp/api/legacy",
+    "headers": {
+      "Authorization": "Bearer ${VARIFLIGHT_MCP_KEY}"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "pandadata",
+  "kind": "mcp",
+  "name": {
+    "zh": "PandaData 金融数据",
+    "en": "PandaData"
+  },
+  "description": {
+    "zh": "查询、整理和分析 A 股、期货、期权、港美股、基金、宏观经济及量化因子等金融数据，支持统计比较与趋势归纳。",
+    "en": "Query, organize, and analyze financial data across Chinese, Hong Kong, and U.S. equities, futures, options, funds, macroeconomics, and quantitative factors."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/pandadata.svg",
+  "order": 1083,
+  "examples": [
+    "查询贵州茅台过去一年的日线行情，并统计月度收益率",
+    "比较沪深 300 和中证 500 最近三年的表现与波动",
+    "查询螺纹钢期货主力合约及近期行情变化",
+    "整理最近五年中国主要宏观指标并归纳趋势"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://pandadatamcp.pandaaiquant.com/mcp"
+  }
+}

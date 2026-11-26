@@ -1,0 +1,32 @@
+{
+  "id": "yihook",
+  "kind": "mcp",
+  "name": {
+    "zh": "易乎 yihook",
+    "en": "yihook"
+  },
+  "description": {
+    "zh": "使用面向产品的图像、视频和内容分析工具。",
+    "en": "Use product-focused image, video, and content analysis tools."
+  },
+  "category": "design",
+  "tags": [
+    "e-commerce",
+    "content-generation"
+  ],
+  "icon": "icons/yihook.png",
+  "auth": {
+    "mode": "nia-oauth",
+    "oauth": {
+      "authorizeUrl": "https://app.yihook.cn/api/oauth/authorize",
+      "clientId": "a8f19e86-ab29-4d1e-a2c0-9cb357a8dd8a",
+      "scope": "account:read image:create image:read file:upload product:read product:create analysis:read analysis:create video:read video:create social:read social:create audio:read audio:create",
+      "usePkce": true,
+      "resource": "https://app.yihook.cn/api/mcp"
+    }
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://app.yihook.cn/api/mcp"
+  }
+}

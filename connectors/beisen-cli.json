@@ -1,0 +1,32 @@
+{
+  "id": "beisen-cli",
+  "kind": "mcp",
+  "name": {
+    "zh": "北森AI · HR专家",
+    "en": "Beisen AI·HR Expert"
+  },
+  "description": {
+    "zh": "查询招聘、人事及组织信息，办理常见人力资源事务。",
+    "en": "Look up recruiting, personnel, and organizational information and handle common HR tasks."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/beisen-cli.png",
+  "order": 60,
+  "examples": [
+    "帮我查下我有哪些待办/已办？",
+    "我上个月有没有迟到，或者忘记打卡？",
+    "我团队上月的公出、出差情况",
+    "我要开证明"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.italent.cn/mcp"
+  }
+}

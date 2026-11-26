@@ -1,0 +1,45 @@
+{
+  "id": "slgj-finance-engine",
+  "kind": "mcp",
+  "name": {
+    "zh": "丝路E投财务引擎",
+    "en": "SLGJ Finance Engine"
+  },
+  "description": {
+    "zh": "投融资项目全寿命财务模型：五类输入直算11张报表、Excel/看板/Word报告出稿、勾稽体检、指标反算、经济评价、可行性研究报告。支持AI财务分析与自动化财务建模。",
+    "en": "Full-life financial modeling for investment projects: 11 native statements from 5 input files, Excel/dashboard/Word deliverables, model consistency checks, IRR solving, economic evaluation, and feasibility study reports. AI-powered financial analysis and automated modeling."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/slgj-finance-engine.png",
+  "order": 1422,
+  "examples": [
+    "用这份五类输入数据建财务模型并快速测算",
+    "对这个项目做财务分析：偿债能力和盈利能力怎么样",
+    "帮我财务建模：收入成本按我说的参数出全套测算",
+    "反算收入要涨多少才能让资本金IRR达到8%"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "SLGJ_TOKEN",
+        "label": "MCP Token",
+        "required": true,
+        "secret": true,
+        "labelZh": "MCP 令牌"
+      }
+    ],
+    "docUrl": "https://www.slgj.cn/payment/mcp_access"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://www.slgj.cn/skills-api/api/v1/mcp",
+    "headers": {
+      "Authorization": "Bearer ${SLGJ_TOKEN}"
+    }
+  }
+}

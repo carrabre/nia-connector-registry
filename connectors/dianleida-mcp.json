@@ -1,0 +1,32 @@
+{
+  "id": "dianleida-mcp",
+  "kind": "mcp",
+  "name": {
+    "zh": "店雷达",
+    "en": "Dianleida"
+  },
+  "description": {
+    "zh": "跨境电商选品与供应链分析助手，涵盖商品搜索、跨境货源筛选、图片找同款、类目查询、商品趋势与销量分析、供应商及店铺榜单等能力，助力高效发现商品机会并评估货源。",
+    "en": "An AI assistant for cross-border product sourcing and supply-chain analysis, covering product search, cross-border supply selection, image matching, category discovery, trend and sales analysis, and supplier and store rankings."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/dianleida-mcp.png",
+  "order": 1608,
+  "examples": [
+    "寻找适合跨境销售的户外用品，并筛选优质货源",
+    "根据这张商品图片查找相似款和可参考的供应商",
+    "分析某类商品的热销趋势和市场机会",
+    "查询一个品类并整理商品与店铺信息"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.dianleida.net/mcp"
+  }
+}

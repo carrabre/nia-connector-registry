@@ -1,0 +1,36 @@
+{
+  "id": "file-toolkit",
+  "kind": "mcp",
+  "name": {
+    "zh": "文件工具箱",
+    "en": "File Toolkit"
+  },
+  "description": {
+    "zh": "本地文件处理工具箱：图片压缩与格式转换、PDF 拆分合并与互转、CSV/JSON 互转、Markdown 转 HTML、批量重命名、文件信息查询。全部在本机完成，文件不上传，无需任何密钥。",
+    "en": "Local file toolkit: compress and convert images, split, merge and convert PDFs, convert between CSV and JSON, turn Markdown into HTML, batch rename files, and inspect file details. Everything runs on your own machine - no uploads, no API keys."
+  },
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "stdio"
+  ],
+  "icon": "icons/file-toolkit.svg",
+  "order": 1542,
+  "examples": [
+    "把这个文件夹里的图片都压到 500KB 以下",
+    "把这几张 PNG 转成 WebP",
+    "把这个 PDF 每一页都拆成单独的 PDF",
+    "把这个 CSV 转成 JSON"
+  ],
+  "auth": {
+    "mode": "none"
+  },
+  "mcp": {
+    "transport": "stdio",
+    "command": "npx",
+    "args": [
+      "-y",
+      "file-toolkit-mcp@1.0.1"
+    ]
+  }
+}

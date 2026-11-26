@@ -1,0 +1,30 @@
+{
+  "id": "kuaidizhushou-erp",
+  "kind": "mcp",
+  "name": {
+    "zh": "快递助手 ERP",
+    "en": "Kuaidi Zhushou ERP"
+  },
+  "description": {
+    "zh": "查询电商订单、售后、采购、库存、物流和经营数据。",
+    "en": "Look up ecommerce orders, returns, procurement, inventory, shipping and operating data."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/kuaidizhushou-erp.png",
+  "order": 1119,
+  "examples": [
+    "按仓库统计待发货订单",
+    "对比本周和上周的退货量及主要原因"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://consoleopen.kdzs.com/mcp"
+  }
+}

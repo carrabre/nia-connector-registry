@@ -1,0 +1,31 @@
+{
+  "id": "securities-open-api",
+  "kind": "mcp",
+  "name": {
+    "zh": "诺亚证券开放平台",
+    "en": "Noah Securities Open API"
+  },
+  "description": {
+    "zh": "查询证券账户持仓、自选股与实时行情，支持港股与美股市场数据查询。",
+    "en": "Query securities account positions, watchlists and real-time market quotes for HK and US equities."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/securities-open-api.svg",
+  "order": 1393,
+  "examples": [
+    "查询我的持仓和今日盈亏",
+    "列出我的自选股最新价",
+    "看下腾讯控股近一个月的走势"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://securities-open-api.noahgroup.com/mcp"
+  }
+}

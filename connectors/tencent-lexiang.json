@@ -1,0 +1,30 @@
+{
+  "id": "tencent-lexiang",
+  "kind": "mcp",
+  "name": {
+    "zh": "腾讯乐享",
+    "en": "Tencent Lexiang"
+  },
+  "description": {
+    "zh": "搜索企业知识、读写页面，并管理团队知识库、文件与智能表格。",
+    "en": "Search company knowledge, read and edit pages, and manage team knowledge bases, files and smart tables."
+  },
+  "category": "office",
+  "tags": [
+    "office",
+    "streamable-http"
+  ],
+  "icon": "icons/tencent-lexiang.png",
+  "order": 17,
+  "examples": [
+    "查找最新的差旅报销制度并列出相关页面",
+    "整理项目知识库中有关上线流程的内容"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.lexiang-app.com/mcp"
+  }
+}

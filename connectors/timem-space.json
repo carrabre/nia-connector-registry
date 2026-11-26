@@ -1,0 +1,44 @@
+{
+  "id": "timem-space",
+  "kind": "mcp",
+  "name": {
+    "zh": "记忆管理 · 太忆空间 TiMEM SPACE",
+    "en": "TiMEM Space"
+  },
+  "description": {
+    "zh": "跨 Agent 记忆管理平台——太忆空间，让你的记忆随你走。通过 MCP 标准协议为 AI 助手提供跨 Agent 的长期记忆：语义检索（search_memories）、记忆写入（create_memory）、记忆删除（delete_memory）与记忆场景分类（classify_memory_scene）。说一次「记住」，换多少个 Agent 都记得你。",
+    "en": "Cross-Agent Memory Management Platform — TiMEM Space, take your memories wherever you go. Provides cross-agent long-term memory over the MCP protocol: search_memories, create_memory, delete_memory and classify_memory_scene. Say \"remember\" once, and every Agent will remember you."
+  },
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "streamable-http"
+  ],
+  "icon": "icons/timem-space.svg",
+  "order": 1294,
+  "examples": [
+    "保存一下刚才聊过的重点内容",
+    "列出上周的重要记忆",
+    "删除关于XX的记忆",
+    "记录一下"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "API_KEY",
+        "label": "API Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "API Key"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://api.space.timem.cloud/mcp/",
+    "headers": {
+      "X-API-Key": "${API_KEY}"
+    }
+  }
+}

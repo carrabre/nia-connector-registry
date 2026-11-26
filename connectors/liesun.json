@@ -1,0 +1,31 @@
+{
+  "id": "liesun",
+  "kind": "mcp",
+  "name": {
+    "zh": "猎隼AI智聘",
+    "en": "Liesun AI Recruiting"
+  },
+  "description": {
+    "zh": "连接猎隼，科学选人、精准选人。人选对比、面试录音分析、在招进展和招聘漏斗，一句话快速评估还要不要往下推。",
+    "en": "Connect Liesun for scientific, precise hiring. Compare candidates, review interview-recording analysis, track pipeline and funnel — quickly assess in one sentence whether to move someone forward."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/liesun.svg",
+  "order": 1240,
+  "examples": [
+    "这个人跟岗位匹配吗，短板和风险是什么，还要不要往下推",
+    "把这几位候选人横向对比：匹配、短板、已有面试结论各差在哪",
+    "这场面试的录音分析里，结论、风险点和建议分别是什么"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://liesun-api.mabangerp.com/api/mcp"
+  }
+}

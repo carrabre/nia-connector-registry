@@ -1,0 +1,30 @@
+{
+  "id": "douyin-worldbook",
+  "kind": "mcp",
+  "name": {
+    "zh": "抖音世界书",
+    "en": "Douyin Worldbook"
+  },
+  "description": {
+    "zh": "查找 IP 角色、人物关系、世界观设定、剧情和创作参考。",
+    "en": "Find fictional characters, relationships, worldbuilding details, plots and reference material."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/douyin-worldbook.png",
+  "order": 65,
+  "examples": [
+    "梳理这个系列的人物关系和故事时间线",
+    "查找主角的官方设定与参考素材"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://baike.douyin.com/douyin/ip/wiki_manage/mcp"
+  }
+}

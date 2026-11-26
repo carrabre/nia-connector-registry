@@ -1,0 +1,32 @@
+{
+  "id": "gongyi-open-mcp",
+  "kind": "mcp",
+  "name": {
+    "zh": "腾讯公益机构服务平台",
+    "en": "Tencent Charity Org Platform"
+  },
+  "description": {
+    "zh": "腾讯公益机构服务平台连接器：用自然语言连接并使用腾讯公益机构服务平台的功能。",
+    "en": "Tencent Charity organization platform connector: connect and use the features of the Tencent Charity organization platform in natural language."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/gongyi-open-mcp.png",
+  "order": 1087,
+  "examples": [
+    "获取当前登录用户和所属机构信息",
+    "查询我机构下的项目列表，重点看教育助学类项目",
+    "查一下本机构的统一社会信用代码和评估等级",
+    "看看[某个项目]最新的进展和受益人数"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://ssl.gongyi.qq.com/gygw-web/api/open/tob/mcp"
+  }
+}

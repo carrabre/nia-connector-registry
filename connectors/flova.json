@@ -1,0 +1,30 @@
+{
+  "id": "flova",
+  "kind": "mcp",
+  "name": {
+    "zh": "Flova AI",
+    "en": "Flova AI"
+  },
+  "description": {
+    "zh": "制作视频和图像，支持脚本、分镜、修订、审阅与导出。",
+    "en": "Create images and videos with support for scripts, storyboards, revisions, review and export."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/flova.png",
+  "order": 1144,
+  "examples": [
+    "把这份广告创意转换成六格分镜",
+    "为这个短片补充一张不同配色的封面"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://service.flova.tv/api/mcp/"
+  }
+}

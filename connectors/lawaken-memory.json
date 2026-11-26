@@ -1,0 +1,31 @@
+{
+  "id": "lawaken-memory",
+  "kind": "mcp",
+  "name": {
+    "zh": "李未可记忆",
+    "en": "Lawaken Memory"
+  },
+  "description": {
+    "zh": "读取在李未可眼镜里的记忆、原文片段和记忆包",
+    "en": "Read your Lawaken memories, transcript passages, and memory packages"
+  },
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "streamable-http"
+  ],
+  "icon": "icons/lawaken-memory.png",
+  "order": 1301,
+  "examples": [
+    "查找我本周关于项目评审的记忆",
+    "查看这条记忆的原文片段",
+    "列出我的记忆包并查看其中的记忆"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://api.lawaken.com/api/memory/mcp"
+  }
+}

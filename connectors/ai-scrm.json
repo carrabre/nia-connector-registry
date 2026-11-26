@@ -1,0 +1,45 @@
+{
+  "id": "ai-scrm",
+  "kind": "mcp",
+  "name": {
+    "zh": "三谋客 AI-SCRM 客户助手",
+    "en": "Sanmouke AI-SCRM Assistant"
+  },
+  "description": {
+    "zh": "连接企业微信 AI-SCRM：查询客户画像、互动时间线、流失风险与高价值客户，创建跟进任务、打标签、调整评分并推送企微通知。",
+    "en": "Connect to WeCom AI-SCRM: query customer profiles, interaction timelines, churn risk and high-value customers; create follow-up tasks, manage tags, adjust scores and push WeCom notifications."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/ai-scrm.png",
+  "order": 1604,
+  "examples": [
+    "查一下张伟的客户画像和最近互动",
+    "列出流失风险 3 级以上的客户，按风险排序",
+    "给李娜打上「高意向」标签，并建一条明天下午的电话跟进任务",
+    "看看最近 30 天新增了多少客户"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "SCRM_SITE_KEY",
+        "label": "Site key",
+        "required": true,
+        "secret": true,
+        "labelZh": "站点密钥"
+      }
+    ],
+    "docUrl": "https://scrm.3mw.com.cn"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://scrm.3mw.com.cn/mcp-bridge/mcp",
+    "headers": {
+      "X-Site-Key": "${SCRM_SITE_KEY}"
+    }
+  }
+}

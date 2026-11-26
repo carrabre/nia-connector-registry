@@ -1,0 +1,63 @@
+{
+  "id": "alipay-merchant",
+  "kind": "mcp",
+  "name": {
+    "zh": "支付宝商家支付",
+    "en": "Alipay Merchant Payments"
+  },
+  "description": {
+    "zh": "通过支付宝开放平台商家应用查询交易和退款状态；需配置应用签名密钥。",
+    "en": "Use an Alipay merchant app to check payment and refund status; requires signing credentials."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "stdio"
+  ],
+  "icon": "icons/alipay-merchant.png",
+  "order": 36,
+  "examples": [
+    "查询这笔商家订单的付款状态",
+    "检查这笔退款是否到账"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "AP_APP_ID",
+        "label": "Alipay application ID",
+        "labelZh": "支付宝应用 ID",
+        "required": true,
+        "secret": false
+      },
+      {
+        "key": "AP_APP_KEY",
+        "label": "Application signing private key",
+        "labelZh": "应用签名私钥",
+        "required": true,
+        "secret": true
+      },
+      {
+        "key": "AP_PUB_KEY",
+        "label": "Alipay verification public key",
+        "labelZh": "支付宝验签公钥",
+        "required": true,
+        "secret": false
+      }
+    ],
+    "docUrl": "https://www.npmjs.com/package/@alipay/mcp-server-alipay"
+  },
+  "mcp": {
+    "transport": "stdio",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@alipay/mcp-server-alipay@2.0.0"
+    ],
+    "env": {
+      "AP_APP_ID": "${AP_APP_ID}",
+      "AP_APP_KEY": "${AP_APP_KEY}",
+      "AP_PUB_KEY": "${AP_PUB_KEY}"
+    }
+  }
+}

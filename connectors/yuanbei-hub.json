@@ -1,0 +1,51 @@
+{
+  "id": "yuanbei-hub",
+  "kind": "mcp",
+  "name": {
+    "zh": "生意专家",
+    "en": "Yuanbei Business Hub"
+  },
+  "description": {
+    "zh": "连锁门店经营数据助手，支持销售排名、库存补货、会员分析和经营诊断等查询",
+    "en": "Chain-store business data assistant for sales ranking, inventory, member and operation insights"
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/yuanbei-hub.svg",
+  "order": 1263,
+  "examples": [
+    "查询连锁店铺哪个店铺销售最好",
+    "帮我看看哪些商品需要补货",
+    "分析一下会员的消费贡献"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "YUANBEI_ACCESS_TOKEN",
+        "label": "Access Token",
+        "required": true,
+        "secret": true,
+        "labelZh": "Access Token"
+      },
+      {
+        "key": "YUANBEI_LOGIN_TOKEN",
+        "label": "Login Token",
+        "required": true,
+        "secret": true,
+        "labelZh": "Login Token"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.kaidian100.cn/mcp",
+    "headers": {
+      "Authorization": "Bearer ${YUANBEI_ACCESS_TOKEN}",
+      "X-Login-Token": "${YUANBEI_LOGIN_TOKEN}"
+    }
+  }
+}

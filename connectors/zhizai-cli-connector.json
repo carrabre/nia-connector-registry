@@ -1,0 +1,34 @@
+{
+  "id": "zhizai-cli-connector",
+  "kind": "cli",
+  "name": {
+    "zh": "智在记录",
+    "en": "Zhizai Record"
+  },
+  "description": {
+    "zh": "通过官方 CLI 连接智在记录，用自然语言查询&创建笔记、管理笔记集&场景等，便捷调用录音转写、AI 总结等能力，实现脚本自动化管理笔记资源。",
+    "en": "Connect to Zhizai recording through the official CLI, use natural language to query & create notes, manage note collections & scenarios, etc., conveniently utilize capabilities such as audio transcription and AI summarization, and achieve automated script management of note resources."
+  },
+  "category": "office",
+  "tags": [
+    "office",
+    "command-line"
+  ],
+  "icon": "icons/zhizai-cli-connector.svg",
+  "order": 1534,
+  "examples": [
+    "帮我查一下最近的会议笔记",
+    "请将文档创建一条笔记",
+    "将我一周的笔记生成周报",
+    "帮我创建关于XX项目的笔记集"
+  ],
+  "auth": {
+    "mode": "cli-auth"
+  },
+  "cli": {
+    "binary": "zhizai",
+    "install": "npm install -g @zhizai/cli@latest",
+    "authCommand": "zhizai auth login --no-open",
+    "checkCommand": "zhizai auth status"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "tm-bmis",
+  "kind": "mcp",
+  "name": {
+    "zh": "TM 零售业务",
+    "en": "TM Retail Business"
+  },
+  "description": {
+    "zh": "查询零售门店经营数据并处理业务事项。",
+    "en": "Look up store performance data and manage retail operations."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/tm-bmis.svg",
+  "order": 1309,
+  "examples": [
+    "帮我查询一下华为这个品牌的信息",
+    "列出所有品牌",
+    "查一下今天的销售业绩"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.aiwork.teamax-cn.cn/TMMcp"
+  }
+}

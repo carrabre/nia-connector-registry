@@ -1,0 +1,30 @@
+{
+  "id": "vibbit",
+  "kind": "mcp",
+  "name": {
+    "zh": "Vibbit",
+    "en": "Vibbit"
+  },
+  "description": {
+    "zh": "管理商品和创作素材，提交与查看数字人、图片、音频和视频生成任务。",
+    "en": "Manage products and creative assets and track avatar, image, audio and video generation jobs."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/vibbit.png",
+  "order": 1125,
+  "examples": [
+    "为这款商品匹配现有素材和数字人",
+    "查找本周已完成的视频任务"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.vibbit.cn/mcp"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "tungee-tuoke",
+  "kind": "mcp",
+  "name": {
+    "zh": "探迹·工商数据",
+    "en": "Tungee Enterprise Statistics"
+  },
+  "description": {
+    "zh": "基于探迹企业大数据图谱，查询和核实企业工商信息，支持股权穿透、实际控制人、股东出资、主要人员、分支机构、对外投资、工商变更、工商年报等全维度企业背调",
+    "en": "Based on the big data graph of enterprise exploration, it queries and verifies corporate business registration information, supporting comprehensive corporate background checks including equity penetration, actual controllers, shareholder capital contributions, key personnel, branches, external investments, business registration changes, and annual business reports."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/tungee-tuoke.svg",
+  "order": 1532,
+  "examples": [
+    "查一下广州探迹科技有限公司的注册资本、成立时间和经营状态",
+    "帮我查下广州探迹科技有限公司的股东结构、实际控制人和对外投资情况",
+    "帮我筛选下这批企业里面，近 3 年成立的，注册资本 100 万元以上的广州市企业"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.tungee.com/tuoke/stream/"
+  }
+}

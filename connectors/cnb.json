@@ -1,0 +1,49 @@
+{
+  "id": "cnb",
+  "kind": "mcp",
+  "name": {
+    "zh": "CNB 云原生构建",
+    "en": "CNB"
+  },
+  "description": {
+    "zh": "浏览 CNB 仓库、议题、合并请求和构建任务。",
+    "en": "Browse repositories, issues, merge requests and builds on CNB."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "stdio"
+  ],
+  "icon": "icons/cnb.png",
+  "order": 50,
+  "examples": [
+    "查找这个仓库待评审的合并请求",
+    "汇总最近三个失败的构建及其原因"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "API_TOKEN",
+        "label": "CNB access token",
+        "labelZh": "CNB 访问令牌",
+        "required": true,
+        "secret": true
+      }
+    ],
+    "docUrl": "https://www.npmjs.com/package/@cnbcool/mcp-server"
+  },
+  "mcp": {
+    "transport": "stdio",
+    "command": "npx",
+    "args": [
+      "-y",
+      "-p",
+      "@cnbcool/mcp-server@0.6.7",
+      "cnb-mcp-stdio"
+    ],
+    "env": {
+      "API_TOKEN": "${API_TOKEN}"
+    }
+  }
+}

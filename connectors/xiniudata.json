@@ -1,0 +1,42 @@
+{
+  "id": "xiniudata",
+  "kind": "mcp",
+  "name": {
+    "zh": "烯牛数据",
+    "en": "XiniuData"
+  },
+  "description": {
+    "zh": "通过自然语言查询创投数据：公司画像与融资历史、投资机构/基金/LP 信息、结构化数据查询、地区私募股权市场统计、政府投资分析、企业事件追踪、专精特新等榜单、研报检索。",
+    "en": "Query VC/PE data with natural language: company profiles and financing history, investor/fund/LP info, structured data query, regional PE market statistics, government investment, event tracking, rankings and research reports."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/xiniudata.svg",
+  "order": 1464,
+  "examples": [
+    "查一下这家公司的基本信息和融资历史",
+    "帮我分析一下江苏去年的私募股权市场情况",
+    "这家公司有哪些风险事件和负面新闻",
+    "推荐 20 家适合这家公司的投资机构"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "API_KEY",
+        "label": "API Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "API Key"
+      }
+    ],
+    "docUrl": "https://open.xiniudata.com"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://vip.xiniudata.com/mcp?api_key=${API_KEY}"
+  }
+}

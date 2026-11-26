@@ -1,0 +1,52 @@
+{
+  "id": "iyiou-connector",
+  "kind": "mcp",
+  "name": {
+    "zh": "亿欧数据MCP",
+    "en": "YiouData MCP"
+  },
+  "description": {
+    "zh": "接入亿欧数据MCP服务，用自然语言查透产业数据——企业投融资、产业链上下游、产业研报等核心数据一目了然，还能随时调阅亿欧发布的产业观点、企业解读与市场洞察，助力您高效进行商业决策。",
+    "en": "Connect to the Yiou Data MCP service and gain in-depth access to industrial data via natural language. Core datasets including corporate investment and financing, industrial chain upstream-downstream relationships, and industry research reports are readily available. You can also retrieve Yiou's published industrial perspectives, enterprise analyses and market insights at any time to support your efficient business decision-making."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/iyiou-connector.svg",
+  "order": 1155,
+  "examples": [
+    "查询字节跳动近一年的融资情况",
+    "对比下小红书和Keep的历史融资事件",
+    "筛选2025年上半年由腾讯投资的融资事件"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "CLIENT_ID",
+        "label": "Client ID",
+        "required": true,
+        "secret": false,
+        "labelZh": "客户端 ID"
+      },
+      {
+        "key": "APP_SECRET",
+        "label": "Client Secret",
+        "required": true,
+        "secret": true,
+        "labelZh": "客户端密钥"
+      }
+    ],
+    "docUrl": "https://data.iyiou.com/ai"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.iyiou.com/data",
+    "headers": {
+      "X-Client-Id": "${CLIENT_ID}",
+      "X-Client-Secret": "${APP_SECRET}"
+    }
+  }
+}

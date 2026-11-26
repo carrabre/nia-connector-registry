@@ -1,0 +1,32 @@
+{
+  "id": "xuanxing",
+  "kind": "mcp",
+  "name": {
+    "zh": "绚星AI · 企业学习专家",
+    "en": "Xuanxing AI · Enterprise Learning Expert"
+  },
+  "description": {
+    "zh": "连接绚星云学习数据，快速查询课程、学习待办、老师批阅、项目进度、学时学分、成长地图、测评与发展计划等",
+    "en": "Connects to Xuanxing Cloud Learning data to quickly look up courses, study to-dos, teacher grading, project progress, study hours and credits, growth maps, assessments and development plans."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/xuanxing.png",
+  "order": 1596,
+  "examples": [
+    "我有哪些培训项目还没完成？",
+    "我今年拿了多少学分？",
+    "我还有哪些测评没做？",
+    "我想学习销售技巧相关的课程"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://api-phx-tc.yunxuetang.cn/nova-mcp/mcp"
+  }
+}

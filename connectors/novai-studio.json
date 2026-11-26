@@ -1,0 +1,31 @@
+{
+  "id": "novai-studio",
+  "kind": "mcp",
+  "name": {
+    "zh": "NovAI Studio",
+    "en": "NovAI Studio"
+  },
+  "description": {
+    "zh": "操作创作画布并管理生成内容。",
+    "en": "Work with creative canvases and manage generated content."
+  },
+  "category": "design",
+  "tags": [
+    "canvas",
+    "content-generation"
+  ],
+  "icon": "icons/novai-studio.png",
+  "auth": {
+    "mode": "nia-oauth",
+    "oauth": {
+      "authorizeUrl": "https://xinxingshuke.com/studio/oauth/authorize",
+      "clientId": "nv_client_AwhqGuabFpbfa7sQ0lZp39tlwHpmgWyL",
+      "scope": "canvas:read canvas:write generation:read generation:write liveness:read liveness:write",
+      "usePkce": true
+    }
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://xinxingshuke.com/api/v1/mcp"
+  }
+}

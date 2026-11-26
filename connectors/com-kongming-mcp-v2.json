@@ -1,0 +1,45 @@
+{
+  "id": "com-kongming-mcp-v2",
+  "kind": "mcp",
+  "name": {
+    "zh": "KongMing-AI MCP",
+    "en": "KongMing-AI MCP"
+  },
+  "description": {
+    "zh": "跨境电商增长数据与 AI 媒体生成工具集：客户评论/提及查询、痛点聚类、竞品对比、GEO（AI 可见度）审计、战略综合，以及商品图生视频、商品套图、图片/视频轻处理、产品图诊断等媒体生成能力。自带来源与样本量，媒体生成按积分实时报价。零编造。",
+    "en": "Cross-border e-commerce growth data & AI media toolset: customer review/mention queries, pain-point clustering, competitor comparison, GEO (AI-visibility) audit, strategic synthesis — plus product-image-to-video, image-set generation, video/image light processing and product-image diagnosis. Sources and sample sizes included; media generation quoted in credits in real time. Zero fabrication."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/com-kongming-mcp-v2.svg",
+  "order": 1523,
+  "examples": [
+    "帮我看看最近一个月客户在抱怨什么，按严重度排序",
+    "对比我和竞品在客户提及里的正负口碑差异",
+    "我的品牌在各大 AI 引擎的可见度怎么样，给我一份审计快照",
+    "把我的商品主图生成一段 6 秒带货视频，先告诉我大概多少积分"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "KONGMING_API_KEY",
+        "label": "Access Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "访问密钥"
+      }
+    ],
+    "docUrl": "https://www.kmingai.com"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.kmingai.com/mcp",
+    "headers": {
+      "Authorization": "Bearer ${KONGMING_API_KEY}"
+    }
+  }
+}

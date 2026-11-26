@@ -1,0 +1,32 @@
+{
+  "id": "jingbei",
+  "kind": "mcp",
+  "name": {
+    "zh": "经贝管家",
+    "en": "Jingbei"
+  },
+  "description": {
+    "zh": "连接经贝管家（业财一体化平台），用自然语言查商品与实时库存：按名称/编码搜商品（售价、规格、分类），看各仓库可用量，判断某商品够不够卖。当前开放的是经贝管家的进销存数据，实时准确。",
+    "en": "Connect to Jingbei (经贝管家), the business-finance platform, to query product and real-time inventory data in natural language: search products by name or code with price, spec and category, see per-warehouse availability, and check whether a given quantity is enough to sell."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/jingbei.svg",
+  "order": 1498,
+  "examples": [
+    "我有哪些经贝管家机构可以查？",
+    "查一下电脑和无人机的售价，以及各仓库分别还有多少可用",
+    "这个商品够不够卖 5 台？不够的话差多少",
+    "洋湖仓库里还有哪些商品有货"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://b.jingbeiguanjia.com/openapi/mcp"
+  }
+}

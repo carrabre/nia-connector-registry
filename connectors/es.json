@@ -1,0 +1,32 @@
+{
+  "id": "es",
+  "kind": "mcp",
+  "name": {
+    "zh": "腾讯云 Elasticsearch Service",
+    "en": "Tencent Cloud Elasticsearch Service"
+  },
+  "description": {
+    "zh": "通过 MCP 操作腾讯云 Elasticsearch Service（ES）：查询实例列表，查看集群健康、节点、分片与线程池状态，浏览索引配置与 Mapping，查询监控指标与集群日志，诊断集群性能与分片未分配问题，并管理集群（节点/磁盘变配、重启、索引 Rollover、别名、Kibana 访问、Logstash 管道）。",
+    "en": "Operate Tencent Cloud Elasticsearch Service (ES) via MCP: list instances, inspect cluster health/nodes/shards/thread pools, browse index settings and mappings, query monitoring metrics and cluster logs, diagnose performance and unassigned shards, and manage clusters (scale nodes/disk, restart, rollover, aliases, Kibana access, Logstash pipelines)."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/es.svg",
+  "order": 1167,
+  "examples": [
+    "帮我查一下 ap-guangzhou 地域下有哪些 ES 集群实例",
+    "看看 es-xxxxxxxx 集群的健康状态，有没有未分配的分片",
+    "查一下 es-xxxxxxxx 最近一小时的 CPU、JVM 内存和磁盘使用率监控数据",
+    "帮我分析 es-xxxxxxxx 集群写入变慢的原因，看下线程池和热点线程"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://tcmcpserver.cloud.tencent.com/es/mcp"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "rys-business-assistant",
+  "kind": "mcp",
+  "name": {
+    "zh": "融易算DeepTax",
+    "en": "RYS DeepTax"
+  },
+  "description": {
+    "zh": "完成登录授权并绑定公司后，可查看绑定公司与客户，进行智能开票、发票查询与统计，并查看银行流水、工资凭证、税种申报等账税数据。",
+    "en": "After signing in and linking a company, you can view linked companies and customers, use smart invoicing, query and analyze invoices, and view accounting and tax data such as bank flows, payroll vouchers, and tax filings."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/rys-business-assistant.png",
+  "order": 1397,
+  "examples": [
+    "列出我绑定的公司和客户",
+    "根据已上传的合同生成发票样票，经我确认后再开具",
+    "查询指定公司2026年1月的银行流水汇总",
+    "汇总指定公司2026年1月的工资单据和记账凭证"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.deeptax.com/mcp"
+  }
+}

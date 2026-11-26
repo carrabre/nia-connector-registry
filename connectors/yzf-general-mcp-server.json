@@ -1,0 +1,31 @@
+{
+  "id": "yzf-general-mcp-server",
+  "kind": "mcp",
+  "name": {
+    "zh": "云帐房",
+    "en": "Yunzhangfang"
+  },
+  "description": {
+    "zh": "一句话把票开了、税报了、政策理清了，省的是钱，更是心。",
+    "en": "One sentence handles your invoicing, tax filing, and policy clarification—saving not just money, but also peace of mind."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/yzf-general-mcp-server.png",
+  "order": 1120,
+  "examples": [
+    "帮我开专票给云帐房网络科技有限公司，开票项目是软件服务费，含税金额 12000 元",
+    "麻烦帮我处理下本期个税申报事项",
+    "帮我检查下本期是否有遗漏的申报事项，企业名称/税号：xxx"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://super-ai-app.yunzhangfang.com/api/mcp/general/stream"
+  }
+}

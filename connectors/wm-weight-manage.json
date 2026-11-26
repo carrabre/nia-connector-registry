@@ -1,0 +1,31 @@
+{
+  "id": "wm-weight-manage",
+  "kind": "mcp",
+  "name": {
+    "zh": "微脉体重管理",
+    "en": "Weimai Weight Management"
+  },
+  "description": {
+    "zh": "生成个性化成人体重管理方案，渲染为可打卡的独立 HTML 页面：分阶段目标、饮食运动建议、餐食照片热量分析、本地体重记录。",
+    "en": "Generate a personalized adult weight-management plan and render it as a standalone interactive HTML page with phased goals, nutrition and exercise guidance, meal photo analysis, and a local weight tracker."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/wm-weight-manage.png",
+  "order": 1143,
+  "examples": [
+    "当前体重53kg，目标50kg，身高160，28岁，女性，久坐，帮我制定一份体重管理方案",
+    "男，35岁，当前体重100kg，要减到89kg，身高180，久坐，吸烟，帮我制定一份体重管理方案",
+    "分析这张午餐照片的热量，并纳入我的体重管理方案"
+  ],
+  "auth": {
+    "mode": "none"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://ichoice.myweimai.com/weimai-gpt/mcp"
+  }
+}

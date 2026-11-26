@@ -1,0 +1,48 @@
+{
+  "id": "laiye-adp",
+  "kind": "mcp",
+  "name": {
+    "zh": "来也智能文档专家",
+    "en": "Laiye Agentic Document Expert"
+  },
+  "description": {
+    "zh": "让 Agent 直接读懂并处理任何业务文档。对话上传发票、订单、合同等文件即可完成内容识别、关键信息抽取并输出结构化结果。支持中国 30+ 票据（含验真）、海外多语言发票及 11 种常用证件，覆盖 PDF、图片、Word、Excel、OFD 等格式。",
+    "en": "Let your Agent understand and process any business document directly. Simply upload invoices, purchase orders, contracts, and other files in the chat to identify content, extract key information, and generate structured results. Supports 30+ types of Chinese business documents with authenticity verification, multilingual overseas invoices, and 11 commonly used identity documents across PDF, image, Word, Excel, OFD, and other formats."
+  },
+  "category": "office",
+  "tags": [
+    "office",
+    "stdio"
+  ],
+  "icon": "icons/laiye-adp.svg",
+  "order": 1157,
+  "examples": [
+    "用 ADP 连接器帮我抽取这份发票的信息，并查验发票真伪：https://mintcdn.com/laiye-adp/DcRsiKcD3aAARaIX/images/exp.jpg",
+    "用 ADP 连接器帮我解析这份 PDF 合同，提取完整的文本内容和表格",
+    "用 ADP 连接器帮我识别这张身份证，提取姓名、身份证号等字段",
+    "用 ADP 连接器帮我批量抽取这批海外发票的供应商、金额和税费信息"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "ADP_API_KEY",
+        "label": "Adp Api Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "API Key"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "stdio",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@laiye-adp/mcp"
+    ],
+    "env": {
+      "ADP_API_KEY": "${ADP_API_KEY}"
+    }
+  }
+}

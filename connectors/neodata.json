@@ -1,0 +1,32 @@
+{
+  "id": "neodata",
+  "kind": "mcp",
+  "name": {
+    "zh": "腾讯金融科技NeoData数据库",
+    "en": "Tencent FinTech NeoData"
+  },
+  "description": {
+    "zh": "由腾讯金融科技链接各大权威来源，集成100+工具，覆盖股票、指数、基金、债券、期货、外汇、大宗商品与宏观，提供行情、财报、资金流向、研报评级，口径统一、可溯源，并支持 A股 / 港股 自然语言选股。",
+    "en": "Powered by Tencent Financial Technology and connected to authoritative sources: 100+ tools for quotes, financials, capital flows, ratings and natural-language screening of A-shares and HK stocks."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/neodata.svg",
+  "order": 1013,
+  "examples": [
+    "贵州茅台 近30日股价走势",
+    "招商银行 2025年归母净利润",
+    "腾讯控股 业绩电话会",
+    "沪深300 当前PE估值百分位"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://neodata.tencent.com/proxy/mcp"
+  }
+}

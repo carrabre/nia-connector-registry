@@ -1,0 +1,32 @@
+{
+  "id": "car-saas",
+  "kind": "mcp",
+  "name": {
+    "zh": "停车运营助手",
+    "en": "Parking Operations"
+  },
+  "description": {
+    "zh": "查询停车场今日收入/车流/剩余车位、车辆信息、通行记录、临停收费记录、收入车流日报、设备与车道状态。",
+    "en": "Query parking lot operations: daily revenue, traffic, available spaces, vehicles, passing and fee records, devices and lanes."
+  },
+  "category": "travel-map",
+  "tags": [
+    "travel-map",
+    "streamable-http"
+  ],
+  "icon": "icons/car-saas.svg",
+  "order": 1321,
+  "examples": [
+    "今天停车场的收入和剩余车位是多少？",
+    "查一下粤B12345这台车",
+    "最近一周的通行记录和收费记录",
+    "本月各车场的收入趋势"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://car-mobile.aimctr.cn/mcp"
+  }
+}

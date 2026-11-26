@@ -1,0 +1,30 @@
+{
+  "id": "agentkey",
+  "kind": "mcp",
+  "name": {
+    "zh": "AgentKey",
+    "en": "AgentKey"
+  },
+  "description": {
+    "zh": "搜索网页与公开数据，发现并调用 AgentKey 平台支持的服务。",
+    "en": "Search public web data and discover services supported by AgentKey."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/agentkey.png",
+  "order": 1152,
+  "examples": [
+    "查找这个开源项目最近的发布公告",
+    "汇总三篇公开网页并保留来源链接"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://api.agentkey.app/v1/mcp"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "cue-parser",
+  "kind": "mcp",
+  "name": {
+    "zh": "Cue 全能解析助手",
+    "en": "Cue All-in-One Parsing Assistant"
+  },
+  "description": {
+    "zh": "把公网可访问的网页与在线文档解析为结构化内容：Markdown 正文、可分块检索的 chunks，或带来源定位的 hypertext。可直接接在摘要、写作、检索问答等流程前使用。",
+    "en": "Parse publicly reachable web pages and online documents into structured content: Markdown, retrieval-ready chunks, or source-grounded hypertext."
+  },
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "streamable-http"
+  ],
+  "icon": "icons/cue-parser.svg",
+  "order": 1330,
+  "examples": [
+    "把 https://example.com/report 这个网页解析成 Markdown",
+    "解析这篇文章并拆成分块，我要做检索问答",
+    "解析这个 B 站视频页面，把里面的内容取出来"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcpwxx.cuecue.cn/api/omni-reader/mcp/"
+  }
+}

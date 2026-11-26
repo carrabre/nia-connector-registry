@@ -1,0 +1,32 @@
+{
+  "id": "qlchat-mcp",
+  "kind": "mcp",
+  "name": {
+    "zh": "千聊",
+    "en": "Qlchat"
+  },
+  "description": {
+    "zh": "用一句话管理千聊知识店铺，帮你查询店铺经营情况、订单信息、课程交付情况与学员学习数据，辅助您分析店铺数据给予调整建议",
+    "en": "Manage your Qianliao knowledge store with one command: check store performance, order details, course delivery status and student learning data, and get data insights and optimization recommendations to support your business analysis."
+  },
+  "category": "office",
+  "tags": [
+    "office",
+    "streamable-http"
+  ],
+  "icon": "icons/qlchat-mcp.svg",
+  "order": 1507,
+  "examples": [
+    "帮我看看目前上架公域平台的课程有哪些课程被下架了？当中有哪些课程可以通过优化后仍然可以上架",
+    "帮我梳理近三个月的订单收益，算出大概我需要承担多少税费",
+    "帮我整理近一个月退款订单，我要看到主要退款发生是什么课程",
+    "帮我检查一下，XXX打卡课程中，有哪些学员打卡进度不满足要求"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://ai.qlchat.com/mcp"
+  }
+}

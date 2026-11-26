@@ -1,0 +1,43 @@
+{
+  "id": "xhcj-mcp-announcements-news-policy",
+  "kind": "mcp",
+  "name": {
+    "zh": "新华财经资讯MCP",
+    "en": "Xinhua Finance Announcements, News & Policy MCP"
+  },
+  "description": {
+    "zh": "公告、新闻、政策数据，包含股票资讯、板块资讯、热点新闻、资讯搜索、大宗快讯、外汇快讯、股票快讯、公告关键词检索、政策向量检索等",
+    "en": "Announcements, news and policy data, including stock news, sector news, hot topics, news search, bulk commodity flashes, forex flashes, stock flashes, announcement keyword search, and policy vector search."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/xhcj-mcp-announcements-news-policy.png",
+  "order": 1025,
+  "examples": [
+    "查询最近一周关于新能源汽车板块的热点新闻",
+    "检索某上市公司最新发布的股东大会公告",
+    "查找最新的国家宏观经济政策文件"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "XHCJ_API_KEY",
+        "label": "Xhcj Api Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "API Key"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.cnfic.com.cn/mcp-servers/xhcj-mcp-announcements-news-policy",
+    "headers": {
+      "Authorization": "Bearer ${XHCJ_API_KEY}"
+    }
+  }
+}

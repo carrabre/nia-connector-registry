@@ -1,0 +1,32 @@
+{
+  "id": "property-saas",
+  "kind": "mcp",
+  "name": {
+    "zh": "卓越智慧物业云平台",
+    "en": "Excellence Smart Property Cloud Platform"
+  },
+  "description": {
+    "zh": "连接 V8 智慧物业云平台，提供业主/租户检索、档案查询、欠费查询、报修工单查询与缴费核销能力，服务物业客服与收费场景。",
+    "en": "Connect to the V8 smart property cloud platform. Search owners/tenants, query archives, arrears, repair orders, and execute payment write-off for property customer-service and billing scenarios."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/property-saas.svg",
+  "order": 1183,
+  "examples": [
+    "查一下 101 房高婷婷的物业费欠了多少",
+    "找出这个项目还没交钱的业主",
+    "查询 3 栋 502 最近的报修工单",
+    "给我看 2 号楼王先生的业主档案"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://h63.xa33.cn/mcp"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "aifroi",
+  "kind": "mcp",
+  "name": {
+    "zh": "AI 爆款编导",
+    "en": "Aifroi Video Director"
+  },
+  "description": {
+    "zh": "上传参考素材、替换视频元素并跟踪视频生成任务。",
+    "en": "Upload source media, replace video elements and track generation jobs."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/aifroi.png",
+  "order": 1122,
+  "examples": [
+    "根据参考素材规划一条新品介绍视频",
+    "查询上次提交的视频生成状态"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://aifroi.com/mcp"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "oneaix-sea-rate-connector",
+  "kind": "mcp",
+  "name": {
+    "zh": "海运价格",
+    "en": "OneAIX Sea Rates"
+  },
+  "description": {
+    "zh": "查询港口五字码、历史海运费与实时运价，按航线、箱型和船公司比较报价及船期。",
+    "en": "Look up port five-letter codes and compare historical or real-time sea freight rates, carriers and sailing schedules by route, container type and shipping line."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/oneaix-sea-rate-connector.png",
+  "order": 1311,
+  "examples": [
+    "查询上海港的港口五字码。",
+    "查询上海到汉堡的 40HQ 历史海运费，按币种分别比较报价和船期。",
+    "实时查询 CNSHA 到 DEHAM 的 20GP 运价，船公司选择 COSCO 和 MSC。"
+  ],
+  "auth": {
+    "mode": "none"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://agentic-api.excapp.com/public-api/v1/mcps/sea_rate/mcp"
+  }
+}

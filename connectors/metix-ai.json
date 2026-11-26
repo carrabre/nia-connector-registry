@@ -1,0 +1,30 @@
+{
+  "id": "metix-ai",
+  "kind": "mcp",
+  "name": {
+    "zh": "Metix AI",
+    "en": "Metix AI"
+  },
+  "description": {
+    "zh": "检索职业、企业与职位数据，辅助招聘和市场研究。",
+    "en": "Search professional, company and job data for recruiting and market research."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/metix-ai.png",
+  "order": 1153,
+  "examples": [
+    "按地区汇总数据工程师的招聘趋势",
+    "查找目标行业中近期扩招的企业"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mira-api.metix.ai/mcp"
+  }
+}

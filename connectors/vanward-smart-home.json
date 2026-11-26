@@ -1,0 +1,32 @@
+{
+  "id": "vanward-smart-home",
+  "kind": "mcp",
+  "name": {
+    "zh": "万和智能体",
+    "en": "Vanward Agent"
+  },
+  "description": {
+    "zh": "检索万和产品的规格参数、使用说明书与售后服务政策，覆盖燃气热水器、壁挂炉、厨电等品类。",
+    "en": "Search Vanward product specifications, user manuals and after-sales policies for water heaters, wall-mounted boilers and kitchen appliances."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/vanward-smart-home.svg",
+  "order": 1594,
+  "examples": [
+    "燃气热水器温度设置多少度最省气？",
+    "电热水器怎么用省电",
+    "万和电热水器显示EF",
+    "E60-A9Pro-33参数"
+  ],
+  "auth": {
+    "mode": "none"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://ai.vanward.com:8080/mcp"
+  }
+}

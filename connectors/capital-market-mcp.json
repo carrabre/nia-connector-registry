@@ -1,0 +1,31 @@
+{
+  "id": "capital-market-mcp",
+  "kind": "mcp",
+  "name": {
+    "zh": "小安 · 资本市场",
+    "en": "Xiaoan · Capital Market"
+  },
+  "description": {
+    "zh": "检索A股、新三板、港股等资本市场的法律法规与上市公司公告数据，服务上市公司证券合规场景。",
+    "en": "Find capital market rules, regulations and listed-company announcements across A-share, NEEQ, Hong Kong and other markets for securities compliance."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/capital-market-mcp.svg",
+  "order": 1467,
+  "examples": [
+    "帮我查一下创业板关于业绩预告的披露规则。",
+    "查询某公司最近一年与减持相关的公告。",
+    "检索沪主板关于关联交易的公告格式指引。"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://api.in-hope.cn/capital-market-mcp"
+  }
+}

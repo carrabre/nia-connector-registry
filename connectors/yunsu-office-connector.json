@@ -1,0 +1,31 @@
+{
+  "id": "yunsu-office-connector",
+  "kind": "mcp",
+  "name": {
+    "zh": "云速办公助手",
+    "en": "Yunsu Office Assistant"
+  },
+  "description": {
+    "zh": "通过自然语言查询企业办公平台的待办事项、流程审批列表和流程详情，快速了解工作进展和审批状态。",
+    "en": "Query pending tasks, approval workflows, and process details from enterprise office platform with natural language."
+  },
+  "category": "office",
+  "tags": [
+    "office",
+    "streamable-http"
+  ],
+  "icon": "icons/yunsu-office-connector.svg",
+  "order": 1541,
+  "examples": [
+    "我今天有什么待办事项？",
+    "我有哪些待审批的流程？",
+    "帮我查一下这个报销申请的审批进度"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.yunsucoding.com/mcp"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "ezr-crm",
+  "kind": "mcp",
+  "name": {
+    "zh": "EZR 全域 CRM",
+    "en": "EZR Omnichannel CRM"
+  },
+  "description": {
+    "zh": "查找 CRM 客户资料，辅助全渠道客户运营。",
+    "en": "Find CRM records to support omnichannel customer operations."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "CRM",
+    "retail"
+  ],
+  "icon": "icons/ezr-crm.svg",
+  "auth": {
+    "mode": "nia-oauth",
+    "oauth": {
+      "authorizeUrl": "https://skillsgateway-tp.ezrpro.com/oauth/authorize",
+      "clientId": "dcr_11a19851040a4ecb9bf703dc5d4d2b52",
+      "scope": "openid profile offline_access ezr.crm.read",
+      "usePkce": true
+    }
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://skillsgateway-tp.ezrpro.com/ezr/mcp"
+  }
+}

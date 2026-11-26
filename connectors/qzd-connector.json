@@ -1,0 +1,43 @@
+{
+  "id": "qzd-connector",
+  "kind": "mcp",
+  "name": {
+    "zh": "企智多",
+    "en": "QZD"
+  },
+  "description": {
+    "zh": "接入企智多企业数据服务，支持通过自然语言查询企业基本概况等企业信息，快速了解企业背景。",
+    "en": "Connect to QZD enterprise data service to query company profiles and basic corporate information through natural language."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/qzd-connector.png",
+  "order": 1196,
+  "examples": [
+    "查询腾讯科技（深圳）有限公司的企业基本信息",
+    "帮我查一下贵州茅台的企业基本概况",
+    "查询中兴通讯的企业基本信息，了解其经营范围"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "API_KEY",
+        "label": "Api Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "Api Key"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://testzsai.cecjx.com/mcp/",
+    "headers": {
+      "Authorization": "Bearer ${API_KEY}"
+    }
+  }
+}

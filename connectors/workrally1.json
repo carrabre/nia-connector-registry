@@ -1,0 +1,32 @@
+{
+  "id": "workrally1",
+  "kind": "mcp",
+  "name": {
+    "zh": "WorkRally",
+    "en": "WorkRally"
+  },
+  "description": {
+    "zh": "用 WorkRally MCP 做剧集前期、批量生图、画布整理、字幕烧制与资产验收。",
+    "en": "Use WorkRally MCP for series preproduction, batch image generation, canvas organization, subtitle burn-in, and delivery QC."
+  },
+  "category": "office",
+  "tags": [
+    "office",
+    "streamable-http"
+  ],
+  "icon": "icons/workrally1.png",
+  "order": 1221,
+  "examples": [
+    "我有一个剧本，我要生成一个 XX 分钟的漫剧",
+    "给我想一个 2 分钟的剧集故事",
+    "我有一个产品，想做一个叙事的短片",
+    "我想做一个 3D 国漫的漫剧"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://workrally.qq.com/zenstudio/api/mcp"
+  }
+}

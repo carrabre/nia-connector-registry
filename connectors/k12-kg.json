@@ -1,0 +1,32 @@
+{
+  "id": "k12-kg",
+  "kind": "mcp",
+  "name": {
+    "zh": "小易教师助手",
+    "en": "Xiaoyi Teacher Assistant Knowledge Graph"
+  },
+  "description": {
+    "zh": "严格遵循教材及课标的K12教师备课工具集：备课全流程、教案生成、锚点组卷、课标与学情即席问答；数据底座为K12教材及课标知识图谱。",
+    "en": "A K12 teacher lesson-prep toolkit that strictly complies with textbooks and curriculum standards: full lesson preparation workflow, lesson plan generation, anchor-based test paper assembly, and ad-hoc Q&A about curriculum standards and student learning status; built on a knowledge graph of K12 textbooks and curriculum standards as its data foundation."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/k12-kg.svg",
+  "order": 1597,
+  "examples": [
+    "语文五年级下册景阳冈课文怎么教",
+    "开始景阳冈课文备课",
+    "继续生成教案",
+    "出一份这课的配套单元测验卷"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://k12.ezquiz.com/mcp"
+  }
+}

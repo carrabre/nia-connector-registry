@@ -1,0 +1,32 @@
+{
+  "id": "transmind",
+  "kind": "mcp",
+  "name": {
+    "zh": "TransMind 会议纪要",
+    "en": "TransMind Notes"
+  },
+  "description": {
+    "zh": "读取你的 TransMind 会议纪要与课堂笔记：查询录音列表、获取纪要全文、逐字稿、章节与思维导图。",
+    "en": "Access your TransMind meeting notes and class recordings: list recordings, read full summaries, transcripts, chapters and mind maps."
+  },
+  "category": "office",
+  "tags": [
+    "office",
+    "streamable-http"
+  ],
+  "icon": "icons/transmind.svg",
+  "order": 1364,
+  "examples": [
+    "列出我这周的会议纪要",
+    "昨天那场会的纪要讲了什么",
+    "把我最近一次会议的章节和思维导图给我",
+    "我上个月录了几场会"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://open.dktalk.com/mcp"
+  }
+}

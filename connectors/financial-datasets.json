@@ -1,0 +1,30 @@
+{
+  "id": "financial-datasets",
+  "kind": "mcp",
+  "name": {
+    "zh": "Financial Datasets",
+    "en": "Financial Datasets"
+  },
+  "description": {
+    "zh": "查询财务报表、股价、公司新闻、美国 SEC 文件和加密资产数据。",
+    "en": "Retrieve financial statements, stock prices, corporate news, SEC filings and crypto market data."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/financial-datasets.png",
+  "order": 53,
+  "examples": [
+    "对比两家公司的近四季收入和经营现金流",
+    "查找这家公司最近的 SEC 文件"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.financialdatasets.ai/"
+  }
+}

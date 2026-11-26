@@ -1,0 +1,52 @@
+{
+  "id": "qinghu-ai",
+  "kind": "mcp",
+  "name": {
+    "zh": "青虎AI",
+    "en": "Qinghu AI"
+  },
+  "description": {
+    "zh": "连接青虎AI电商 SaaS，覆盖数据研究、选品与运营分析，以及 LinkPix 商品图、详情页、广告素材和短视频创作。",
+    "en": "Connect Qinghu AI ecommerce SaaS for data research, product sourcing, operations analysis, and LinkPix product images, detail pages, advertising assets, and short-video creation."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/qinghu-ai.png",
+  "order": 1267,
+  "examples": [
+    "查看当前可用的电商数据应用，并为我的选品调研推荐合适的查询方式",
+    "查询这个达人或短视频的数据，整理竞品分析与运营复盘结论",
+    "用这张商品图生成一组电商主图和卖点场景图",
+    "根据商品卖点制作一条带货短视频，并在提交前给我报价和参数确认"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "API_KEY",
+        "label": "API Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "API 密钥"
+      },
+      {
+        "key": "QINGHU_ENV",
+        "label": "Site",
+        "required": true,
+        "secret": false,
+        "labelZh": "站点"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://www.iqinghu.com/mcp",
+    "headers": {
+      "Authorization": "Bearer ${API_KEY}",
+      "X-Qinghu-Env": "${QINGHU_ENV}"
+    }
+  }
+}

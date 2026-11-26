@@ -1,0 +1,34 @@
+{
+  "id": "cz-saas",
+  "kind": "cli",
+  "name": {
+    "zh": "驰在灵枢",
+    "en": "Chizai LingShu"
+  },
+  "description": {
+    "zh": "装修微页面、做活动、查门店与经营数据，用对话完成驰在灵枢 SaaS 的日常运营。授权后 AI 可直接读写草稿、发布页面、查询经营数据。",
+    "en": "Decorate mini-pages, run campaigns, and query store and business data in Chizai LingShu via conversation."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "command-line"
+  ],
+  "icon": "icons/cz-saas.svg",
+  "order": 1627,
+  "examples": [
+    "把首页第一张轮播图换成这张，文案改成「双十一预热」",
+    "新加一个福袋活动，满 199 可用，限量 500 份，先存草稿",
+    "查一下本周各门店的营业额排名",
+    "把小助手端首页的「门店活动」卡片挪到第二位"
+  ],
+  "auth": {
+    "mode": "cli-auth"
+  },
+  "cli": {
+    "binary": "cz-saas",
+    "install": "npm install -g cz-saas-cli@1.0.8",
+    "authCommand": "cz-saas auth login",
+    "checkCommand": "cz-saas auth status"
+  }
+}

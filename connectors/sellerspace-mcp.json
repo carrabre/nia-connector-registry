@@ -1,0 +1,45 @@
+{
+  "id": "sellerspace-mcp",
+  "kind": "mcp",
+  "name": {
+    "zh": "优麦云 SellerSpace",
+    "en": "SellerSpace"
+  },
+  "description": {
+    "zh": "连接优麦云亚马逊店铺，生成经营日报，查询销售、利润、广告、订单与库存，并管理广告启停、预算、竞价、投放、否定及 SP 活动创建。",
+    "en": "Connect SellerSpace Amazon stores to generate daily reports, analyze operations, and manage ad status, budgets, bids, targeting, negatives, and SP campaign creation."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/sellerspace-mcp.svg",
+  "order": 1351,
+  "examples": [
+    "查看我的亚马逊店铺",
+    "生成我店铺的经营日报",
+    "查看美国站近30天的搜索词数据",
+    "查看美国站所有的启动的关键词，ACOS 大于 50% 的关键词全部降低竞价 15%"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "SELLERSPACE_API_KEY",
+        "label": "SellerSpace MCP API Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "优麦云 MCP API Key"
+      }
+    ],
+    "docUrl": "https://www.sellerspace.com/help/doc/how-to-get-your-sellerspace-mcp-key"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://www.sellerspace.com/mcp/",
+    "headers": {
+      "x-api-key": "${SELLERSPACE_API_KEY}"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "aira-xiaogj",
+  "kind": "mcp",
+  "name": {
+    "zh": "校管家AIRA",
+    "en": "XiaoGuanJia AIRA"
+  },
+  "description": {
+    "zh": "校管家教培管理系统的 AI 助手。绑定后可查询排课与课次、学员与班级、收费与欠费、线索跟进、老师业绩等经营数据，数据按登录人权限隔离。",
+    "en": "AI assistant for Xiaoguanjia, a training-school management system. After binding, query schedules and lessons, students and classes, fees and arrears, lead follow-ups, teacher performance and other business data. Access is scoped to the signed-in user's permissions."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/aira-xiaogj.png",
+  "order": 1544,
+  "examples": [
+    "查一下最近 10 天各校区排了多少节课、应到多少人",
+    "看看本月还有哪些学员欠费，欠了多少钱",
+    "把上周没跟进的线索列出来",
+    "这个月各个老师的业绩排名怎么样"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://next.xiaogj.com/api/agent/mcp"
+  }
+}

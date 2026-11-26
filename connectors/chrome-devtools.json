@@ -1,0 +1,37 @@
+{
+  "id": "chrome-devtools",
+  "kind": "mcp",
+  "name": {
+    "zh": "Chrome DevTools",
+    "en": "Chrome DevTools"
+  },
+  "description": {
+    "zh": "通过 Chrome DevTools 调试页面，检查控制台、网络请求和性能；需要本机 Chrome。",
+    "en": "Debug pages and inspect console output, network activity and performance through Chrome DevTools; requires local Chrome."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "stdio"
+  ],
+  "icon": "icons/chrome-devtools.png",
+  "order": 13,
+  "examples": [
+    "记录开发站点首页的加载性能",
+    "检查表单提交失败时的控制台错误"
+  ],
+  "auth": {
+    "mode": "none",
+    "docUrl": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+  },
+  "mcp": {
+    "transport": "stdio",
+    "command": "npx",
+    "args": [
+      "-y",
+      "chrome-devtools-mcp@1.14.0",
+      "--headless=true",
+      "--isolated=true"
+    ]
+  }
+}

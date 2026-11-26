@@ -1,0 +1,30 @@
+{
+  "id": "onecontract",
+  "kind": "mcp",
+  "name": {
+    "zh": "甄零一诺合同管理",
+    "en": "OneContract"
+  },
+  "description": {
+    "zh": "查询合同与审批待办，起草并审查合同。",
+    "en": "Find contracts and pending approvals, and draft or review agreements."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/onecontract.png",
+  "order": 1112,
+  "examples": [
+    "列出本周待审批的合同及其金额",
+    "检查这份采购合同中的付款和交付条款"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://clm.onecontract-cloud.com/inomcp/mcp"
+  }
+}

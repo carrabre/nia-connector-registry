@@ -1,0 +1,33 @@
+{
+  "id": "reelmate-cli",
+  "kind": "cli",
+  "name": {
+    "zh": "万兴剧厂 CLI（公测版）",
+    "en": "ReelMate CLI（公测版）"
+  },
+  "description": {
+    "zh": "万兴剧厂CLI-您的专属AI短剧短片创作工作室，一站式完成剧本、资产、分镜全链路创作。",
+    "en": "万兴剧厂CLI-您的专属AI短剧短片创作工作室，一站式完成剧本、资产、分镜全链路创作。"
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "command-line"
+  ],
+  "icon": "icons/reelmate-cli.png",
+  "order": 1514,
+  "examples": [
+    "如何使用万兴剧厂CLI",
+    "生成一个穿越古代女频甜宠主题的20集短剧剧本",
+    "（上传你的剧本）创建制片工坊项目，拆解资产清单并生成资产图"
+  ],
+  "auth": {
+    "mode": "cli-auth"
+  },
+  "cli": {
+    "binary": "reelmate",
+    "install": "npm install -g @wondershare-plugins/reelmate-cli@1.0.5",
+    "authCommand": "reelmate login",
+    "checkCommand": "reelmate account info --json"
+  }
+}

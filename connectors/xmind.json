@@ -1,0 +1,31 @@
+{
+  "id": "xmind",
+  "kind": "mcp",
+  "name": {
+    "zh": "Xmind思维导图",
+    "en": "Xmind"
+  },
+  "description": {
+    "zh": "通过 AI 对话创建、读取和编辑 Xmind 在线思维导图。",
+    "en": "Create, read, and edit Xmind online mind maps directly from AI conversations."
+  },
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "streamable-http"
+  ],
+  "icon": "icons/xmind.svg",
+  "order": 13,
+  "examples": [
+    "列出我最近打开的 Xmind 导图",
+    "把这份会议纪要整理成一张 Xmind 思维导图",
+    "在“竞品分析”导图中新增“定价策略”分支"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://app.xmind.cn/api/mcp"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "syspetro-service-22065846",
+  "kind": "mcp",
+  "name": {
+    "zh": "辛孚物性库",
+    "en": "PropMcp"
+  },
+  "description": {
+    "zh": "提供炼油、化工、制药等方向的分子物性数据，以及混合物物性数据，便于用户进行工程化设计和计算，也可用于高校教育。提供纯组分物性查询、物性计算、混合物物性查询、二元交互作用参数计算、闪蒸计算等。",
+    "en": "Provide molecular property data for refining, petrochemical, pharmaceutical, and other industries, as well as mixture property data, to facilitate engineering design and calculations for users, and also support academic education. Offer pure component property queries, property calculations, mixture property queries, binary interaction parameter calculations, flash calculations, and more."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/syspetro-service-22065846.png",
+  "order": 1179,
+  "examples": [
+    "查询组分CH4详情",
+    "帮我查一下组分CH4的偏心因子物性信息",
+    "查一下乙醇和水之间有哪些混合物物性数据",
+    "把CAS号64-17-5对应到组分名称和分子量"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "SYSPETRO_MCP_API_KEY",
+        "label": "Syspetro Mcp Api Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "API Key"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://marketplace.syspetro.com/syspetro-mcp-marketplace/mcp/service_22065846/streamable-http?authkey=${SYSPETRO_MCP_API_KEY}"
+  }
+}

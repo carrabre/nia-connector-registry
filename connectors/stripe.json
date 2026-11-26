@@ -1,0 +1,30 @@
+{
+  "id": "stripe",
+  "kind": "mcp",
+  "name": {
+    "zh": "Stripe",
+    "en": "Stripe"
+  },
+  "description": {
+    "zh": "查询和管理授权账户中的客户、付款、发票与订阅。",
+    "en": "Find and manage customers, payments, invoices and subscriptions in an authorized account."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/stripe.png",
+  "order": 25,
+  "examples": [
+    "按客户邮箱查找有效订阅及其续费日期",
+    "查询这笔付款的状态和对应发票"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.stripe.com"
+  }
+}

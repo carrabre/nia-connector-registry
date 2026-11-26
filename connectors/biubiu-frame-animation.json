@@ -1,0 +1,46 @@
+{
+  "id": "biubiu-frame-animation",
+  "kind": "mcp",
+  "name": {
+    "zh": "biubiu游戏帧动画制作",
+    "en": "BiuBiu Game Frame Animation"
+  },
+  "description": {
+    "zh": "用一句话描述生成游戏角色帧动画：参考图、动作视频到透明 PNG 序列帧、APNG 与精灵图集。",
+    "en": "Create game character frame animations from a text description: reference image, action video, transparent PNG frames, APNG and sprite sheet."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/biubiu-frame-animation.png",
+  "order": 1569,
+  "examples": [
+    "帮我做一个像素风小狐狸冒险家的待机帧动画，朝下，16 帧",
+    "查一下我在 biubiu 的积分余额和剩余试用次数",
+    "看看我最近的帧动画任务进度",
+    "把任务 123 的精灵图集和 ZIP 包信息给我"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "BIUBIU_PAT",
+        "label": "Personal Access Token",
+        "required": true,
+        "secret": true,
+        "labelZh": "个人访问令牌（PAT）"
+      }
+    ],
+    "docUrl": "https://www.semebiubiu.com/biubiu/mcp-guide.html"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://www.semebiubiu.com/biubiu/mcp",
+    "headers": {
+      "Authorization": "Bearer ${BIUBIU_PAT}",
+      "MCP-Protocol-Version": "2025-06-18"
+    }
+  }
+}

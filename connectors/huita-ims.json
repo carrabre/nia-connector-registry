@@ -1,0 +1,32 @@
+{
+  "id": "huita-ims",
+  "kind": "mcp",
+  "name": {
+    "zh": "慧獭进销存",
+    "en": "Huita IMS"
+  },
+  "description": {
+    "zh": "慧獭进销存一体化 MCP 连接器：商品/库存（多店多仓、批号效期）、销售与采购开单、往来对账、经营分析。提供 14 个只读 + 6 个分析 + 12 个写工具（preview→commit 两阶段写），数据与慧獭桌面端/收银台实时同步。",
+    "en": "Huita IMS MCP connector: products/inventory (multi-store, batch/expiry), sales & purchase orders, AR/AP, and business analytics. Provides 14 read + 6 analytics + 12 write tools (preview→commit two-phase writes). Data syncs in real time with the Huita desktop and POS clients."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/huita-ims.png",
+  "order": 1205,
+  "examples": [
+    "今天哪些货要补？给我低库存清单",
+    "给老客户开一张 5 箱可乐的销售单",
+    "上月卖了多少？给我经营月报",
+    "有哪些批次快过期了？"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://www.yunqi-zhilian.com/AIAgent/mcp"
+  }
+}

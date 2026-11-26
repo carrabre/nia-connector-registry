@@ -1,0 +1,45 @@
+{
+  "id": "realtrace",
+  "kind": "mcp",
+  "name": {
+    "zh": "RealTrace 电商与社媒数据",
+    "en": "RealTrace Commerce & Social Data"
+  },
+  "description": {
+    "zh": "查询与分析全球主流电商和社媒平台的商品、评论、内容、创作者与趋势数据。",
+    "en": "Search and analyze products, reviews, posts, comments, creators, and trends across major global commerce and social platforms."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/realtrace.png",
+  "order": 1282,
+  "examples": [
+    "查询 Amazon 美国站上 MacBook Air M4 的商品详情和前 20 条评论，总结主要优缺点",
+    "搜索 TikTok 上关于家用储能的热门视频，并整理用户最关注的话题",
+    "比较 Walmart 和 Target 上同类无线耳机的价格、评分和评论反馈",
+    "查找 YouTube 上某个品牌近期的视频，并分析评论中的消费者观点"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "REALTRACE_API_KEY",
+        "label": "RealTrace API Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "RealTrace API Key"
+      }
+    ],
+    "docUrl": "https://realtrace.cangxuandata.com/dashboard/keys"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://realtrace.cangxuandata.com/mcp",
+    "headers": {
+      "Authorization": "Bearer ${REALTRACE_API_KEY}"
+    }
+  }
+}

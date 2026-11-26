@@ -1,0 +1,45 @@
+{
+  "id": "lingxing-mcp",
+  "kind": "mcp",
+  "name": {
+    "zh": "领星ERP",
+    "en": "LingXing ERP"
+  },
+  "description": {
+    "zh": "使用自然语言查询和管理领星ERP中的店铺、库存、Listing、销售、利润、广告和运营数据。",
+    "en": "Query and manage stores, inventory, listings, sales, profit, advertising, and operations data in LingXing ERP using natural language."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/lingxing-mcp.png",
+  "order": 1089,
+  "examples": [
+    "查看我有权限访问的店铺",
+    "查询最近 7 天各店铺的产品表现",
+    "汇总本月订单利润并按店铺排序",
+    "分析最近 30 天的广告活动表现"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "LINGXING_MCP_KEY",
+        "label": "X-Mcp-Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "X-Mcp-Key"
+      }
+    ],
+    "docUrl": "https://www.lingxing.com/help/article/mcp"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://openmcp.lingxing.com/mcp-servers/lingxing-mcp",
+    "headers": {
+      "X-Mcp-Key": "${LINGXING_MCP_KEY}"
+    }
+  }
+}

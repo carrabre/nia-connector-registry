@@ -1,0 +1,30 @@
+{
+  "id": "yideamobile-srm",
+  "kind": "mcp",
+  "name": {
+    "zh": "鲸采云 SRM",
+    "en": "YideaMobile SRM"
+  },
+  "description": {
+    "zh": "查询供应商、询价、采购订单、收货和付款计划。",
+    "en": "Look up suppliers, quotations, purchase orders, receipts and payment schedules."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/yideamobile-srm.png",
+  "order": 1110,
+  "examples": [
+    "查找近一月仍未收货的采购订单",
+    "汇总本月应付的供应商款项及对应采购单"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.yideamobile.com/mcp"
+  }
+}

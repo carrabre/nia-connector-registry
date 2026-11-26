@@ -1,0 +1,30 @@
+{
+  "id": "pharmcube",
+  "kind": "mcp",
+  "name": {
+    "zh": "医药魔方 MCP",
+    "en": "PharmCube MCP"
+  },
+  "description": {
+    "zh": "通过自然语言查询医药魔方医药情报，覆盖全球药物管线、临床试验、交易动态、新闻、临床结果、流行病学与医保价格等。",
+    "en": "Query PharmCube's pharmaceutical intelligence via natural language: global drug pipelines, clinical trials, deals, news, trial results, epidemiology, and reimbursement pricing."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/pharmcube.svg",
+  "order": 1582,
+  "examples": [
+    "查询 PCSK9 靶点的全球在研药物管线",
+    "检索 PD-1 靶点近一年的授权交易动态"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp-openapi.pharmcube.com/mcp"
+  }
+}

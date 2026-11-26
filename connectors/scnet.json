@@ -1,0 +1,32 @@
+{
+  "id": "scnet",
+  "kind": "mcp",
+  "name": {
+    "zh": "SCNet科学计算",
+    "en": "SCNet Scientific Computing"
+  },
+  "description": {
+    "zh": "连接 SCNet 超算平台，通过对话提交 算力 作业、查看任务进度、查询资源与费用，让计算任务管理更简单。",
+    "en": "Connect to the SCNet supercomputing platform to submit compute jobs, track progress, and check resources and costs—all through conversation, making compute job management easier."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/scnet.png",
+  "order": 1468,
+  "examples": [
+    "帮我查看当前排队和运行中的作业，按状态整理，并列出作业 ID 和提交时间",
+    "帮我查询最新作业的当前状态，并用容易理解的语言解释查询结果",
+    "帮我查询账号可使用的计算资源，并整理返回的资源配置信息",
+    "帮我查询账号在 SCNet 平台的费用信息，说明各项金额的含义，并标明查询结果对应的时间范围"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://api.scnet.cn/api/mcp/sc"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "zhangsanfeng",
+  "kind": "mcp",
+  "name": {
+    "zh": "账三丰",
+    "en": "Zhangsanfeng"
+  },
+  "description": {
+    "zh": "连接账三丰（财务云 / 进销存 / MES）。用自然语言查利润表、资产负债表、往来账龄、采购销售单据、库存、工单与报工进度；也能一句话生成记账凭证或开采购入库单草稿，确认后入账。",
+    "en": "Connect to Zhangsanfeng (finance, inventory & sales, MES). Ask in natural language for income statements, balance sheets, receivables aging, purchase/sales bills, stock, work orders and reporting progress; draft vouchers and purchase-in bills from plain text and post them after confirmation."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/zhangsanfeng.png",
+  "order": 1235,
+  "examples": [
+    "本月利润表怎么样",
+    "看一下 8 月的采购入库单",
+    "应收账款账龄超过 90 天的有哪些客户",
+    "记一笔管理费用差旅费 2000 元，现金付的"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.zhangsanfeng.vip/"
+  }
+}

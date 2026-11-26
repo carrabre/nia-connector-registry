@@ -1,0 +1,38 @@
+{
+  "id": "tiana-cloud",
+  "kind": "cli",
+  "name": {
+    "zh": "Tiana Cloud",
+    "en": "Tiana Cloud"
+  },
+  "description": {
+    "zh": "在聊天中创建账单等 Web 应用并发布到 Tiana Cloud，管理 SQLite 数据库与 Git 源码仓库。",
+    "en": "Create and publish Web apps such as a billing app on Tiana Cloud, and manage SQLite databases and Git repositories."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "command-line"
+  ],
+  "icon": "icons/tiana-cloud.png",
+  "order": 1348,
+  "examples": [
+    "使用 tiana 创建一个账单应用",
+    "创建一个名为 demo 的 SQLite 实例",
+    "查看 demo 的表结构",
+    "把账单应用发布到 Tiana Cloud"
+  ],
+  "auth": {
+    "mode": "cli-auth"
+  },
+  "cli": {
+    "binary": "tiana",
+    "install": {
+      "darwin": "npm install -g @tianacloud/cli@latest --registry=https://registry.npmjs.org/",
+      "linux": "npm install -g @tianacloud/cli@latest --registry=https://registry.npmjs.org/",
+      "win32": "npm.cmd install -g @tianacloud/cli@latest --registry=https://registry.npmjs.org/"
+    },
+    "authCommand": "tiana login --no-open",
+    "checkCommand": "tiana status"
+  }
+}

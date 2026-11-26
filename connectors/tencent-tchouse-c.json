@@ -1,0 +1,32 @@
+{
+  "id": "tencent-tchouse-c",
+  "kind": "mcp",
+  "name": {
+    "zh": "腾讯云数据仓库 TCHouse",
+    "en": "Tencent Cloud TCHouse"
+  },
+  "description": {
+    "zh": "腾讯云数据仓库 TCHouse 智能运维与分析助手，用自然语言完成集群健康诊断、慢 SQL 分析、规格选型推荐、表结构设计、SQL 执行分析与 NL2SQL 查询，一个连接器覆盖 TCHouse 所有产品体系。",
+    "en": "Intelligent ops & analytics assistant for Tencent Cloud TCHouse. Diagnose cluster health, analyze slow SQL, recommend cluster sizing, design tables, analyze SQL executions and run NL2SQL queries in natural language — one connector covering TCHouse-C, TCHouse-D and TCHouse-X."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/tencent-tchouse-c.svg",
+  "order": 1099,
+  "examples": [
+    "帮我诊断一下 TCHouse-X 集群 tchx-xxxx 最近一天的健康状况",
+    "分析 TCHouse-D 集群 tchd-xxxx  最近 24 小时耗时最长的 10 条慢 SQL 并给出优化建议",
+    "每天 10TB 写入、查询 QPS 100、用于典型的用户行为分析业务场景，推荐合适的 TCHouse-C 集群规模并估算价格",
+    "在 TCHouse-D 上设计一张用户行为日志表的建表 DDL，选择合适的表模型和分区键"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://tcmcpserver.cloud.tencent.com/tchousecdx/mcp"
+  }
+}

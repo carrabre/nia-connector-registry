@@ -1,0 +1,30 @@
+{
+  "id": "tiaoyue-vision",
+  "kind": "mcp",
+  "name": {
+    "zh": "跳跃视界",
+    "en": "Tiaoyue Vision"
+  },
+  "description": {
+    "zh": "使用文字或参考素材生成图像与视频，查询任务结果和积分。",
+    "en": "Generate images and video from prompts or references, and check job results and credits."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/tiaoyue-vision.png",
+  "order": 1132,
+  "examples": [
+    "根据产品参考图生成一张夏日宣传图",
+    "查询上一批视频的生成进度与可用积分"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://api-gateway.tiaoyue.com/api/platform/mcp/doubaowork"
+  }
+}

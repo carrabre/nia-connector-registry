@@ -1,0 +1,33 @@
+{
+  "id": "github",
+  "kind": "mcp",
+  "name": {
+    "zh": "GitHub",
+    "en": "GitHub"
+  },
+  "description": {
+    "zh": "搜索代码与仓库，查看议题和拉取请求。",
+    "en": "Search code and repositories, and inspect issues and pull requests."
+  },
+  "category": "developer",
+  "order": 12,
+  "tags": [
+    "GitHub",
+    "code",
+    "repositories"
+  ],
+  "icon": "icons/github.svg",
+  "auth": {
+    "mode": "nia-oauth",
+    "oauth": {
+      "authorizeUrl": "https://github.com/login/oauth/authorize",
+      "clientId": "Ov23linNwnHodFKQZacL",
+      "scope": "read:user repo",
+      "usePkce": false
+    }
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://api.githubcopilot.com/mcp/"
+  }
+}

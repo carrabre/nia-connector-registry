@@ -1,0 +1,32 @@
+{
+  "id": "huilianyi",
+  "kind": "mcp",
+  "name": {
+    "zh": "汇联易",
+    "en": "Huilianyi"
+  },
+  "description": {
+    "zh": "在对话中查询与办理汇联易的差旅申请、费用报销、费用分析、政策问答事项。",
+    "en": "Query and handle travel requests, expense claims, expense analysis and policy Q&A in Huilianyi."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/huilianyi.svg",
+  "order": 71,
+  "examples": [
+    "查看我的报销政策",
+    "查看我的上海出差政策",
+    "查看我的费用额度情况",
+    "2026费用报销单数据分析整理"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.huilianyi.com/mcp"
+  }
+}

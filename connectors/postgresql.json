@@ -1,0 +1,49 @@
+{
+  "id": "postgresql",
+  "kind": "mcp",
+  "name": {
+    "zh": "PostgreSQL（DBHub）",
+    "en": "PostgreSQL via DBHub"
+  },
+  "description": {
+    "zh": "连接 PostgreSQL，查看表结构并执行 SQL。请使用最小权限的只读数据库账户；需要 Node.js 22.5 或更新版本。",
+    "en": "Connect to PostgreSQL to inspect schemas and run SQL. Use a least-privilege, read-only database account; requires Node.js 22.5 or later."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "stdio"
+  ],
+  "icon": "icons/postgresql.png",
+  "order": 23,
+  "examples": [
+    "列出指定 schema 的表与索引",
+    "按月份统计现有订单表中的订单数"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "DSN",
+        "label": "PostgreSQL connection string",
+        "labelZh": "PostgreSQL 连接字符串",
+        "required": true,
+        "secret": true
+      }
+    ],
+    "docUrl": "https://dbhub.ai/installation"
+  },
+  "mcp": {
+    "transport": "stdio",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@bytebase/dbhub@2.1.0",
+      "--transport",
+      "stdio"
+    ],
+    "env": {
+      "DSN": "${DSN}"
+    }
+  }
+}

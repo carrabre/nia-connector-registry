@@ -1,0 +1,45 @@
+{
+  "id": "anguan-craftsman",
+  "kind": "mcp",
+  "name": {
+    "zh": "安管工匠",
+    "en": "Anguan Craftsman"
+  },
+  "description": {
+    "zh": "接入交通运输企业安全管理平台，用自然语言完成培训下发、公告、风险通知、车辆与驾驶员台账、证照到期提醒等安全管理工作，所有操作留痕可查。",
+    "en": "Connect your transport safety platform to manage training, notices, vehicles and drivers."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/anguan-craftsman.png",
+  "order": 1614,
+  "examples": [
+    "帮我看看首页概览，这周有哪些待办",
+    "给全体驾驶员发一份雨季行车安全培训",
+    "列出所有证件快过期的车辆",
+    "查一下驾驶员张三的证件和培训完成情况"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "ANGUAN_CONNECTION_CODE",
+        "label": "Connection Code",
+        "required": true,
+        "secret": true,
+        "labelZh": "连接码"
+      }
+    ],
+    "docUrl": "https://apsc.top/downloads/anguan-expert/onboarding.html"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://apsc.top/mcp",
+    "headers": {
+      "Authorization": "Bearer ${ANGUAN_CONNECTION_CODE}"
+    }
+  }
+}

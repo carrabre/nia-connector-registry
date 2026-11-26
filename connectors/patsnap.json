@@ -1,0 +1,30 @@
+{
+  "id": "patsnap",
+  "kind": "mcp",
+  "name": {
+    "zh": "智慧芽专利检索与报告",
+    "en": "PatSnap Patent Search"
+  },
+  "description": {
+    "zh": "检索专利、比较相似技术方案，并辅助查新与实施自由分析。",
+    "en": "Search patents, compare similar inventions and support novelty and freedom-to-operate analysis."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/patsnap.png",
+  "order": 52,
+  "examples": [
+    "根据这份技术说明查找相关专利并比较权利要求",
+    "列出这项设计在目标市场的近似外观专利"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://connect.zhihuiya.com/f176d7/mcp"
+  }
+}

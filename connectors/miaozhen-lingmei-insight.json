@@ -1,0 +1,44 @@
+{
+  "id": "miaozhen-lingmei-insight",
+  "kind": "mcp",
+  "name": {
+    "zh": "聆媒洞察",
+    "en": "Lingmei Insight"
+  },
+  "description": {
+    "zh": "秒针聆媒洞察：提供社媒声量与互动趋势、热门话题、用户画像、品类排行、多平台热搜榜单等全网社媒数据分析能力。",
+    "en": "Miaozhen Lingmei Insight: full-web social analytics — voice & engagement trends, hot topics, audience profiling, category ranking, and multi-platform hot-search rankings."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/miaozhen-lingmei-insight.svg",
+  "order": 1356,
+  "examples": [
+    "分析防晒品类近两周在抖音的声量与情感",
+    "查一下抖音最近的热搜榜",
+    "防晒品类近两周在抖音的声量趋势是怎样的"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "DATATAP_TOKEN",
+        "label": "DataTap Token",
+        "required": true,
+        "secret": true,
+        "labelZh": "DataTap Token"
+      }
+    ],
+    "docUrl": "https://datatap.deepminer.com.cn/console/tokens"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://datatap.deepminer.com.cn/api/gateway/insight-cube-mcp/mcp",
+    "headers": {
+      "Authorization": "Bearer ${DATATAP_TOKEN}"
+    }
+  }
+}

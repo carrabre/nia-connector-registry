@@ -1,0 +1,30 @@
+{
+  "id": "tongcheng-business-travel",
+  "kind": "mcp",
+  "name": {
+    "zh": "同程商旅",
+    "en": "Tongcheng Business Travel"
+  },
+  "description": {
+    "zh": "查询差旅单和企业标准，比较机票、酒店及火车票。",
+    "en": "Look up corporate travel requests and policies and compare flights, hotels and trains."
+  },
+  "category": "travel-map",
+  "tags": [
+    "travel-map",
+    "streamable-http"
+  ],
+  "icon": "icons/tongcheng-business-travel.png",
+  "order": 55,
+  "examples": [
+    "按公司差旅标准查找周二去上海的高铁",
+    "列出我的待确认商旅申请"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://aigateway.dttrip.cn/mcp"
+  }
+}

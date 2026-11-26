@@ -1,0 +1,34 @@
+{
+  "id": "kst-im-cli",
+  "kind": "cli",
+  "name": {
+    "zh": "快商通AI营销客服",
+    "en": "KST IM Data Query"
+  },
+  "description": {
+    "zh": "通过自然语言查询快商通 IM 的渠道账号、网页站点、统计看板与历史会话记录。",
+    "en": "Query KST IM channel accounts, web sites, statistics dashboards and chat history via natural language."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "command-line"
+  ],
+  "icon": "icons/kst-im-cli.svg",
+  "order": 1511,
+  "examples": [
+    "今天网页站点的对话量是多少",
+    "列出所有渠道账号",
+    "查一下昨天的渠道基础看板",
+    "帮我查 recId 12345 的对话上下文"
+  ],
+  "auth": {
+    "mode": "cli-auth"
+  },
+  "cli": {
+    "binary": "kst-im-cli",
+    "install": "npm install -g @kriston-ai/kst-im-cli",
+    "authCommand": "kst-im-cli auth login --web",
+    "checkCommand": "kst-im-cli auth status"
+  }
+}

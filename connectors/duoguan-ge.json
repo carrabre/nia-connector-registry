@@ -1,0 +1,32 @@
+{
+  "id": "duoguan-ge",
+  "kind": "mcp",
+  "name": {
+    "zh": "夺冠 GEO",
+    "en": "Duoguan GEO"
+  },
+  "description": {
+    "zh": "夺冠 GEO全链路优化：品牌诊断、品牌监控、内容优化；搭配AI官网搭建、AI图文生成。让豆包、千问、DeepSeek、元宝等大模型推荐品牌与企业，优先曝光，搭建权威信源，承接AI搜索流量。官网：https://ai.geoniu.cn",
+    "en": "Duoguan GEO full-chain optimization: brand diagnosis, brand monitoring, and content optimization, with AI website building and AI image and text generation. Help models such as Doubao, Qwen, DeepSeek, and Yuanbao recommend brands and businesses, gain priority exposure, build authoritative sources, and capture AI search traffic. Official website: https://ai.geoniu.cn"
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/duoguan-ge.png",
+  "order": 1284,
+  "examples": [
+    "帮我生成一个 XX 品牌的 GEO 诊断报告",
+    "分析一下我们品牌在豆包、DeepSeek、通义千问里的 AI 搜索曝光和推荐情况",
+    "对比我们和竞品的品牌提及率、引用率和 AI 推荐表现，找出差距",
+    "根据真实检索结果，找出品牌内容收录不足的关键词，并生成 GEO 内容优化计划"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://wbmcp.geoniu.cn/mcp"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "tdx",
+  "kind": "mcp",
+  "name": {
+    "zh": "通达信",
+    "en": "TongdaXin"
+  },
+  "description": {
+    "zh": "查询股票行情、研报、公告和宏观资讯，按条件筛选股票。",
+    "en": "Look up stock prices, research, filings and macroeconomic news, and screen equities by criteria."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/tdx.png",
+  "order": 18,
+  "examples": [
+    "查看东方财富最近 60 个交易日的行情并标出放量区间",
+    "按成交额筛选今天的证券板块股票"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://txmcp.tdx.com.cn:3001/doubaomcp"
+  }
+}

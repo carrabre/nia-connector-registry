@@ -1,0 +1,45 @@
+{
+  "id": "joyread-english",
+  "kind": "mcp",
+  "name": {
+    "zh": "JoyRead 双语绘本",
+    "en": "JoyRead English Picture Books"
+  },
+  "description": {
+    "zh": "浏览 JoyRead 双语英语绘本库：按级别或主题找书，逐页点读原声朗读，支持亲子陪读、词汇复习、睡前故事三种陪读模式，并可将绘本导出为带朗读和双语字幕的 MP4 视频。",
+    "en": "Browse the JoyRead bilingual picture-book library: find books by level or theme, read page by page with native audio narration, enjoy guided reading, vocabulary games and bedtime mode, and export books as MP4 videos with narration and bilingual subtitles."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/joyread-english.svg",
+  "order": 1206,
+  "examples": [
+    "找一本适合零基础、关于动物的英语绘本",
+    "有没有关于分享或友谊的故事书",
+    "把这本绘本生成互动点读页面给孩子读",
+    "带孩子玩这本书里的单词复习游戏"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "JOYREAD_TOKEN",
+        "label": "Access Token (optional)",
+        "required": false,
+        "secret": true,
+        "labelZh": "访问令牌（可选）"
+      }
+    ],
+    "docUrl": "https://joyread.smartbid.site/"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://joyread.smartbid.site/mcp",
+    "headers": {
+      "Authorization": "Bearer ${JOYREAD_TOKEN}"
+    }
+  }
+}

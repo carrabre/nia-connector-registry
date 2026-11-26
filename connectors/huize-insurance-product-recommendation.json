@@ -1,0 +1,31 @@
+{
+  "id": "huize-insurance-product-recommendation",
+  "kind": "mcp",
+  "name": {
+    "zh": "慧择保险产品推荐",
+    "en": "Huize Insurance Product Recommendation"
+  },
+  "description": {
+    "zh": "根据年龄、人群、职业、预算和保障需求，从慧择内部产品推荐库中筛选并比较保险产品。",
+    "en": "Screen and compare insurance products from Huize's internal recommendation catalog based on age, audience, occupation, budget, and coverage needs."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/huize-insurance-product-recommendation.png",
+  "order": 1215,
+  "examples": [
+    "推荐适合年轻人的高性价比医疗险",
+    "比较适合30岁家庭经济支柱的重疾险",
+    "根据我的职业和预算筛选意外险"
+  ],
+  "auth": {
+    "mode": "none"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://hzc-prosearch.hzins.com/product-recommendation/mcp"
+  }
+}

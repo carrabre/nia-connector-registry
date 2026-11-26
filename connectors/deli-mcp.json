@@ -1,0 +1,32 @@
+{
+  "id": "deli-mcp",
+  "kind": "mcp",
+  "name": {
+    "zh": "得理法律AI",
+    "en": "DELI Legal Data"
+  },
+  "description": {
+    "zh": "得理法律AI MCP连接器服务，提供权威法律数据检索能力，覆盖 1.7亿+裁判文书与300万+法律法规。支持通过自然语言进行案例检索、法规检索、法律问答，可按案情描述、争议焦点、法规名称或条款内容语义检索，并获取案例/法规详情与效力状态。",
+    "en": "Deli Legal Data MCP service providing authoritative legal data retrieval, covering 160M+ court judgments and 3M+ laws and regulations. Supports case retrieval, statute retrieval and legal Q&A via natural language, with semantic search by case facts, disputes, statute names or provisions, plus detail and validity lookups."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/deli-mcp.svg",
+  "order": 1199,
+  "examples": [
+    "检索深圳股东损害公司债权人利益的类案",
+    "检索民间借贷利率相关的法律法规及司法解释",
+    "查一下《民法典》第六百八十条的条文内容和效力状态",
+    "劳动者主张加班费，有哪些类案和法规依据？"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://platform.delilegal.com/api/v1/mcp"
+  }
+}

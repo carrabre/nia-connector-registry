@@ -1,0 +1,30 @@
+{
+  "id": "wolfram",
+  "kind": "mcp",
+  "name": {
+    "zh": "Wolfram",
+    "en": "Wolfram"
+  },
+  "description": {
+    "zh": "使用 Wolfram Alpha 与 Wolfram Language 检索可计算知识并执行符号或数值计算。",
+    "en": "Use Wolfram to access computable knowledge and run symbolic or numeric computations."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/wolfram.png",
+  "order": 22,
+  "examples": [
+    "求这个定积分并核验数值近似",
+    "求解这组方程并将结果代回验证"
+  ],
+  "auth": {
+    "mode": "none"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://agenttools.wolfram.com/mcp"
+  }
+}

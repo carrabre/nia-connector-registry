@@ -1,0 +1,44 @@
+{
+  "id": "h3c-cloudnet",
+  "kind": "mcp",
+  "name": {
+    "zh": "新华三Cloudnet灵犀AI助手",
+    "en": "H3C Cloudnet LinSeer AI Assistant"
+  },
+  "description": {
+    "zh": "面向网络运维场景的 AI 助手，支持网络运行状态查询、网络问题分析、设备/AP 信息查询和无线终端故障排查，帮助用户快速定位网络异常并获取处理建议。",
+    "en": "An AI-powered network operations assistant that provides network status queries, network issue analysis, device/AP information queries, and wireless terminal troubleshooting to help users quickly identify network anomalies and obtain resolution recommendations."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "sse"
+  ],
+  "icon": "icons/h3c-cloudnet.svg",
+  "order": 75,
+  "examples": [
+    "排查成都实验局场所下，终端 001d-4330-0cbc 网络不好的原因",
+    "查看成都实验局场所整体网络健康度，有哪些网络问题",
+    "查询成都实验局场所今天每小时的接入成功率",
+    "查询成都实验局场所的 AP 数量和在线情况"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "CLOUDNET_API_KEY",
+        "label": "API Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "API Key"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "sse",
+    "url": "https://oasis.h3c.com/mcp-server/api/sse",
+    "headers": {
+      "Authorization": "Bearer ${CLOUDNET_API_KEY}"
+    }
+  }
+}

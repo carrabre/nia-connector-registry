@@ -1,0 +1,30 @@
+{
+  "id": "volcengine-marketing-video",
+  "kind": "mcp",
+  "name": {
+    "zh": "火山引擎营销素材流水线",
+    "en": "Volcengine Marketing Video Pipeline"
+  },
+  "description": {
+    "zh": "理解素材并生成营销文案，批量剪辑、包装和配音。",
+    "en": "Analyze source media, draft marketing copy and prepare batch edits, packaging and voiceovers."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/volcengine-marketing-video.png",
+  "order": 1115,
+  "examples": [
+    "根据这批商品素材拟两套短视频文案",
+    "为现有视频规划字幕和配音版本"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://sjuv3rq2se9nhinoq4uuo.apigateway-cn-beijing.volceapi.com/marketing-video/mcp"
+  }
+}

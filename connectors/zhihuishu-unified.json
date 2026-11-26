@@ -1,0 +1,32 @@
+{
+  "id": "zhihuishu-unified",
+  "kind": "mcp",
+  "name": {
+    "zh": "智慧树·教学中心",
+    "en": "Zhihuishu Teaching Center"
+  },
+  "description": {
+    "zh": "一个入口聚合智慧树 12 个教学专家域的查询与操作能力：课程与班级、教学计划、教学观测、学情分析、作业、考试、成绩与考勤、课堂报告与回放、话题通知、分组教学、OBE、题库与试卷、资源库与学习资源，既支持查询分析，也支持创建、发布、批阅流转与导入导出等写操作。",
+    "en": "A single entry aggregating read and write capabilities across 12 Zhihuishu teaching expert domains: courses and classes, teaching plans, teaching observation, learning analysis, homework, exams, scores and attendance, classroom reports and replays, topics and notices, group teaching, OBE, question banks and papers, resource libraries, and study resources — covering both analytics and write operations such as creation, publishing, review workflows, and import/export."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/zhihuishu-unified.svg",
+  "order": 69,
+  "examples": [
+    "我目前带了哪些课程？",
+    "这门课下面有哪些班级？",
+    "这门课都布置了哪些作业？",
+    "这个班里都有哪些学生？"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://cloudapi.polymas.com/mcp-server/api/mcp/zhihuishu-unified"
+  }
+}

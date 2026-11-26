@@ -1,0 +1,45 @@
+{
+  "id": "xinhua-industry-data",
+  "kind": "mcp",
+  "name": {
+    "zh": "新华产业数据",
+    "en": "Xinhua Industry Data"
+  },
+  "description": {
+    "zh": "接入新华社中国经济信息社行业洞察产业数据服务，通过自然语言查询宏观经济、产业链图谱、企业、园区、投融资、知识产权、人才等数据。实现产业研判、区域分析、企业尽调、招才引智、风险监测等场景。",
+    "en": "Access Xinhua CNFIC industry insight data: query macroeconomy, industry chain maps, enterprises, industrial parks, investment & financing, IP, and talent data in natural language. Supports industry research, regional analysis, due diligence, talent attraction, and risk monitoring."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/xinhua-industry-data.svg",
+  "order": 1545,
+  "examples": [
+    "查一下\"比亚迪\"的工商全称和基本信息",
+    "宁德时代有哪些股东？各自持股比例多少",
+    "最近一周早期融资市场有哪些新事件？",
+    "上海的新能源汽车产业在全国是什么水平？"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "API_KEY",
+        "label": "Api Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "API Key"
+      }
+    ],
+    "docUrl": "https://openplatform-xhzjds.cnfic.com.cn/"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://openapi-xhzjds.cnfic.com.cn/mcp-gateway/mcp",
+    "headers": {
+      "Authorization": "Bearer ${API_KEY}"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "yixiaoke",
+  "kind": "mcp",
+  "name": {
+    "zh": "翼小客",
+    "en": "YiXiaoKe"
+  },
+  "description": {
+    "zh": "用自然语言查客户、商机、订单，写跟进、处理待办审批，查通话/短信/微信记录，管设备工牌，看风控统计，打通销售全链路。",
+    "en": "Look up customers, opportunities and orders, write follow-ups, handle approvals and to-dos, review call/SMS/WeChat records, manage devices, and view risk-control statistics in natural language."
+  },
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "streamable-http"
+  ],
+  "icon": "icons/yixiaoke.svg",
+  "order": 1276,
+  "examples": [
+    "把我名下超过 30 天没跟进的客户列出来",
+    "查一下客户 XX 科技有限公司的跟进记录和关联商机",
+    "帮我给客户张三写一条今天的拜访跟进",
+    "看看我今天的待办审批有哪些"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://call.yixiaoke.net/mcp"
+  }
+}

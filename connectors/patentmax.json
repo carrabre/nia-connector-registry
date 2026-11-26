@@ -1,0 +1,30 @@
+{
+  "id": "patentmax",
+  "kind": "mcp",
+  "name": {
+    "zh": "PatentMax 专利检索",
+    "en": "PatentMax Patent Search"
+  },
+  "description": {
+    "zh": "检索相似专利和引证、查看专利统计并下载可访问的 PDF。",
+    "en": "Find similar patents and citations, inspect patent statistics and download available PDFs."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/patentmax.png",
+  "order": 1146,
+  "examples": [
+    "查找与这项发明相似的专利及相互引证情况",
+    "按申请人汇总这个技术领域的专利数量"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://app.ip930.com/api/mcp"
+  }
+}

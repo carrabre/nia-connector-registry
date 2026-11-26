@@ -1,0 +1,30 @@
+{
+  "id": "consensus",
+  "kind": "mcp",
+  "name": {
+    "zh": "Consensus",
+    "en": "Consensus"
+  },
+  "description": {
+    "zh": "检索同行评审论文，整理带引用的研究证据。",
+    "en": "Search peer-reviewed papers and summarize research evidence with citations."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/consensus.png",
+  "order": 48,
+  "examples": [
+    "比较远程办公对生产率影响的研究结论",
+    "为这个研究问题整理一份来源可核查的证据表"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.consensus.app/mcp"
+  }
+}

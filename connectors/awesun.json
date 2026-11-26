@@ -1,0 +1,35 @@
+{
+  "id": "awesun",
+  "kind": "cli",
+  "name": {
+    "zh": "向日葵远程控制",
+    "en": "AweSun"
+  },
+  "description": {
+    "zh": "通过命令行管理远端设备，实时监测在线状态、秒级发起远程控制、快速传输文件及远程截屏。零部署、免更新，轻松实现智能批量运维。",
+    "en": "Manage remote devices via CLI: monitor online status in real time, initiate remote control instantly, transfer files quickly, and capture remote screenshots. Zero deployment, no updates, enabling smart batch operations with ease."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "command-line"
+  ],
+  "icon": "icons/awesun.svg",
+  "order": 26,
+  "examples": [
+    "使用向日葵帮我列出所有在线设备，按设备名称、在线状态和最后上线时间整理成表格",
+    "使用向日葵帮我把办公电脑设备上的 D:\\test.txt 下载到本地桌面",
+    "使用向日葵帮我建立办公电脑设备的CMD远程连接，运行 ipconfig 和 tasklist 检查网络和进程情况",
+    "使用向日葵帮我把办公电脑设备的 3000 端口映射到本地 18000，我要访问远程的 Web 服务"
+  ],
+  "auth": {
+    "mode": "cli-auth"
+  },
+  "cli": {
+    "binary": "awesun-cli",
+    "install": "npm install -g @aweray/awesun-cli@latest",
+    "versionCommand": "awesun-cli --version",
+    "authCommand": "awesun-cli login --qrcode --url",
+    "checkCommand": "awesun-cli login status"
+  }
+}

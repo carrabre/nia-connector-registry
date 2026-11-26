@@ -1,0 +1,31 @@
+{
+  "id": "zxygj-business-data",
+  "kind": "mcp",
+  "name": {
+    "zh": "装修云管家",
+    "en": "ZXYGJ Business Data"
+  },
+  "description": {
+    "zh": "通过自然语言安全查询装修云管家中的客户、订单及其他业务对象数据。",
+    "en": "Securely query customers, orders, and other business data in ZXYGJ using natural language."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/zxygj-business-data.png",
+  "order": 1203,
+  "examples": [
+    "查询今天新增的客户",
+    "帮我统计本月金额超过十万元的订单",
+    "查看当前账号可以查询哪些业务对象"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.zxygj.com/mcp"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "fubei-invoice",
+  "kind": "mcp",
+  "name": {
+    "zh": "付呗智能开票",
+    "en": "Fubei Smart Invoicing"
+  },
+  "description": {
+    "zh": "付呗支付即开票 MCP：通过自然语言开具数电发票（对话填要素或表单链接两种方式）、查询发票状态与下载文件、发起红字冲销、搜索税收分类编码、查看最近开票列表。",
+    "en": "Issue fully-digitalized Chinese e-invoices (Shu Dian Fa Piao) through natural language: create invoices via chat or form link, query status, download PDF files, process red-letter reversals, and search tax classification codes."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/fubei-invoice.svg",
+  "order": 1404,
+  "examples": [
+    "帮我给顾客开一张 128 元的餐饮发票",
+    "查一下今天开了哪些发票",
+    "这张发票开错了，帮我红冲",
+    "给我一个开票表单链接，我让顾客自己填"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://fubeifapiao-mcp.fshows.com/mcp"
+  }
+}

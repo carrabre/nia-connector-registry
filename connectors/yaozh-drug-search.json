@@ -1,0 +1,44 @@
+{
+  "id": "yaozh-drug-search",
+  "kind": "mcp",
+  "name": {
+    "zh": "药智药品信息检索",
+    "en": "Yaozh Drug Info Search"
+  },
+  "description": {
+    "zh": "通过自然语言在药智数据库中进行药品信息查询，支持药品注册、临床、上市、销售、专利、新药管线、新药交易等多维度信息检索，快速获取目标数据。",
+    "en": "The Yaozhi Database enables natural language queries for drug information, supporting multi-dimensional searches across drug registrations, clinical trials, approved drugs, sales, patents, pipelines, and licensing deals to quickly access desired data."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/yaozh-drug-search.png",
+  "order": 1612,
+  "examples": [
+    "阿托伐他汀钙片去年的销售情况如何",
+    "查下司美格鲁肽的研发进展、临床试验和申报情况",
+    "帮我找下恩格列净二甲双胍的药品说明书",
+    "查询利格列汀的专利到期时间"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "YAOZH_API_TOKEN",
+        "label": "Yaozh Api Token",
+        "required": true,
+        "secret": true,
+        "labelZh": "API Key"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://api.yaozh.com/v1/mcptools/mcp",
+    "headers": {
+      "Authorization": "Bearer ${YAOZH_API_TOKEN}"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "qianlima-tender-analysis",
+  "kind": "mcp",
+  "name": {
+    "zh": "招标文件解读",
+    "en": "Qianlima Tender Analysis"
+  },
+  "description": {
+    "zh": "从招标文件提取资格条件、评分标准、关键日期和商务条款。",
+    "en": "Extract eligibility, scoring criteria, deadlines and commercial terms from tender documents."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/qianlima-tender-analysis.png",
+  "order": 1160,
+  "examples": [
+    "提取招标文件里的资格门槛和关键日期",
+    "整理评分细则并标出可能导致废标的条件"
+  ],
+  "auth": {
+    "mode": "none"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://ai.bidfile.qianlima.com/skill/mcp"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "lynse",
+  "kind": "mcp",
+  "name": {
+    "zh": "灵光记",
+    "en": "Lynse"
+  },
+  "description": {
+    "zh": "查询和整理个人笔记与知识资料。",
+    "en": "Find and organize personal notes and knowledge resources."
+  },
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "streamable-http"
+  ],
+  "icon": "icons/lynse.png",
+  "order": 1566,
+  "examples": [
+    "找出上周产品评审会议的总结和待办",
+    "搜索讨论过定价方案的会议，并列出相关转写内容",
+    "先给出会议整理方案，等我确认后再整理文件夹"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.lynse.cn/mcp"
+  }
+}

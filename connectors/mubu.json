@@ -1,0 +1,30 @@
+{
+  "id": "mubu",
+  "kind": "mcp",
+  "name": {
+    "zh": "幕布",
+    "en": "Mubu"
+  },
+  "description": {
+    "zh": "搜索、创建和编辑幕布文档，整理文件夹。",
+    "en": "Search, create and edit Mubu documents and organize folders."
+  },
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "streamable-http"
+  ],
+  "icon": "icons/mubu.png",
+  "order": 46,
+  "examples": [
+    "把这份会议纪要整理成幕布大纲",
+    "搜索标题含季度计划的文档"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mubu.com/mcp/server"
+  }
+}

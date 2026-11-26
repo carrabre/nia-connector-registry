@@ -1,0 +1,32 @@
+{
+  "id": "tcop-observability",
+  "kind": "mcp",
+  "name": {
+    "zh": "腾讯云可观测平台 TCOP",
+    "en": "Tencent Cloud Observability Platform"
+  },
+  "description": {
+    "zh": "腾讯云可观测平台连接器：用自然语言完成云产品监控与可观测排障。覆盖 Prometheus 监控实例与指标查询、APM 应用性能诊断（概览与 Trace 下钻）、RUM 前端质量分析、告警历史与策略查询、CLS 日志检索、云监控原生指标时序取数（按需启用），以及可观测文档检索与资源地图查询。连接后可直接询问某个实例最近的指标异常、某条链路的耗时分布或某段时间的告警情况。",
+    "en": "Tencent Cloud Observability Platform connector: monitor and troubleshoot cloud resources in natural language. Covers Prometheus instance and metric queries, APM application performance diagnosis (overview and trace drill-down), RUM frontend quality analysis, alarm history and policy lookup, CLS log search, cloud monitor native metric series retrieval (on demand), plus observability documentation search and resource map lookup. After connecting, you can directly ask about recent metric anomalies of an instance, the latency distribution of a trace, or the alarms raised in a given time range."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/tcop-observability.png",
+  "order": 1379,
+  "examples": [
+    "我账号下 ap-guangzhou 地域有哪些可绑定告警策略的云服务器实例",
+    "看看 prom-xxxx 最近一小时的 CPU 使用率曲线，有没有异常突刺",
+    "分析应用 apm-app-xxx 最近 24 小时耗时最长的 10 条 Trace，并下钻看其中一条的调用链",
+    "我的小程序最近一周的页面加载耗时和错误率趋势怎么样"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://agent.tcop.tencent.com/agents-buildin-mcpproxy/obs"
+  }
+}

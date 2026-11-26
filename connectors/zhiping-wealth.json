@@ -1,0 +1,31 @@
+{
+  "id": "zhiping-wealth",
+  "kind": "mcp",
+  "name": {
+    "zh": "联合智评理财数据查询",
+    "en": "Zhiping Wealth Data"
+  },
+  "description": {
+    "zh": "查询银行理财产品信息；获授权的企业账号可查询受控企业数据并导出文件。",
+    "en": "Query public wealth-product data; entitled enterprise accounts can also use governed queries and server-side exports."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/zhiping-wealth.png",
+  "order": 1432,
+  "examples": [
+    "查询中银理财-乐享天天45号的产品基本信息。",
+    "查询指定发行机构的理财产品业绩比较基准。",
+    "导出指定发行机构的理财产品基础信息。"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.lianxinzhiping.com/mcp"
+  }
+}

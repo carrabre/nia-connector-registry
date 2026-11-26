@@ -1,0 +1,34 @@
+{
+  "id": "ioa",
+  "kind": "cli",
+  "name": {
+    "zh": "零信任安全 iOA",
+    "en": "iOA Zero Trust"
+  },
+  "description": {
+    "zh": "提供零信任接入、终端管控、安全防护、数据防泄密等核心安全能力的管理操作",
+    "en": "It provides management and operation capabilities for core security features such as zero-trust access, endpoint control, security protection, and data leakage prevention."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "command-line"
+  ],
+  "icon": "icons/ioa.png",
+  "order": 1100,
+  "examples": [
+    "帮我查询 iOA 当前账号分组信息",
+    "帮我盘点 iOA 终端资产列表",
+    "查看公司全员安装 iOA 客户端的覆盖率"
+  ],
+  "auth": {
+    "mode": "cli-auth"
+  },
+  "cli": {
+    "binary": "ioacloud-cli",
+    "install": "npm install -g @ioacloud/ioacloud-cli@latest",
+    "versionCommand": "ioacloud-cli --version",
+    "authCommand": "ioacloud-cli login --yes",
+    "checkCommand": "ioacloud-cli status"
+  }
+}

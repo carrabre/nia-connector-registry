@@ -1,0 +1,30 @@
+{
+  "id": "qinyan-research",
+  "kind": "mcp",
+  "name": {
+    "zh": "沁言学术",
+    "en": "Qinyan Research"
+  },
+  "description": {
+    "zh": "检索文献、专利和学者资料，分析论文并核验引用。",
+    "en": "Find papers, patents and researcher profiles, analyze papers and verify citations."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/qinyan-research.png",
+  "order": 1134,
+  "examples": [
+    "查找近五年有关城市热岛的综述",
+    "核验这三条引用的题名、作者和 DOI"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://api.qinyanai.com/mcp"
+  }
+}

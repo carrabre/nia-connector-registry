@@ -1,0 +1,35 @@
+{
+  "id": "designkit-buddy-cli",
+  "kind": "cli",
+  "name": {
+    "zh": "美图设计室 AI设计 CLI",
+    "en": "DesignKit Buddy CLI"
+  },
+  "description": {
+    "zh": "一句话轻松调用美图设计室Agent Teams，从市场策略洞察，到电商套图、营销视频、社媒图文、海报及品牌等视觉物料，零门槛完成商业设计的全流程。",
+    "en": "Call Meitu Design Studio Agent Teams with a single sentence — from market strategy insights to e-commerce image sets, marketing videos, social media graphics, posters, and brand visuals — completing the full commercial design workflow with zero barriers."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "command-line"
+  ],
+  "icon": "icons/designkit-buddy-cli.svg",
+  "order": 16,
+  "examples": [
+    "创建一个 Team Agent 房间并处理我的设计任务",
+    "把这张图片和我的要求一起发送给 DesignKit",
+    "上传参考视频，让 DesignKit Team Agent 继续处理",
+    "查看当前任务进度，并回答 Agent 的追问"
+  ],
+  "auth": {
+    "mode": "cli-auth"
+  },
+  "cli": {
+    "binary": "designkit",
+    "install": "npm install -g meitu-designkit-cli",
+    "versionCommand": "designkit --version",
+    "authCommand": "designkit auth login",
+    "checkCommand": "designkit auth status --check"
+  }
+}

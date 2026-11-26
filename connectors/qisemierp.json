@@ -1,0 +1,32 @@
+{
+  "id": "qisemierp",
+  "kind": "mcp",
+  "name": {
+    "zh": "七色米进销存",
+    "en": "Qisemi ERP"
+  },
+  "description": {
+    "zh": "处理进货、销售和库存业务。",
+    "en": "Work with purchasing, sales, and inventory."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "ERP",
+    "inventory"
+  ],
+  "icon": "icons/qisemierp.svg",
+  "auth": {
+    "mode": "nia-oauth",
+    "oauth": {
+      "authorizeUrl": "https://mcp-internal.qisemiyun.com/mcp/oauth/authorize",
+      "clientId": "qsm_mcp_client_90XXGYltlbBMrdHDANVwa0xZYBDYl-xy",
+      "scope": "qisemi:mcp:read qisemi:mcp:write",
+      "usePkce": true,
+      "resource": "https://mcp-internal.qisemiyun.com/mcp"
+    }
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp-internal.qisemiyun.com/mcp"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "industrial-securities",
+  "kind": "mcp",
+  "name": {
+    "zh": "兴业证券知己理财",
+    "en": "Industrial Securities Zhiji Finance"
+  },
+  "description": {
+    "zh": "查询证券业务办理规则、公开行情资讯和个股资料。",
+    "en": "Look up securities procedures, public market news and company data."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/industrial-securities.png",
+  "order": 59,
+  "examples": [
+    "解释开通证券账户需要准备哪些资料",
+    "汇总这只股票近期公开资讯"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://wechat.xyzq.cn/agent/a2a/mcp"
+  }
+}

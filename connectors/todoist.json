@@ -1,0 +1,30 @@
+{
+  "id": "todoist",
+  "kind": "mcp",
+  "name": {
+    "zh": "Todoist",
+    "en": "Todoist"
+  },
+  "description": {
+    "zh": "创建项目与任务，调整时间和优先级，并跟踪任务进度。",
+    "en": "Create projects and tasks, adjust schedules and priorities, and track progress."
+  },
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "streamable-http"
+  ],
+  "icon": "icons/todoist.png",
+  "order": 27,
+  "examples": [
+    "把这份上线清单转成带截止日期的待办",
+    "列出今天到期且尚未完成的高优先级任务"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://ai.todoist.net/mcp"
+  }
+}

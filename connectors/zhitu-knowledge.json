@@ -1,0 +1,54 @@
+{
+  "id": "zhitu-knowledge",
+  "kind": "mcp",
+  "name": {
+    "zh": "智途知识库",
+    "en": "Zhitu Knowledge"
+  },
+  "description": {
+    "zh": "连接智途平台，用自然语言检索企业知识库、上传归档文档、管理知识库与文档版本，并与智途 AI 助理对话。",
+    "en": "Connect to the Zhitu platform to search your enterprise knowledge base in natural language, upload and archive documents, manage knowledge bases and document versions, and chat with the Zhitu AI assistant."
+  },
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "streamable-http"
+  ],
+  "icon": "icons/zhitu-knowledge.svg",
+  "order": 1387,
+  "examples": [
+    "帮我从公司知识库查一下差旅报销标准",
+    "把这份会议纪要上传到行政文档库",
+    "列出企业知识库里有哪些知识库和文档",
+    "把产品手册更新为新版本"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "ZHITU_BOT_TOKEN",
+        "label": "Zhitu Bot Token",
+        "required": true,
+        "secret": true,
+        "labelZh": "Bot Token"
+      },
+      {
+        "key": "ZHITU_USER_ID",
+        "label": "User ID",
+        "required": true,
+        "secret": false,
+        "labelZh": "用户 ID"
+      }
+    ],
+    "docUrl": "https://knowledge.yctechgl.com/"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://knowledge.yctechgl.com/mcp",
+    "headers": {
+      "X-Bot-Token": "${ZHITU_BOT_TOKEN}",
+      "X-User-Id": "${ZHITU_USER_ID}",
+      "Authorization": "Bearer ${ZHITU_BOT_TOKEN}"
+    }
+  }
+}

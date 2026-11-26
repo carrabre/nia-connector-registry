@@ -1,0 +1,41 @@
+{
+  "id": "gildata",
+  "kind": "mcp",
+  "name": {
+    "zh": "恒生聚源 MCP",
+    "en": "Gildata MCP"
+  },
+  "description": {
+    "zh": "连接恒生聚源 MCP，查询金融结构化数据、研究报告、公司公告、新闻资讯、条件选股、宏观行业、工商企业数据。支持基金经理观点持仓一致性分析、行业速报生成、金融资讯热点解读。",
+    "en": "Connect to Gildata MCP to query structured financial data, research reports, corporate announcements, news, conditional stock selection, macroeconomic & industry data, as well as enterprise business data."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/gildata.png",
+  "order": 72,
+  "examples": [
+    "帮我分析张坤在 2024 年底的观点与持仓一致性",
+    "生成半导体行业的 24 小时速报",
+    "今天有什么重要的金融新闻要闻？",
+    "帮我筛选市盈率低于 15 的沪深 300 成分股"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "GILDATA_TOKEN",
+        "label": "Access Token",
+        "required": true,
+        "secret": true,
+        "labelZh": "Access Token"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://api.gildata.com/mcp-servers/aidata-assistant-srv-tool?token=${GILDATA_TOKEN}"
+  }
+}

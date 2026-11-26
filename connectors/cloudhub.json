@@ -1,0 +1,35 @@
+{
+  "id": "cloudhub",
+  "kind": "cli",
+  "name": {
+    "zh": "云之家",
+    "en": "CloudHub"
+  },
+  "description": {
+    "zh": "通过自然语言操作云之家：知识库文档、多维表格、日历日程、通讯录、IM 消息与文件管理。",
+    "en": "Operate Yunzhijia (Kingdee) with natural language: docs, sheets, calendar, contacts, IM messages and files."
+  },
+  "category": "office",
+  "tags": [
+    "office",
+    "command-line"
+  ],
+  "icon": "icons/cloudhub.png",
+  "order": 79,
+  "examples": [
+    "看下我最近的云之家消息",
+    "帮我搜一下知识库里关于续费的文档",
+    "查一下今天的日程安排",
+    "给项目群发一条会议通知"
+  ],
+  "auth": {
+    "mode": "cli-auth"
+  },
+  "cli": {
+    "binary": "yzj-cli",
+    "install": "npm install -g @yunzhijia/cli",
+    "versionCommand": "yzj-cli --version",
+    "authCommand": "yzj-cli auth login --device",
+    "checkCommand": "yzj-cli contact user get"
+  }
+}

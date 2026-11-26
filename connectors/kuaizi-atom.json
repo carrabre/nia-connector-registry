@@ -1,0 +1,30 @@
+{
+  "id": "kuaizi-atom",
+  "kind": "mcp",
+  "name": {
+    "zh": "筷子视频商业工具栈",
+    "en": "Kuaizi Atom Video Toolkit"
+  },
+  "description": {
+    "zh": "管理产品与素材，生成营销文案、配音和视频，并跟踪创作任务。",
+    "en": "Manage products and assets, generate ad copy, voiceovers and video, and track creative jobs."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/kuaizi-atom.png",
+  "order": 1139,
+  "examples": [
+    "查找素材库里现有的新品实拍片段",
+    "为这批商品整理三套视频文案和配音方案"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://fde-api-ex.kuaizi.co/fde-kmcp/doubao/mcp"
+  }
+}

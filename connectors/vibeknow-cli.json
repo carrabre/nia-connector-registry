@@ -1,0 +1,35 @@
+{
+  "id": "vibeknow-cli",
+  "kind": "cli",
+  "name": {
+    "zh": "VibeKnow CLI",
+    "en": "VibeKnow CLI"
+  },
+  "description": {
+    "zh": "把文档、网页、PPT、粘在对话里的一段文字，或只是一句话的题目，变成带旁白的成片。五种创作模式：灵活创作、画布创作、图解视频、PPT 讲解、手绘动画，自己写好的旁白也可锁定原稿、一字不改地配音并配画面。生成过程可分段查看进度，成片后能免费读取讲稿、调整字幕与背景音乐，并把导出的 mp4 直接发回对话。",
+    "en": "Turn a document, a web page, a slide deck, pasted text, or a one-line topic into a narrated video. Five creation modes — freeform, canvas, illustrated, page-by-page slide walkthrough, hand-drawn animation — or, if you already wrote the narration, lock it and have it voiced word for word with visuals to match. Follow progress while it runs, then read the script, adjust subtitles and background music for free, and export the MP4 straight back into the conversation."
+  },
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "command-line"
+  ],
+  "icon": "icons/vibeknow-cli.svg",
+  "order": 1173,
+  "examples": [
+    "我有一份 PDF 报告，用 VibeKnow 帮我做成讲解视频",
+    "用 VibeKnow 的画布创作做个番茄工作法的介绍视频，1 分钟以内",
+    "我有一份 PPT，用 VibeKnow 做成逐页讲解的视频",
+    "讲稿我已经写好了，用 VibeKnow 照原文念，别改我的文案"
+  ],
+  "auth": {
+    "mode": "cli-auth"
+  },
+  "cli": {
+    "binary": "vibeknow",
+    "install": "npm install -g vibeknow-cli",
+    "versionCommand": "vibeknow version",
+    "authCommand": "vibeknow auth login --headless",
+    "checkCommand": "vibeknow auth status --output json"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "cnki-law",
+  "kind": "mcp",
+  "name": {
+    "zh": "知网·法律",
+    "en": "CNKI Legal Search"
+  },
+  "description": {
+    "zh": "通过自然语言或关键词检索法律法规、司法案例与法律期刊文献，并支持法条与政策的溯源核验。",
+    "en": "Search CNKI legal items, regulations, similar cases, and law journals, with statute/policy origin tracing."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/cnki-law.svg",
+  "order": 11,
+  "examples": [
+    "检索侵权责任和损害赔偿相关的法律条文",
+    "找一下劳动合同法关于经济补偿的规定",
+    "搜交通事故致人死亡的赔偿案例",
+    "正当防卫的认定标准是什么"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "CNKI_MCP_KEY",
+        "label": "CNKI MCP Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "CNKI MCP Key"
+      }
+    ],
+    "docUrl": "https://my.cnki.net/"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.cnki.net/mcp/law",
+    "headers": {
+      "X-MCP-Key": "${CNKI_MCP_KEY}"
+    }
+  }
+}

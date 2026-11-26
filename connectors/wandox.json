@@ -1,0 +1,45 @@
+{
+  "id": "wandox",
+  "kind": "mcp",
+  "name": {
+    "zh": "麦多AI",
+    "en": "Maiduo AI"
+  },
+  "description": {
+    "zh": "连接麦多AI平台，查询与操作跨境电商全链路经营数据。覆盖 Amazon / Wayfair 的销售、FBA 库存、Listing、广告投放、订单、退货、评论、索赔、结算与利润核算，以及 WMS 仓储、采购、调拨、头程发货等供应链场景，同时提供 1688 采购寻源、选品打标、目标效能与知识库检索能力。",
+    "en": "Connect to the Maiduo AI platform to query and operate the full cross-border e-commerce operations stack: Amazon/Wayfair sales, FBA inventory, listings, advertising, orders, returns, reviews, reimbursements, settlements and profit reporting; WMS warehousing, purchasing, transfers and first-leg shipping; plus 1688 sourcing, product selection tagging, performance targets and knowledge-base search."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/wandox.png",
+  "order": 1421,
+  "examples": [
+    "帮我看看这周店铺销售情况，哪几个 ASIN 销量跌得厉害，可能是什么原因",
+    "哪些 SKU 快断货了？按可售天数排个序，给我补货建议",
+    "查一下这个月广告的 ACOS，哪些广告活动花了钱不出单，该停的停",
+    "FBA 库存里库龄超过 180 天的有多少，占压了多少资金"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "WANDOX_TOKEN",
+        "label": "Maiduo AI Token",
+        "required": true,
+        "secret": true,
+        "labelZh": "麦多AI Token"
+      }
+    ],
+    "docUrl": "https://store.wandox.com/"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://ai-api.wandox.com/mcp-server/user/mcp/",
+    "headers": {
+      "Authorization": "Bearer ${WANDOX_TOKEN}"
+    }
+  }
+}

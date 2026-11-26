@@ -1,0 +1,44 @@
+{
+  "id": "starrocks-data-query",
+  "kind": "mcp",
+  "name": {
+    "zh": "森威智能体",
+    "en": "Senwell Agent"
+  },
+  "description": {
+    "zh": "查询或分析企业销售经营情况，销售业绩、库存情况、会员分析与问数归因等业务能力",
+    "en": "Query and analyze enterprise sales operations, sales performance, inventory status, member analysis, and data-driven attribution."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/starrocks-data-query.svg",
+  "order": 1352,
+  "examples": [
+    "查询库存明细最近 10 条数据",
+    "按商品统计库存明细中的数量",
+    "查询零售明细最近 10 条数据",
+    "按日期汇总零售明细的销售数量"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "APP_KEY",
+        "label": "APP KEY",
+        "required": true,
+        "secret": true,
+        "labelZh": "APP KEY"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://dwmcp.senwellai.com/mcp",
+    "headers": {
+      "Authorization": "Bearer ${APP_KEY}"
+    }
+  }
+}

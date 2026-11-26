@@ -1,0 +1,45 @@
+{
+  "id": "modao-ai",
+  "kind": "mcp",
+  "name": {
+    "zh": "墨刀AI",
+    "en": "Modao AI"
+  },
+  "description": {
+    "zh": "在对话中直接生成 PRD、HTML 原型、React/Vue 应用与图片，并可读取、导入、导出墨刀中已有的原型画布，结果自动沉淀到墨刀工作台空间。",
+    "en": "Generate PRDs, HTML prototypes, React/Vue apps and images, and read or export Modao prototypes."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/modao-ai.svg",
+  "order": 37,
+  "examples": [
+    "用墨刀AI 生成一个移动端预约原型，包含场次选择和预约确认",
+    "写一份会员积分系统的 PRD",
+    "把「预约管理」原型的确认页导出成 PNG",
+    "做一个健身打卡的 React 应用"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "MODAO_TOKEN",
+        "label": "Modao personal token",
+        "required": true,
+        "secret": true,
+        "labelZh": "墨刀个人令牌"
+      }
+    ],
+    "docUrl": "https://modao.cc/feature/ai-mcp.html"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://modao.cc/agent-py/ai/mcp",
+    "headers": {
+      "modao-token": "${MODAO_TOKEN}"
+    }
+  }
+}

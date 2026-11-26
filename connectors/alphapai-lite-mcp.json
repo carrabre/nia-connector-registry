@@ -1,0 +1,32 @@
+{
+  "id": "alphapai-lite-mcp",
+  "kind": "mcp",
+  "name": {
+    "zh": "Alpha派投研助手",
+    "en": "AlphaPai Investment Research Assistant"
+  },
+  "description": {
+    "zh": "Alpha派·Lite版是讯兔科技为金融工作者、投资者量身打造的AI助理，掌握深度行业、公司研究分析与大类资产、市场策略专业解读能力，并具备专业的写报告、画PPT、做图表、写纪要等金融白领必备技能。",
+    "en": "AlphaPai Lite is an AI assistant developed by Rabyte Technology for finance professionals and investors. It provides in-depth industry and company research and analysis, along with professional insights into major asset classes and market strategies. It also supports essential financial workflows, including writing reports, creating presentations, producing charts, and drafting meeting minutes."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/alphapai-lite-mcp.svg",
+  "order": 1128,
+  "examples": [
+    "下周有哪些重要宏观数据、央行会议和政策节点？",
+    "今天的成交额、涨跌停和资金流向显示哪条主线最强，逻辑是什么？",
+    "长鑫科技的核心竞争优势是什么，竞争者为什么难以复制？公司的护城河来自技术、成本、客户还是渠道、牌照？",
+    "给我一份今天值得关注的预期差晨报"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://alphapai-idv.rabyte.cn/alpha/open-api/v1/personal/mcp"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "xkw",
+  "kind": "mcp",
+  "name": {
+    "zh": "学科网",
+    "en": "Xueke Network"
+  },
+  "description": {
+    "zh": "按年级、学科、教材版本和章节检索课件、教案与试卷。",
+    "en": "Find teaching slides, lesson plans and tests by grade, subject, textbook and chapter."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/xkw.png",
+  "order": 56,
+  "examples": [
+    "为人教版七年级数学第一章查找配套课件",
+    "找三套适合期中复习的初二物理试卷"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://openapi.xkw.com/mcp"
+  }
+}

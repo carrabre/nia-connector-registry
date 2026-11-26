@@ -1,0 +1,30 @@
+{
+  "id": "sparkx-ai",
+  "kind": "mcp",
+  "name": {
+    "zh": "SparkX AI",
+    "en": "SparkX AI"
+  },
+  "description": {
+    "zh": "查询广告表现、配置和操作日志，管理授权的广告与托管组。",
+    "en": "Investigate ad performance, configuration and history, and manage authorized ads and campaign groups."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/sparkx-ai.png",
+  "order": 1129,
+  "examples": [
+    "按广告组比较过去七天的转化数据",
+    "汇总今天的广告配置变更"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.sparkx.cn/mcp"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "pixso",
+  "kind": "mcp",
+  "name": {
+    "zh": "Pixso",
+    "en": "Pixso"
+  },
+  "description": {
+    "zh": "Pixso MCP 是一套远程设计协作协议，为 Agent 提供 Pixso 的设计能力，支持设计稿生成与编辑、组件与样式资产管理、布局校验、视觉核验、代码与设计双向转换及设计规范调用。",
+    "en": "Pixso MCP is a remote design collaboration protocol that gives agents access to Pixso design capabilities, including design generation and editing, component and style asset management, layout and visual validation, bidirectional code-design conversion, and design guideline retrieval."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/pixso.svg",
+  "order": 38,
+  "examples": [
+    "根据这个 Pixso 图层生成 React 代码",
+    "读取这个设计稿的组件、样式和变量",
+    "检查这个画板的布局问题并截图核验",
+    "将当前画板中的颜色统一替换为品牌色"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://pixso.cn/mcp"
+  }
+}

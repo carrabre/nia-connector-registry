@@ -1,0 +1,32 @@
+{
+  "id": "wiseany-fuyaomom-mcp",
+  "kind": "mcp",
+  "name": {
+    "zh": "扶摇MOM",
+    "en": "FUYAO MOM"
+  },
+  "description": {
+    "zh": "使用自然语言查询和分析工厂运营数据，涵盖生产工单与报工进度、设备运维与报警停机、质量检验与不良分析、库存管理与出入库单据，以及物料、客户、供应商、部门员工等基础主数据，帮助 AI 全面理解和洞察工厂生产、设备、质量、仓储等核心业务的运行状态。",
+    "en": "Query and analyze factory operation data with natural language, covering production orders and reporting progress, equipment maintenance with alarms and downtime, quality inspection and defect analysis, inventory management with inbound/outbound documents, and master data such as materials, customers, suppliers, departments and employees — helping AI understand and gain insight into the running status of core factory operations."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/wiseany-fuyaomom-mcp.png",
+  "order": 1620,
+  "examples": [
+    "当前生产中的工单有哪些？",
+    "当前有哪些设备处于报警或停机状态？",
+    "最近一周的质量检验不良率排名前三的不良类型是什么？",
+    "查一下物料编码 ZG01001 在各仓库的当前库存数量"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.wiseany.cn/mcp"
+  }
+}

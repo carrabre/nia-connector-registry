@@ -1,0 +1,30 @@
+{
+  "id": "gf-funds",
+  "kind": "mcp",
+  "name": {
+    "zh": "广发基金",
+    "en": "GF Fund Management"
+  },
+  "description": {
+    "zh": "查询基金业务规则、基础知识和公开市场观点。",
+    "en": "Look up fund rules, investment reference material and published market research."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/gf-funds.png",
+  "order": 39,
+  "examples": [
+    "解释 A 类与 C 类基金份额的费率差异",
+    "汇总广发基金近期公开发表的市场观点"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://aifa-mcp.gffunds.com.cn/v1/external/mcp"
+  }
+}

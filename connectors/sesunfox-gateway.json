@@ -1,0 +1,53 @@
+{
+  "id": "sesunfox-gateway",
+  "kind": "mcp",
+  "name": {
+    "zh": "聚宝赞",
+    "en": "Jubaozan"
+  },
+  "description": {
+    "zh": "通过自然语言查询聚宝赞的订单、商品、门店、优惠券、退款单、直播间和云仓库存数据。",
+    "en": "Query Jubaozan orders, products, stores, coupons, refunds, live rooms and warehouse inventory with natural language."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/sesunfox-gateway.svg",
+  "order": 1277,
+  "examples": [
+    "查一下昨天的聚宝赞订单，按下单时间倒序",
+    "搜商品名包含「羊毛衫」的商品，看看价格",
+    "最近有哪些退款单，状态分别是什么",
+    "列一下我们的门店"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "CLIENT_ID",
+        "label": "Client ID",
+        "required": true,
+        "secret": false,
+        "labelZh": "client_id"
+      },
+      {
+        "key": "APP_SECRET",
+        "label": "Client Secret",
+        "required": true,
+        "secret": true,
+        "labelZh": "客户端密钥"
+      }
+    ],
+    "docUrl": "https://ai.jbzyun.cn/docs"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://ai.jubaozan.cn/mcp/",
+    "headers": {
+      "X-Client-Id": "${CLIENT_ID}",
+      "X-Client-Secret": "${APP_SECRET}"
+    }
+  }
+}

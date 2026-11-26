@@ -1,0 +1,30 @@
+{
+  "id": "biaowu-ai",
+  "kind": "mcp",
+  "name": {
+    "zh": "标务 AI 投标助手",
+    "en": "Biaowu AI Bidding Assistant"
+  },
+  "description": {
+    "zh": "查找标讯，提取招标要求，编制与检查投标文件。",
+    "en": "Find tenders, extract requirements and prepare or review bid documents."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/biaowu-ai.png",
+  "order": 1113,
+  "examples": [
+    "查找本月发布的信息化建设标讯",
+    "从招标文件提取资格条件与评分标准"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://biaowuai.com/mcp/doubao"
+  }
+}

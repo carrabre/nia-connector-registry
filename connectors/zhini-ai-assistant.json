@@ -1,0 +1,32 @@
+{
+  "id": "zhini-ai-assistant",
+  "kind": "mcp",
+  "name": {
+    "zh": "知你AI助手",
+    "en": "Zhini AI Assistant"
+  },
+  "description": {
+    "zh": "通过知你客服汇聚客户资料与聊天记录，让 AI 帮你找客户、查会话、识别商机、批量打开选定对话并发送文本或图片消息，还可跟踪发送进度和历史群发任务。",
+    "en": "Connect customer profiles and conversations through Zhini Customer Service to AI for customer discovery, conversation analysis, lead identification, opening selected conversations in bulk, sending text or image messages, and tracking delivery progress and past campaigns."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/zhini-ai-assistant.png",
+  "order": 1503,
+  "examples": [
+    "查看今天知你客服中正在排队、长时间未回复的客户会话",
+    "查找最近30天咨询过价格但还没有成交的客户",
+    "汇总客户本周最常咨询的问题及负面反馈",
+    "筛选咨询过商品、订单或售后的高意向客户，并查看完整聊天记录"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.h5bqb.top/mcp"
+  }
+}

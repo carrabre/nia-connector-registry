@@ -1,0 +1,33 @@
+{
+  "id": "ec-crm-cli",
+  "kind": "cli",
+  "name": {
+    "zh": "EC CRM",
+    "en": "EC CRM"
+  },
+  "description": {
+    "zh": "客户一个不遗漏，跟进一次不断档——查客户、写跟进、领公海、跟订单、看画像，一句话盘活客户全周期。",
+    "en": "Never miss a customer or a follow-up — query customers, log notes, claim pool leads, track orders."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "command-line"
+  ],
+  "icon": "icons/ec-crm-cli.png",
+  "order": 1363,
+  "examples": [
+    "我要去拜访XXX，帮我把他的资料和最近跟进整理出来",
+    "把最近 30 天没联系的客户列出来，帮我排成待办",
+    "查一下XXX公司的工商信息，帮我建一个客户"
+  ],
+  "auth": {
+    "mode": "cli-auth"
+  },
+  "cli": {
+    "binary": "ec-crm",
+    "install": "npm install -g @workec/ec-crm",
+    "authCommand": "ec-crm login qrcode",
+    "checkCommand": "ec-crm login poll"
+  }
+}

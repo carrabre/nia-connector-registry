@@ -1,0 +1,31 @@
+{
+  "id": "kujiale-ai-draw",
+  "kind": "mcp",
+  "name": {
+    "zh": "酷家乐 AI 绘图",
+    "en": "Kujiale AI Drawing"
+  },
+  "description": {
+    "zh": "通过上传参考图并选择设计场景，使用酷家乐 AI 生成效果图。",
+    "en": "Upload a reference image, choose a design scenario, and generate renders with Kujiale AI."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/kujiale-ai-draw.svg",
+  "order": 32,
+  "examples": [
+    "上传这张客厅照片，帮我生成现代简约风格效果图",
+    "用这张户型参考图生成卧室设计效果图",
+    "查看我刚才创建的 AI 绘图任务进度"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://api.manycoreapis.com/app-core/mcp"
+  }
+}

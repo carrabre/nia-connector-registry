@@ -1,0 +1,45 @@
+{
+  "id": "zerone-mcp",
+  "kind": "mcp",
+  "name": {
+    "zh": "执中",
+    "en": "ZERONE"
+  },
+  "description": {
+    "zh": "连接执中高质量可信金融数据，覆盖科技企业、LP、GP、基金及管理人和九类交易事件，支持主体画像、产业赛道研究、资金链路分析及预测匹配。",
+    "en": "Connect ZERONE private equity data for entity research, deal analysis and predictive matching."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/zerone-mcp.svg",
+  "order": 1391,
+  "examples": [
+    "查询全国社保基金的LP画像及基金出资情况",
+    "分析红杉中国管理的基金及其项目投资情况",
+    "筛选上海人工智能赛道近期获得融资的科技企业",
+    "统计2025年各季度的并购事件数量与交易金额"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "ZERONE_API_KEY",
+        "label": "ZERONE API Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "执中 API Key"
+      }
+    ],
+    "docUrl": "https://ai.zerone.com.cn"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://ai.zerone.com.cn/mcp/pe",
+    "headers": {
+      "Authorization": "Bearer ${ZERONE_API_KEY}"
+    }
+  }
+}

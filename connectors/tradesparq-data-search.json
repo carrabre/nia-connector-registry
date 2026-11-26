@@ -1,0 +1,32 @@
+{
+  "id": "tradesparq-data-search",
+  "kind": "mcp",
+  "name": {
+    "zh": "外贸公社 · 贸易数据",
+    "en": "Tradesparq · Trade Data"
+  },
+  "description": {
+    "zh": "Tradesparq 全球海关与进出口提单贸易数据查询：按产品、HS编码、国家、港口、提单号等条件智能检索。查交易详单记录、分析市场贸易趋势，也可指定公司做贸易画像。适合市场摸底、竞品与供应链分析、客户开发与背调。",
+    "en": "Tradesparq lets you search global customs and import/export bill of lading data using smart filters for products, HS codes, countries, ports, bill of lading numbers, and more. Access detailed transaction records, analyze market trade trends, and build trade profiles for specific companies. Ideal for market research, competitor and supply chain analysis, lead generation, and due diligence."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/tradesparq-data-search.png",
+  "order": 1455,
+  "examples": [
+    "美国2025年在中国采购电动自行车的买家有哪些？",
+    "帮我分析PROMANUFACTURE INDONESIA这个公司全球进出口供应链",
+    "分析中国锂电池产品2025年出口全球的市场趋势",
+    "查一下这家公司2025年出口全球哪些国家，每个国家的客户有哪些，具体出口的产品是什么？"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.tradesparq.com/mcp/data-search"
+  }
+}

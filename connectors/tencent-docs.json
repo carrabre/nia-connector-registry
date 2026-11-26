@@ -1,0 +1,30 @@
+{
+  "id": "tencent-docs",
+  "kind": "mcp",
+  "name": {
+    "zh": "腾讯文档",
+    "en": "Tencent Docs"
+  },
+  "description": {
+    "zh": "在授权范围内创建、查询和编辑在线文档。",
+    "en": "Create, find and edit Tencent Docs files with the permissions you grant."
+  },
+  "category": "office",
+  "tags": [
+    "office",
+    "streamable-http"
+  ],
+  "icon": "icons/tencent-docs.png",
+  "order": 10,
+  "examples": [
+    "列出最近编辑的项目文档",
+    "创建一份包含进度和待办事项的会议纪要"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://docs.qq.com/openapi/mcp"
+  }
+}

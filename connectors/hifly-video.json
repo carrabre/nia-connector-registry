@@ -1,0 +1,30 @@
+{
+  "id": "hifly-video",
+  "kind": "mcp",
+  "name": {
+    "zh": "飞影数字人视频",
+    "en": "Hifly Avatar Video"
+  },
+  "description": {
+    "zh": "检索视频模板、数字人和声音，并管理创作任务。",
+    "en": "Find video templates, avatars and voices and manage production jobs."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/hifly-video.png",
+  "order": 1141,
+  "examples": [
+    "为这段口播稿推荐两种数字人和声音",
+    "查看上次提交的竖屏视频生成结果"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://hifly.cc/mcp"
+  }
+}

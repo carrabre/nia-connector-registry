@@ -1,0 +1,44 @@
+{
+  "id": "bugly-token",
+  "kind": "mcp",
+  "name": {
+    "zh": "Bugly 质量概览",
+    "en": "Bugly Quality Overview"
+  },
+  "description": {
+    "zh": "查看产品的质量概览 包括崩溃率 anr率 foom（oom）率 启动耗时",
+    "en": "View the product quality overview, including crash rate, ANR rate, FOOM (OOM) rate, and startup latency."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/bugly-token.svg",
+  "order": 51,
+  "examples": [
+    "查看应用的大盘质量概览",
+    "查看应用的版本质量概览",
+    "查看应用的今天质量概览"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "BUGLY_ACCESS_TOKEN",
+        "label": "Bugly Access Token",
+        "required": true,
+        "secret": true,
+        "labelZh": "密钥"
+      }
+    ],
+    "docUrl": "https://bugly.tds.qq.com/v2/user/token"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://bugly.tds.qq.com/mcp",
+    "headers": {
+      "Authorization": "Bearer ${BUGLY_ACCESS_TOKEN}"
+    }
+  }
+}

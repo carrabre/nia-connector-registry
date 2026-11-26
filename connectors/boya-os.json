@@ -1,0 +1,32 @@
+{
+  "id": "boya-os",
+  "kind": "mcp",
+  "name": {
+    "zh": "Boya OS 录音助手",
+    "en": "Boya OS Recorder"
+  },
+  "description": {
+    "zh": "检索并阅读你在 Boya OS 里的录音、转写正文、AI 纪要、思维导图与待办事项，可按日期、文件夹、设备筛选。",
+    "en": "Search and read your Boya OS recordings, transcripts, AI summaries, mind maps and action items, filtered by date, folder or device."
+  },
+  "category": "office",
+  "tags": [
+    "office",
+    "streamable-http"
+  ],
+  "icon": "icons/boya-os.png",
+  "order": 1361,
+  "examples": [
+    "我这周录了哪些内容？",
+    "帮我找上次提到预算的那条录音",
+    "把昨天那条会议的纪要给我",
+    "我有哪些待办还没做？"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.boyaos.com/mcp"
+  }
+}

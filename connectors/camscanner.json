@@ -1,0 +1,30 @@
+{
+  "id": "camscanner",
+  "kind": "mcp",
+  "name": {
+    "zh": "扫描全能王",
+    "en": "CamScanner"
+  },
+  "description": {
+    "zh": "对扫描件进行 OCR、图片修复、公式提取和 PDF 转换。",
+    "en": "Perform OCR, image restoration, formula extraction and PDF conversion on scanned documents."
+  },
+  "category": "office",
+  "tags": [
+    "office",
+    "streamable-http"
+  ],
+  "icon": "icons/camscanner.png",
+  "order": 24,
+  "examples": [
+    "从这些扫描发票提取文本并整理成表格",
+    "将三张课程讲义照片合成清晰的 PDF"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://ai-tools.camscanner.com/mcp"
+  }
+}

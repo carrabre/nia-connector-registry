@@ -1,0 +1,32 @@
+{
+  "id": "h3yun-connector",
+  "kind": "mcp",
+  "name": {
+    "zh": "氚云",
+    "en": "h3yun"
+  },
+  "description": {
+    "zh": "通过氚云连接器，将日常业务快速构建为可配置、可协同、可追踪的数字化应用。支持快速创建应用表单、管理业务数据、以流程驱动审批与任务流转，适用于客户、项目、采购、库存、售后等多类业务管理场景。",
+    "en": "With the H3Yun connector, businesses can quickly turn everyday operations into configurable, collaborative, and traceable digital applications. It supports rapid app creation, business data management, and workflow-driven approvals and task routing, making it suitable for a wide range of scenarios including customer, project, procurement, inventory, and after-sales management."
+  },
+  "category": "office",
+  "tags": [
+    "office",
+    "streamable-http"
+  ],
+  "icon": "icons/h3yun-connector.svg",
+  "order": 56,
+  "examples": [
+    "帮我了解今日的待办",
+    "帮我在[表单名称]下录入一条客户数据",
+    "帮我查找一下[表单名称]下的任务",
+    "帮我分析本月的销售经营数据，生成经营建议"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://www.h3yun.com/v1/agent/mcp"
+  }
+}

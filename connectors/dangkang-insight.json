@@ -1,0 +1,32 @@
+{
+  "id": "dangkang-insight",
+  "kind": "mcp",
+  "name": {
+    "zh": "中软当康 · 税无险",
+    "en": "DangKang Insight"
+  },
+  "description": {
+    "zh": "财税合规智能检测专家",
+    "en": "AI tax compliance expert"
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/dangkang-insight.svg",
+  "order": 1530,
+  "examples": [
+    "请检测企业：XXXX有限公司",
+    "帮我做一下XXXX有限公司的财税风险检测",
+    "排查这家公司的发票虚开与增值税风险",
+    "给我的企业做一次财税合规快速自查"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://lxyq.cssyq.com.cn/ggyw/mcp"
+  }
+}

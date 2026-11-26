@@ -1,0 +1,32 @@
+{
+  "id": "sif-mcp",
+  "kind": "mcp",
+  "name": {
+    "zh": "Sif MCP",
+    "en": "Sif Amazon Seller Analytics"
+  },
+  "description": {
+    "zh": "精准洞察亚马逊市场、流量与广告：适用于市场研究、选品调研、流量分析、广告架构拆解、竞品监控、反查流量词等亚马逊运营核心场景。不只返回数据，更直接给出分析与判断。由 Sif（sif.com）官方提供。",
+    "en": "Sharp insights into Amazon markets, traffic, and advertising — for market research, product research, traffic analysis, ad structure breakdown, competitor monitoring, reverse ASIN lookup, and other core seller workflows. Goes beyond raw data to deliver analysis and judgment. Officially provided by Sif (sif.com)."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/sif-mcp.png",
+  "order": 1192,
+  "examples": [
+    "yoga mat 这个词还值得打吗？需求在涨还是在跌？",
+    "帮我分析这个 ASIN(B01NBNDC1T) 上周流量为什么跌了？自然流 vs 广告流怎么变的？",
+    "拆解这个 ASIN(B01NBNDC1T) 的广告结构：哪些广告活动贡献最大、哪些在拖后腿？",
+    "这个竞品 ASIN(B01NBNDC1T) 靠哪些关键词获得流量？我能从哪切进去？"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.sif.com/mcp"
+  }
+}

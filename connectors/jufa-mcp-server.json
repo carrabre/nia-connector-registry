@@ -1,0 +1,45 @@
+{
+  "id": "jufa-mcp-server",
+  "kind": "mcp",
+  "name": {
+    "zh": "聚法-法律数据智能服务",
+    "en": "Jufa Legal Data"
+  },
+  "description": {
+    "zh": "聚法为智能体提供司法案例、法律法规、检察文书、合同模板、招投标、企业信息及风险数据的检索与详情查询能力。",
+    "en": "Jufa provides agents with search and detailed lookup capabilities for judicial cases, laws and regulations, prosecutorial documents, contract templates, tenders, business information, and risk data."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/jufa-mcp-server.png",
+  "order": 1176,
+  "examples": [
+    "检索近三年建设工程施工合同纠纷的最高人民法院案例",
+    "查询《民法典》关于合同解除的现行有效条文",
+    "搜索某公司的裁判文书、被执行和行政处罚风险",
+    "查找一份软件开发合同模板并返回正文"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "JUFA_API_KEY",
+        "label": "Jufa API Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "聚法 API Key"
+      }
+    ],
+    "docUrl": "https://www.jufaai.com/agent/profile"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://www.jufaai.com/mcp",
+    "headers": {
+      "Authorization": "Bearer ${JUFA_API_KEY}"
+    }
+  }
+}

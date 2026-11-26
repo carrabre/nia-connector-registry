@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="驰在灵枢">
+  <defs>
+    <linearGradient id="czg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3C7EFF"/>
+      <stop offset="1" stop-color="#165DFF"/>
+    </linearGradient>
+  </defs>
+  <!-- 圆角底板：品牌蓝渐变 -->
+  <rect width="64" height="64" rx="14" fill="url(#czg)"/>
+  <!-- 顶部通栏 = 页面主区块 -->
+  <rect x="13" y="13" width="38" height="14" rx="4" fill="#FFFFFF" opacity="0.96"/>
+  <!-- 下方两栏 = 组件可拆分可排序，对应装修的核心动作 -->
+  <rect x="13" y="32" width="17" height="19" rx="4" fill="#FFFFFF" opacity="0.72"/>
+  <rect x="34" y="32" width="17" height="19" rx="4" fill="#FFFFFF" opacity="0.72"/>
+</svg>

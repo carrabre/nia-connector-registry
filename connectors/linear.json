@@ -1,0 +1,30 @@
+{
+  "id": "linear",
+  "kind": "mcp",
+  "name": {
+    "zh": "Linear",
+    "en": "Linear"
+  },
+  "description": {
+    "zh": "查询和管理问题、项目及评论，跟进研发进度。",
+    "en": "Manage issues, projects and comments and track engineering work."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/linear.png",
+  "order": 31,
+  "examples": [
+    "列出分配给我的未关闭问题并按优先级排序",
+    "将这份需求拆分为项目里的三个问题草稿"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.linear.app/mcp"
+  }
+}

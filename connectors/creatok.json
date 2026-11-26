@@ -1,0 +1,32 @@
+{
+  "id": "creatok",
+  "kind": "mcp",
+  "name": {
+    "zh": "CreatOK",
+    "en": "CreatOK"
+  },
+  "description": {
+    "zh": "完成 TikTok 爆款视频发现、视频分析、带货视频/带货图文/商品图片的生成与后处理，并通过官方 API 发布到 TikTok。",
+    "en": "Discover viral TikTok videos, analyze them, generate selling videos, selling images, and product images, and publish them to TikTok via the official API."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/creatok.svg",
+  "order": 1322,
+  "examples": [
+    "帮我分析这个爆款视频的脚本和带货逻辑",
+    "把这个爆款视频复刻成我的产品版本",
+    "帮我生成一张适合 TikTok Shop 的商品主图",
+    "用我的数字人生成一条产品带货视频"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://www.creatok.ai/api/mcp"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "tencent-edu-assistant",
+  "kind": "mcp",
+  "name": {
+    "zh": "腾讯教育学习助手",
+    "en": "Tencent Edu Assistant"
+  },
+  "description": {
+    "zh": "连接腾讯教育学习助手，连接后支持读取学习空间资料与选中内容，并可把 AI 生成的笔记、测验、闪卡、课程回传至学习空间。",
+    "en": "Tencent Edu Assistant connector. Once connected, it reads your materials, reading progress and selected text, and delivers AI-generated notes, quizzes, flashcards and courses back to Tencent Edu Assistant."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "stdio"
+  ],
+  "icon": "icons/tencent-edu-assistant.png",
+  "order": 1556,
+  "examples": [
+    "这一页讲的是什么？帮我总结一下",
+    "根据当前专题的资料出 10 道测验题",
+    "用当前专家的口吻解释一下我选中的这段话",
+    "这个专题还能做什么？"
+  ],
+  "auth": {
+    "mode": "none"
+  },
+  "mcp": {
+    "transport": "stdio",
+    "command": "npx",
+    "args": [
+      "-y",
+      "tencent-edu-assistant-connector@0.1.2"
+    ]
+  }
+}

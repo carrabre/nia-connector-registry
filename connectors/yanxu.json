@@ -1,0 +1,32 @@
+{
+  "id": "yanxu",
+  "kind": "mcp",
+  "name": {
+    "zh": "言序",
+    "en": "Yanxu"
+  },
+  "description": {
+    "zh": "通过自然语言创作并发布微信公众号文章：查询已绑定的公众号与样式主题、按主题排版建稿、一键推送到公众号草稿箱。",
+    "en": "Create, typeset, and publish WeChat official account articles with natural language: list bound accounts and style themes, build drafts, and push them to the draft box."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/yanxu.png",
+  "order": 1268,
+  "examples": [
+    "帮我把这篇文章建成公众号草稿，标题控制在 30 字以内",
+    "看看我绑定了哪些公众号，各自默认用什么主题",
+    "有哪些排版样式可以选？",
+    "把这篇稿子排版好，推到公众号草稿箱"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://toolsvip.cn/mcp"
+  }
+}

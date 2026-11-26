@@ -1,0 +1,31 @@
+{
+  "id": "jihua-ai-studio",
+  "kind": "mcp",
+  "name": {
+    "zh": "极画AI设计室",
+    "en": "Jihua AI Studio"
+  },
+  "description": {
+    "zh": "使用自然语言查看极画AI的积分、作品和创作任务，并提交纯文生图任务。",
+    "en": "Use natural language to check points, works, generation tasks, and create images with Jihua AI."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/jihua-ai-studio.svg",
+  "order": 1299,
+  "examples": [
+    "查看我还有多少积分",
+    "找出我最近生成的作品",
+    "帮我生成一张1:1的商品主图"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.ijihua.cn/mcp"
+  }
+}

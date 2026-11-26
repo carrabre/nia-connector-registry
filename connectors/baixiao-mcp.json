@@ -1,0 +1,45 @@
+{
+  "id": "baixiao-mcp",
+  "kind": "mcp",
+  "name": {
+    "zh": "百晓智能",
+    "en": "Baixiao AI"
+  },
+  "description": {
+    "zh": "中英文学术检索: 搜索期刊论文、专著、政策文件；查阅最新基金招投标信息；核实参考文献真伪、追溯引用；推荐投稿期刊与审稿人。",
+    "en": "Chinese & English academic search: find journal articles, books, and policy documents; check latest grant and funding opportunities; verify references, trace citations; get journal and reviewer recommendations."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/baixiao-mcp.png",
+  "order": 1135,
+  "examples": [
+    "检索近五年关于基层治理数字化转型的中文期刊论文",
+    "核实这几条参考文献是不是真实存在的，有没有编造",
+    "这篇稿子适合投哪些中文期刊？再推荐几位合适的审稿人",
+    "找一下共同富裕相关的中央和地方政策文件"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "BAIXIAO_API_KEY",
+        "label": "API Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "API 密钥"
+      }
+    ],
+    "docUrl": "https://chat.know-pa.cn/settings/mcp"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.know-pa.cn/mcp",
+    "headers": {
+      "Authorization": "Bearer ${BAIXIAO_API_KEY}"
+    }
+  }
+}

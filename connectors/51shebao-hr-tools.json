@@ -1,0 +1,32 @@
+{
+  "id": "51shebao-hr-tools",
+  "kind": "mcp",
+  "name": {
+    "zh": "51社保",
+    "en": "51Shebao"
+  },
+  "description": {
+    "zh": "覆盖全国 311 城（含 33 个县级市）的社保、公积金缴费基数与比例，可查经办截止日、最低工资、社平工资与产假天数；检索社保政策原文与政策分析报告，附原文链接。",
+    "en": "Social-insurance and housing-fund contribution bases, ratios, filing deadlines and policy sources across 311 Chinese cities; search original policy texts and analysis reports with supporting links."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/51shebao-hr-tools.png",
+  "order": 61,
+  "examples": [
+    "北京2026年五险一金缴费基数上下限是多少？",
+    "深圳非深户医疗二档的公司和个人缴费比例是多少？",
+    "上海社保每月最晚什么时候办理？",
+    "成都最新的生育产假是多少天？"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://www.51shebao.com/hr-mcp/mcp/"
+  }
+}

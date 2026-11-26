@@ -1,0 +1,32 @@
+{
+  "id": "kingbot-xiaodie",
+  "kind": "mcp",
+  "name": {
+    "zh": "小蝶记账",
+    "en": "Xiaodie Accounting"
+  },
+  "description": {
+    "zh": "小蝶记账是面向OPC（一人公司）的电商经营专家，从选赛道、评估开店，到做内容、管经营、看诊断，帮助OPC电商商家轻松找到机会、做好经营、持续增长。",
+    "en": "Xiaodie Accounting is an e-commerce business expert for OPC (one-person companies). From picking a category and evaluating platforms to making content, running books and diagnosing the shop — helping OPC e-commerce sellers easily find opportunities, run their business well, and grow steadily."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/kingbot-xiaodie.svg",
+  "order": 1272,
+  "examples": [
+    "帮我记录今天卖了2374元的小蝶记账纪念衫",
+    "这个月销售额是多少",
+    "拍照识别这张单据，帮我记账",
+    "帮我记一笔采购，买了356元小蝶记账礼盒"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://kb.jdy.com/kingbot-mcp/mcp"
+  }
+}

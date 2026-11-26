@@ -1,0 +1,44 @@
+{
+  "id": "erhao-hr",
+  "kind": "mcp",
+  "name": {
+    "zh": "二号人事部",
+    "en": "Erhao HR"
+  },
+  "description": {
+    "zh": "通过自然语言查询人事、组织、考勤与薪酬四域数据：员工花名册/异动/合同、组织架构与维度分布、考勤/假期/加班、薪资核算/成本/个税，为人力分析提供数据支撑。",
+    "en": "Query Erhao HR data across HR records, organization, attendance and payroll with natural language: employee roster/transfers/contracts, org structure and distribution, attendance/leave/overtime, and payroll/cost/tax analysis."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/erhao-hr.svg",
+  "order": 1280,
+  "examples": [
+    "查一下公司各部门有多少人，按职级分布",
+    "列出本月离职的员工，并统计各部门离职人数",
+    "上月整体出勤率是多少，迟到早退最多的部门是哪个",
+    "查一下本月的请假明细，按假期类型汇总天数"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "ERHAO_HR_KEY",
+        "label": "HR Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "智能分身 Key"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://ai-gateway.2haohr.com/mcp",
+    "headers": {
+      "X-HR-KEY": "${ERHAO_HR_KEY}"
+    }
+  }
+}

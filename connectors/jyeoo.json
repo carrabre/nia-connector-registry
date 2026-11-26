@@ -1,0 +1,30 @@
+{
+  "id": "jyeoo",
+  "kind": "mcp",
+  "name": {
+    "zh": "菁优网",
+    "en": "Jyeoo"
+  },
+  "description": {
+    "zh": "检索中小学试题和试卷，并按学段、学科或考点组卷。",
+    "en": "Find K–12 questions and papers and assemble tests by grade, subject or topic."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/jyeoo.png",
+  "order": 1138,
+  "examples": [
+    "查找近三年二次函数的中考题",
+    "按基础与提高两个难度组一份初一数学练习卷"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://api.jyeoo.com/mcp"
+  }
+}

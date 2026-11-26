@@ -1,0 +1,32 @@
+{
+  "id": "gravity-engine",
+  "kind": "mcp",
+  "name": {
+    "zh": "引力引擎",
+    "en": "Gravity Engine"
+  },
+  "description": {
+    "zh": "用自然语言分析引力引擎业务数据：查询广告投放与素材效果、用户与订单明细，排查事件埋点，查看归因与数据回传配置，帮助评估获客成本、发现低效素材并生成分析报告。",
+    "en": "Analyze Gravity Engine data in natural language: explore ad and creative performance, query user and order details, troubleshoot event tracking, and review attribution and postback settings to assess acquisition costs, identify underperforming creatives, and generate reports."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/gravity-engine.svg",
+  "order": 1573,
+  "examples": [
+    "查一下最近7天各广告渠道的消耗和激活成本，看看哪个渠道获客更划算。",
+    "找出最近一周花费最多的10个素材，看看哪些素材激活成本偏高。",
+    "看看最近30分钟有没有支付事件上报，返回了哪些事件属性。",
+    "查看当前应用的归因窗口和数据回传配置，解释这些设置会怎样影响统计结果。"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.gravity-engine.com/user/mcp"
+  }
+}

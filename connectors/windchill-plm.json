@@ -1,0 +1,30 @@
+{
+  "id": "windchill-plm",
+  "kind": "mcp",
+  "name": {
+    "zh": "Windchill PLM 助手",
+    "en": "Windchill PLM Assistant"
+  },
+  "description": {
+    "zh": "查询物料、文档、物料清单和工程变更流程。",
+    "en": "Find parts, documents, bills of materials and engineering change workflows."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/windchill-plm.png",
+  "order": 1155,
+  "examples": [
+    "列出该产品当前版本的物料清单",
+    "汇总本周待审批的工程变更单"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.tqm.ai/mcp/doubao"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "paper-retrieval",
+  "kind": "mcp",
+  "name": {
+    "zh": "Repilot科研智能体",
+    "en": "Repilot Research Assistant"
+  },
+  "description": {
+    "zh": "课题申报书与PPT生成、快速文献检索、医学智能问答、综述报告生成，所有任务异步执行，支持状态轮询与取消。",
+    "en": "Generate research proposals and PPTs, quick literature search, smart medical Q&A, and detailed review reports, all asynchronously with status polling and cancellation."
+  },
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "streamable-http"
+  ],
+  "icon": "icons/paper-retrieval.svg",
+  "order": 1144,
+  "examples": [
+    "帮我生成一份关于人工智能的科研申报书",
+    "检索近两年关于基因编辑的文献",
+    "解释一下深度学习在医学影像中的应用",
+    "生成一份关于肿瘤免疫治疗的详细报告"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://ai-research.dazd.cn/api/paperRetrieval/mcp"
+  }
+}

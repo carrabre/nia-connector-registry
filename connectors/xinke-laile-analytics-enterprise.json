@@ -1,0 +1,45 @@
+{
+  "id": "xinke-laile-analytics-enterprise",
+  "kind": "mcp",
+  "name": {
+    "zh": "新客来了数据分析企业版",
+    "en": "Xinke Laile Analytics Enterprise"
+  },
+  "description": {
+    "zh": "分析本企业线索趋势、客资跟进、平台回传和图文／视频素材表现。",
+    "en": "Analyze tenant-scoped leads, follow-ups, callbacks, and creative performance."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/xinke-laile-analytics-enterprise.png",
+  "order": 1249,
+  "examples": [
+    "分析我最近7天的线索趋势",
+    "统计本月各平台线索数量和占比",
+    "分析最近30天各平台的推送成功率",
+    "按视频ID和图文ID分析本月哪个素材带来的客户最容易成交"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "XIANSUO_MCP_TOKEN",
+        "label": "MCP Access Token",
+        "required": true,
+        "secret": true,
+        "labelZh": "MCP 访问 Token"
+      }
+    ],
+    "docUrl": "https://web.huokexitong.com/user/mcp-connections"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://api.huokexitong.com/mcp",
+    "headers": {
+      "Authorization": "Bearer ${XIANSUO_MCP_TOKEN}"
+    }
+  }
+}

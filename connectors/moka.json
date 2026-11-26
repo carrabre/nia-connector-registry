@@ -1,0 +1,32 @@
+{
+  "id": "moka",
+  "kind": "mcp",
+  "name": {
+    "zh": "Moka HR 智能体",
+    "en": "Moka HR Agent"
+  },
+  "description": {
+    "zh": "招聘和人事一体的 AI 同事，把查询与执行收进一个对话。人才推荐、招聘动态、考勤绩效、审批待办，一句话问清；候选人寻访、面试分析与面试官评估，一句话发起。",
+    "en": "An AI coworker for recruiting and HR that brings questions and actions into one conversation. Ask about talent recommendations, recruiting updates, attendance and performance, approvals and to-dos in one sentence; launch AI candidate sourcing, interview analysis, and interviewer evaluation just as easily."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/moka.png",
+  "order": 59,
+  "examples": [
+    "我还有多少年假？什么时候过期？",
+    "我这个月考勤有没有异常，迟到了几次？",
+    "出差报销的标准是什么？",
+    "我名下有哪些待筛选的候选人？"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.mokahr.com/mcp"
+  }
+}

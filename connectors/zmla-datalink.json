@@ -1,0 +1,44 @@
+{
+  "id": "zmla-datalink",
+  "kind": "mcp",
+  "name": {
+    "zh": "数脉通",
+    "en": "ZMLA DataLink"
+  },
+  "description": {
+    "zh": "数脉通是企业数据智能分析平台，通过 MCP 提供企业查询、风险识别、供应链尽调等数据能力。",
+    "en": "Enterprise data intelligence through MCP for company search, risk identification, supply-chain due diligence, and enterprise research."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/zmla-datalink.png",
+  "order": 1570,
+  "examples": [
+    "快速排查某公司的合作风险，并给出是否建议合作的结论",
+    "查询某企业的工商基本信息和主要人员",
+    "查询某企业的司法风险、被执行和失信信息"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "ZMLA_APP_KEY",
+        "label": "MCP Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "MCP Key"
+      }
+    ],
+    "docUrl": "https://data.teesoft.cn/mcp"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.teesoft.cn/mcp",
+    "headers": {
+      "Authorization": "Bearer ${ZMLA_APP_KEY}"
+    }
+  }
+}

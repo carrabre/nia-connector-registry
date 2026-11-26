@@ -1,0 +1,35 @@
+{
+  "id": "iga-pages",
+  "kind": "cli",
+  "name": {
+    "zh": "火山引擎 IGA Pages",
+    "en": "Volcengine IGA Pages"
+  },
+  "description": {
+    "zh": "通过官方命令行开发和部署站点、全栈应用及 Agent，查询部署日志并管理环境变量。",
+    "en": "Use the official CLI to develop and deploy sites, full-stack applications and agents, inspect deployment logs and manage environment variables."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "command-line"
+  ],
+  "icon": "icons/iga-pages.png",
+  "order": 67,
+  "examples": [
+    "列出当前账户的 Pages 项目和最近部署",
+    "检查当前项目构建失败的日志"
+  ],
+  "auth": {
+    "mode": "cli-auth",
+    "docUrl": "https://docs.volcengine.com/docs/Station-wideacceleration/IGAPagesCLIUserManual"
+  },
+  "cli": {
+    "binary": "iga",
+    "install": "npm install -g @iga-pages/cli",
+    "versionCommand": "iga --version",
+    "authCommand": "iga login --remote",
+    "checkCommand": "iga whoami",
+    "docsUrl": "https://docs.volcengine.com/docs/Station-wideacceleration/IGAPagesCLIUserManual"
+  }
+}

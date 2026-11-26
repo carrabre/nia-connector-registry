@@ -1,0 +1,32 @@
+{
+  "id": "dzh-mcp",
+  "kind": "mcp",
+  "name": {
+    "zh": "大智慧MCP",
+    "en": "DZH MCP"
+  },
+  "description": {
+    "zh": "提供A股/港股/美股/期货/基金的行情、公司简况、股东与分红、财务与三大报表、技术指标、龙虎榜与资金流向（含北向资金）、指数与板块、资讯公告、多维条件选股等证券结构化数据查询工具。",
+    "en": "Provide data query capabilities for A-share, Hong Kong, US stock, futures and fund quotes, company profiles, shareholders and dividends, financial statements and indicators, technical indicators, the Dragon-Tiger List, block trades and capital flows (including northbound capital), indices and sectors, news and announcements, and multi-dimensional stock screening, to assist in investment research."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/dzh-mcp.png",
+  "order": 27,
+  "examples": [
+    "查询贵州茅台的实时行情与资金流向",
+    "查询贵州茅台今天的新闻资讯",
+    "分析贵州茅台的财务情况",
+    "分析下贵州茅台的技术指标"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcpali.dzh.com.cn/pub/mcp"
+  }
+}

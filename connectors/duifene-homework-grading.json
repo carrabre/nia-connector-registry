@@ -1,0 +1,45 @@
+{
+  "id": "duifene-homework-grading",
+  "kind": "mcp",
+  "name": {
+    "zh": "对分易教学平台作业批改",
+    "en": "Duifene Homework Grading"
+  },
+  "description": {
+    "zh": "通过自然语言批量批改对分易教学平台上的学生作业，自动读取学生提交内容、对照参考答案与评分标准打分，并把分数和评语写回系统。",
+    "en": "Grade student homework submissions on Duifene in bulk with natural language: read submissions, score against the rubric, and write scores and comments back."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/duifene-homework-grading.png",
+  "order": 1362,
+  "examples": [
+    "批改高二三班今天的作业",
+    "帮我把高等数学第三章习题的待批改作业全部批完",
+    "看看我名下还有哪些作业没批改",
+    "把第三章习题的参考答案更新成……"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "MCP_API_KEY",
+        "label": "Teacher Access Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "教师访问密钥"
+      }
+    ],
+    "docUrl": "https://www.duifene.com/help/mcp-api-key"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.duifene.com/mcp",
+    "headers": {
+      "X-MCP-Key": "${MCP_API_KEY}"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "wulv-legal",
+  "kind": "mcp",
+  "name": {
+    "zh": "吾律 AI 律师",
+    "en": "Wulv Legal Assistant"
+  },
+  "description": {
+    "zh": "辅助案情整理、合规与用工风险查询，并提供程序指引。",
+    "en": "Organize case facts, research compliance and employment risks, and find procedural guidance."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/wulv-legal.png",
+  "order": 1142,
+  "examples": [
+    "整理这起劳动争议的事实与待核实材料",
+    "列出常见采购条款中的合规风险"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://wulv-mcp.milvzn.com/mcp"
+  }
+}

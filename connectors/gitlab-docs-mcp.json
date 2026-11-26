@@ -1,0 +1,32 @@
+{
+  "id": "gitlab-docs-mcp",
+  "kind": "mcp",
+  "name": {
+    "zh": "GitLab 文档搜索",
+    "en": "GitLab Docs Search"
+  },
+  "description": {
+    "zh": "检索本地索引的 GitLab 官方文档与 Release Notes：全文搜索（支持按仓库/版本过滤）、读取指定文档、列出各仓库已索引版本。适用于 CI/CD 配置编写、API 集成开发、Runner 运维、版本差异排查等场景。",
+    "en": "Search locally indexed GitLab official docs and release notes: full-text search with repository/version filters, read documents, and list indexed versions. Ideal for CI/CD config, API integration, Runner ops, and version-difference checks."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/gitlab-docs-mcp.png",
+  "order": 21,
+  "examples": [
+    "查一下 GitLab 17.11 的 runner cache 配置",
+    "GitLab 15.1.0 有哪些变更？",
+    "artifacts:expire_in 怎么配置？",
+    "GitLab Runner 的 kubernetes executor 怎么配并发？"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://asmt.jihulab.net/mcp"
+  }
+}

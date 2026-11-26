@@ -1,0 +1,30 @@
+{
+  "id": "wanfang-data",
+  "kind": "mcp",
+  "name": {
+    "zh": "万方数据",
+    "en": "Wanfang Data"
+  },
+  "description": {
+    "zh": "检索期刊、学位论文、专利和标准，分析发表趋势并获取开放全文。",
+    "en": "Search journals, theses, patents and standards, analyze publication trends and retrieve openly available full text."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/wanfang-data.png",
+  "order": 30,
+  "examples": [
+    "查找近五年关于城市排水的中文期刊论文",
+    "列出这批文献中可下载的开放全文"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://api.wfdata.com/mcp/wf-search-download"
+  }
+}

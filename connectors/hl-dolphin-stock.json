@@ -1,0 +1,32 @@
+{
+  "id": "hl-dolphin-stock",
+  "kind": "mcp",
+  "name": {
+    "zh": "海豚问股",
+    "en": "Dolphin Stock Query"
+  },
+  "description": {
+    "zh": "海豚问股通过海豚金融大模型MCP，查询个股行情、盘口数据、涨跌分布、市场统计等股票数据，可用于行业研究、市场查询、个股分析、上市公司综合分析，仅适用于A股市场。",
+    "en": "Query A-share stock, sector, index and market data via the Dolphin Finance LLM MCP, covering quotes, valuation, financials, capital flow and technical indicators."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/hl-dolphin-stock.png",
+  "order": 1366,
+  "examples": [
+    "贵州茅台最新价和市盈率",
+    "比较贵州茅台和宁德时代2025年营业收入、净利润和ROE",
+    "比亚迪近5年净利润",
+    "宁德时代2025年三季报的营业收入同比增速"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://api-prod.chinalions.cn/mcp-external"
+  }
+}

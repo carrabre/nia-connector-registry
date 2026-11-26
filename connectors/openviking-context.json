@@ -1,0 +1,43 @@
+{
+  "id": "openviking-context",
+  "kind": "mcp",
+  "name": {
+    "zh": "OpenViking Context",
+    "en": "OpenViking Context"
+  },
+  "description": {
+    "zh": "检索和管理授权空间内的长期记忆、文档和上下文资源。",
+    "en": "Find and manage long-term memory, documents and context resources in an authorized workspace."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/openviking-context.png",
+  "order": 57,
+  "examples": [
+    "从项目记忆中检索最近讨论的部署决定",
+    "查找与本次任务相关的历史记录"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "OPENVIKING_API_KEY",
+        "label": "API Key",
+        "labelZh": "API 密钥",
+        "required": true,
+        "secret": true
+      }
+    ],
+    "docUrl": "https://docs.volcengine.com/docs/ark/agent-plan-personal-openviking-memory"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://api.vikingdb.cn-beijing.volces.com/openviking/mcp",
+    "headers": {
+      "Authorization": "Bearer ${OPENVIKING_API_KEY}"
+    }
+  }
+}

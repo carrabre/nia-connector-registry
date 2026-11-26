@@ -1,0 +1,46 @@
+{
+  "id": "wenear-scrm",
+  "kind": "mcp",
+  "name": {
+    "zh": "鹄得SCRM",
+    "en": "Wenear SCRM"
+  },
+  "description": {
+    "zh": "查询或管理企业微信中的客户信息、客户标签、客户群（群标签、群继承、退群记录、群欢迎语）、素材库（查询与公众号文章同步）、活码（渠道码/群活码/一键拉群）、群发（好友群发与企微群群发）、朋友圈、加好友任务、删人提醒、聊天关键词规则、会话标签规则（命中关键词自动给客户打标签）、话术库等业务能力。素材中除文章可由同步产生外，图片/链接/视频/文件/小程序均需在鹄得 SCRM 后台创建；需要外部文件、图片或素材 ID 的操作一律使用用户提供的真实内容，不会凭空生成。跟进记录、商机、聊天记录等能力将随服务端开放逐步支持。",
+    "en": "Query and manage WeCom business capabilities: customer profiles, tags, customer groups (tags, ownership transfer, exit logs, welcome messages), asset library (browse and official-account article sync), live QR codes, mass messaging (to customers and to group chats), moments, friend-adding tasks, unfriend alerts, chat keyword rules, conversation tag rules (auto-tagging customers when keywords are hit) and a script library. Except for articles, which can be synced in, image/link/video/file/mini-program assets must be created in the Wenear SCRM console; any operation needing an external file, image or asset ID always uses real content supplied by the user and never fabricates it. Follow-up records, opportunities and chat records will follow as the server exposes them."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/wenear-scrm.svg",
+  "order": 1429,
+  "examples": [
+    "统计张三上个月新增的已转化客户有多少",
+    "查一下我所在的客户群有哪些，每个群多少人",
+    "看看全公司的客户群，按群主筛选一下",
+    "看下某个客户群的详情，今天入群和退群各多少人"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "SCRM_TOKEN",
+        "label": "Access Token",
+        "required": true,
+        "secret": true,
+        "labelZh": "接口令牌"
+      }
+    ],
+    "docUrl": "https://console.goodscrm.cn"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://console.goodscrm.cn/api/mcp",
+    "headers": {
+      "Authorization": "Bearer ${SCRM_TOKEN}",
+      "Accept": "application/json, text/event-stream"
+    }
+  }
+}

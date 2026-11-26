@@ -1,0 +1,32 @@
+{
+  "id": "datayes-data",
+  "kind": "mcp",
+  "name": {
+    "zh": "通联数据",
+    "en": "DataYes"
+  },
+  "description": {
+    "zh": "登录通联数据账号，用自然语言查询A股与港股、基金、债券、指数、期货期权、量化因子、实时行情、宏观指标、公告、分析师预测和政策法规。",
+    "en": "Query DataYes financial data: A-share/HK equities, funds, bonds, indices, futures/options, factors, quotes, macro indicators, announcements, analyst forecasts and policies."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/datayes-data.png",
+  "order": 73,
+  "examples": [
+    "查一下贵州茅台最近一年的净利润和ROE",
+    "沪深300最近5个交易日的涨跌幅",
+    "易方达蓝筹精选2026年二季度的前十大重仓股",
+    "最近一个月的CPI同比和制造业PMI分别是多少"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://dataapi-mcp-server.datayes.com/datayes-data/mcp"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "kece-scrm",
+  "kind": "mcp",
+  "name": {
+    "zh": "科策SCRM智能运营",
+    "en": "Kece SCRM Smart Ops"
+  },
+  "description": {
+    "zh": "连接科策科学策略中心（SCRM），用自然语言完成客户查询、打标签、圈人、企微群发与效果查询，无需登录后台。",
+    "en": "Query customers, tag and segment them, run WeCom mass sends, and review results in Kece SCRM."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "stdio"
+  ],
+  "icon": "icons/kece-scrm.png",
+  "order": 1625,
+  "examples": [
+    "帮我找最近14天没互动、且打了VIP标签的客户，看看有多少人",
+    "给这批VIP客户发一条春季回归活动通知，发送人用张三",
+    "最近几次群发的执行情况怎么样"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "KECE_APP_KEY",
+        "label": "AppKey",
+        "required": true,
+        "secret": true,
+        "labelZh": "AppKey"
+      },
+      {
+        "key": "KECE_APP_SECRET",
+        "label": "AppSecret",
+        "required": true,
+        "secret": true,
+        "labelZh": "AppSecret"
+      },
+      {
+        "key": "KECE_BASE_URL",
+        "label": "Service URL",
+        "required": false,
+        "secret": false,
+        "labelZh": "服务地址"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "stdio",
+    "command": "npx",
+    "args": [
+      "-y",
+      "kece-skill-mcp@latest"
+    ],
+    "env": {
+      "KECE_APP_KEY": "${KECE_APP_KEY}",
+      "KECE_APP_SECRET": "${KECE_APP_SECRET}",
+      "KECE_BASE_URL": "${KECE_BASE_URL}"
+    }
+  }
+}

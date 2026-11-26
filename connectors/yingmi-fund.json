@@ -1,0 +1,30 @@
+{
+  "id": "yingmi-fund",
+  "kind": "mcp",
+  "name": {
+    "zh": "盈米基金",
+    "en": "Yingmi Fund"
+  },
+  "description": {
+    "zh": "查询基金净值、业绩、风险和交易规则，比较基金组合。",
+    "en": "Look up fund NAVs, returns, risks and trading rules, and compare fund portfolios."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/yingmi-fund.png",
+  "order": 62,
+  "examples": [
+    "对比两只货币基金近七日年化收益与赎回规则",
+    "按资产类别汇总这个基金组合的配置"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://stargate-partner.yingmi.com/mcp/v2/oauth/qieman"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "yunzhi-mcp",
+  "kind": "mcp",
+  "name": {
+    "zh": "云指建站MCP服务",
+    "en": "YunZhi Site Builder MCP Service"
+  },
+  "description": {
+    "zh": "通过 MCP 服务创建/修改网站页面，管理网站的产品、文章等数据，与 Skill 结合实现从需求到页面的端到端自动交付，大幅简化建站流程。",
+    "en": "Create and modify website pages, manage site data such as products and articles via MCP, and deliver end-to-end from requirements to published pages with skills."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/yunzhi-mcp.png",
+  "order": 1170,
+  "examples": [
+    "帮我创建一个网站首页",
+    "帮我上传一个产品",
+    "把网站首页的横幅换成这张图，并更新宣传文案",
+    "给网站写一篇公司介绍文章并发布到文章栏目"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "SITE_ID",
+        "label": "Site ID (SiteID)",
+        "required": true,
+        "secret": false,
+        "labelZh": "站点 ID (SiteID)"
+      },
+      {
+        "key": "MCP_TOKEN",
+        "label": "MCP Token",
+        "required": true,
+        "secret": true,
+        "labelZh": "MCP 令牌 (Token)"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.yz168.cc/mcp/",
+    "headers": {
+      "SiteID": "${SITE_ID}",
+      "Authorization": "Bearer ${MCP_TOKEN}"
+    }
+  }
+}

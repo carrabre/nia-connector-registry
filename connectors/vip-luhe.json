@@ -1,0 +1,30 @@
+{
+  "id": "vip-luhe",
+  "kind": "mcp",
+  "name": {
+    "zh": "维普露禾",
+    "en": "CQVIP Luhe"
+  },
+  "description": {
+    "zh": "检索教育期刊，整理研究依据，生成论文大纲并辅助格式排版。",
+    "en": "Find education literature, organize research evidence and prepare outlines and layouts."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/vip-luhe.png",
+  "order": 1136,
+  "examples": [
+    "查找项目式学习相关教育期刊文章",
+    "参考检索结果列一份教学研究论文大纲"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://luhe.cqvip.com/server-agent/mcp"
+  }
+}

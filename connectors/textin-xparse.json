@@ -1,0 +1,30 @@
+{
+  "id": "textin-xparse",
+  "kind": "mcp",
+  "name": {
+    "zh": "TextIn xParse 文档解析",
+    "en": "TextIn xParse"
+  },
+  "description": {
+    "zh": "识别扫描件、表格与公式，将 PDF 和办公文件解析为结构化数据。",
+    "en": "Extract scanned text, tables and formulas from PDFs and office documents into structured data."
+  },
+  "category": "office",
+  "tags": [
+    "office",
+    "streamable-http"
+  ],
+  "icon": "icons/textin-xparse.png",
+  "order": 44,
+  "examples": [
+    "把这份扫描合同里的付款表提取成表格",
+    "把这份技术手册转成保留标题层级的 Markdown"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://api.textin.com/xparse-mcp"
+  }
+}

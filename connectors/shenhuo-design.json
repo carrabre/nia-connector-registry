@@ -1,0 +1,30 @@
+{
+  "id": "shenhuo-design",
+  "kind": "mcp",
+  "name": {
+    "zh": "神火设计师",
+    "en": "Shenhuo Designer"
+  },
+  "description": {
+    "zh": "生成可分层编辑的商品图片、海报与品牌设计，并支持 PSD 导出。",
+    "en": "Generate layered product images, posters and brand graphics with PSD export."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/shenhuo-design.png",
+  "order": 1127,
+  "examples": [
+    "为这款商品设计两版电商主图",
+    "把这张活动海报导出为可编辑 PSD"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://api.shenhuoai.com/external/mcp"
+  }
+}

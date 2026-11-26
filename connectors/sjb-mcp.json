@@ -1,0 +1,31 @@
+{
+  "id": "sjb-mcp",
+  "kind": "mcp",
+  "name": {
+    "zh": "商机宝",
+    "en": "Shangjibao Bid Intelligence"
+  },
+  "description": {
+    "zh": "检索标讯库，看哪些标值得关注；核查一家公司的招投标记录、工商与风险线索。",
+    "en": "Search the tender notice database and look up a company's bidding history, business registration and risk signals."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/sjb-mcp.svg",
+  "order": 1390,
+  "examples": [
+    "帮我查最近一周四川省的智慧校园软件招标",
+    "看看这条标讯的详情",
+    "帮我查一下青云区教育局这家单位的招投标记录"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://sjbmcp.hrtiger.cn/mcp"
+  }
+}

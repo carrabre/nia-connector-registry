@@ -1,0 +1,35 @@
+{
+  "id": "meitu-kaipai",
+  "kind": "cli",
+  "name": {
+    "zh": "美图 · 开拍",
+    "en": "Meitu Kaipai"
+  },
+  "description": {
+    "zh": "美图公司出品的AI视频创作工具，支持一键网感剪辑、动态字幕和AI封面，让口播视频更有网感；还提供画质修复、水印消除、字幕消除、音频降噪等功能，轻松处理视频创作中的常见问题。",
+    "en": "An AI video creation tool by Meitu, featuring one-click editing for social media, animated subtitles, and AI-generated covers to make talking-head videos more engaging. It also offers quality enhancement, watermark and subtitle removal, and audio noise reduction to simplify common video creation tasks."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "command-line"
+  ],
+  "icon": "icons/meitu-kaipai.png",
+  "order": 39,
+  "examples": [
+    "帮我去掉这张图片上的文字水印",
+    "帮我去掉这个视频里的水印",
+    "帮我去掉这个视频里的字幕",
+    "帮我修复这张图片的画质"
+  ],
+  "auth": {
+    "mode": "cli-auth"
+  },
+  "cli": {
+    "binary": "kaipai",
+    "install": "npm install -g --include=optional meitu-kaipai-cli@latest --registry=https://registry.npmjs.org/",
+    "versionCommand": "kaipai --version",
+    "authCommand": "kaipai auth login --no-open",
+    "checkCommand": "kaipai auth status"
+  }
+}

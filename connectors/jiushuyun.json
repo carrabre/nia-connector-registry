@@ -1,0 +1,31 @@
+{
+  "id": "jiushuyun",
+  "kind": "mcp",
+  "name": {
+    "zh": "九数云BI",
+    "en": "Jiushuyun BI"
+  },
+  "description": {
+    "zh": "上传 Excel 或 CSV 表格，一键生成原生的可视化数据分析报告、仪表板、图表。",
+    "en": "Upload Excel or CSV files to quickly generate native visual data analysis reports, dashboards, and charts."
+  },
+  "category": "developer",
+  "tags": [
+    "developer",
+    "streamable-http"
+  ],
+  "icon": "icons/jiushuyun.svg",
+  "order": 1082,
+  "examples": [
+    "帮我导入这个 Excel，并分析各销售区域的签单金额",
+    "根据当前项目数据创建一个销售趋势图表",
+    "查看已有仪表板中本月各区域的销售表现"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://work.jiushuyun.com/mcp"
+  }
+}

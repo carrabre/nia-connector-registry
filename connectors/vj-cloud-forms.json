@@ -1,0 +1,31 @@
+{
+  "id": "vj-cloud-forms",
+  "kind": "mcp",
+  "name": {
+    "zh": "微加云表单",
+    "en": "VJ Cloud Forms"
+  },
+  "description": {
+    "zh": "微加云表单连接器,支持自然语言对话查询企业业务数据,帮助企业快速获取所需数据。",
+    "en": "VJ Cloud Forms connector: query enterprise business data through natural-language conversation, helping businesses quickly get the data they need."
+  },
+  "category": "office",
+  "tags": [
+    "office",
+    "streamable-http"
+  ],
+  "icon": "icons/vj-cloud-forms.png",
+  "order": 1579,
+  "examples": [
+    "统计订单表本月/本季度/本年度的销售额、订单量、回款金额",
+    "统计差旅费报销各部门/各员工的报销金额分布",
+    "订单表中上个月销售额最高的三个产品是什么"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.51vj.cn/mcp"
+  }
+}

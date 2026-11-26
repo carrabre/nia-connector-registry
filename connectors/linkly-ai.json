@@ -1,0 +1,30 @@
+{
+  "id": "linkly-ai",
+  "kind": "mcp",
+  "name": {
+    "zh": "Linkly AI",
+    "en": "Linkly AI"
+  },
+  "description": {
+    "zh": "索引个人文档和媒体，在授权资料中搜索并定位内容。",
+    "en": "Index personal documents and media and find relevant sections in authorized materials."
+  },
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "streamable-http"
+  ],
+  "icon": "icons/linkly-ai.png",
+  "order": 1151,
+  "examples": [
+    "在我的资料库中定位提到续约条件的段落",
+    "按章节浏览这本资料并提取关键页码"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.linkly.ai/mcp"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "panfafa",
+  "kind": "mcp",
+  "name": {
+    "zh": "园区科学ParkSci",
+    "en": "Panfafa"
+  },
+  "description": {
+    "zh": "面向园区招商与运营的AI能力集合，用AI完成房源、招商、日常运营的全面管理",
+    "en": "An AI capability set for park investment promotion and operations. Use AI to manage listings, investment attraction, and day-to-day operations."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/panfafa.png",
+  "order": 1519,
+  "examples": [
+    "李先生想找1000平米左右、可做研发生产的厂房，房源库里有哪些合适的？",
+    "本周哪些招商客户需要重点跟进？超过7天未联系的有哪些？",
+    "给李先生生成一份选址推荐报告，附上目标区域的产业链分析。"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://backend.fafapan.com/mcp"
+  }
+}

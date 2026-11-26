@@ -1,0 +1,30 @@
+{
+  "id": "tapnow",
+  "kind": "mcp",
+  "name": {
+    "zh": "TapNow",
+    "en": "TapNow"
+  },
+  "description": {
+    "zh": "检索创作素材，并通过多模型工作流制作可继续编辑的视觉内容。",
+    "en": "Find assets and produce editable visuals through multimodel creative workflows."
+  },
+  "category": "design",
+  "tags": [
+    "design",
+    "streamable-http"
+  ],
+  "icon": "icons/tapnow.png",
+  "order": 60,
+  "examples": [
+    "从素材库找出上次项目的产品主图",
+    "根据这份活动文案规划两套宣传视觉"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.tapnow.media/api/agent-gateway/mcp/doubaowork/mcp"
+  }
+}

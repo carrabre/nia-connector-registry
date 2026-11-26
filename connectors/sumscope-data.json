@@ -1,0 +1,32 @@
+{
+  "id": "sumscope-data",
+  "kind": "mcp",
+  "name": {
+    "zh": "森浦qeubee金融数据",
+    "en": "Sumscope qeubee Data"
+  },
+  "description": {
+    "zh": "查询森浦固定收益市场数据：债券基础信息、一级发行、票据行情、舆情信息、发行人财务报表、宏观指标和交易日历。",
+    "en": "Query Sumscope fixed-income market data, including bond reference data, primary issuance, bill quotes, public opinion information, issuer financial statements, macroeconomic indicators, and trading calendars."
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/sumscope-data.png",
+  "order": 1134,
+  "examples": [
+    "查询 2405050.IB 这只债券的基础信息和最新评级",
+    "获取 24贵州债02 在 2026-08-25 的中债估值净价、收益率和修正久期",
+    "查一下上周银行间市场有哪些交易日",
+    "列出贵州省人民政府目前未到期的存量债券"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://data-api.qeubee.cn/sumscope/common/mcp/stream"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "verya-knowledgebase",
+  "kind": "mcp",
+  "name": {
+    "zh": "予非AI知识大脑",
+    "en": "verya"
+  },
+  "description": {
+    "zh": "连接后支持搜索、读取和总结予非AI知识大脑中的知识资料，融合知识图谱关联分析，通过自然语言快速定位文档、洞察实体关系并梳理知识脉络。",
+    "en": "Search verya knowledge, explore entity relations, and uncover insights with its knowledge graph."
+  },
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "streamable-http"
+  ],
+  "icon": "icons/verya-knowledgebase.png",
+  "order": 1251,
+  "examples": [
+    "结合知识库与知识图谱，梳理目标领域的核心概念、实体关系和知识脉络",
+    "分析项目涉及的组织、产品与关键技术之间的关联，并标注信息来源",
+    "检索数据安全与权限管理相关制度，提炼关键要求和执行要点",
+    "对比不同产品部署方案的适用场景、技术要求与潜在风险"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://x.hcses.cn:38090/mcp"
+  }
+}

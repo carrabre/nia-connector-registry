@@ -1,0 +1,32 @@
+{
+  "id": "baixyn-traffic-referral",
+  "kind": "mcp",
+  "name": {
+    "zh": "百型海外获客",
+    "en": "Baixyn Overseas Leads"
+  },
+  "description": {
+    "zh": "读取解析并保存企业资料与目标市场，按明确需求和真实报价启动找客、查看结果；支持销售咨询登记及HTML结果报告。",
+    "en": "Analyze and save profiles and target markets, search for buyers, and report delivered leads."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/baixyn-traffic-referral.png",
+  "order": 1337,
+  "examples": [
+    "解析公司官网，展示后由我选择采用并保存",
+    "用已保存公司资料帮我准备网站和社媒内容",
+    "研究目标市场，把美国和德国保存进去",
+    "按选中路线总共找10家，完成后生成结果网页"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://leads.baixyn.com/mcp"
+  }
+}

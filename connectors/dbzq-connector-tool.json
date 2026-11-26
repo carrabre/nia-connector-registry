@@ -1,0 +1,45 @@
+{
+  "id": "dbzq-connector-tool",
+  "kind": "mcp",
+  "name": {
+    "zh": "东北证券工具MCP",
+    "en": "Northeast Securities Tools MCP"
+  },
+  "description": {
+    "zh": "连接东北证券 MCP，用自然语言查询 A 股、港股、基金与宏观行业的行情、财务、估值、资金流、公告、研报、资讯舆情等结构化数据，支持多维选股、多维选基、行业速报、政策解读与舆情风险预警等。",
+    "en": "Connect to the Northeast Securities MCP to query structured data on A-shares, Hong Kong stocks, funds, and macro industries in natural language, supporting multi-dimensional stock and fund screening, industry briefs, policy interpretation, and sentiment risk alerts"
+  },
+  "category": "finance",
+  "tags": [
+    "finance",
+    "streamable-http"
+  ],
+  "icon": "icons/dbzq-connector-tool.png",
+  "order": 45,
+  "examples": [
+    "帮我查一下贵州茅台最新的股价、估值水平和主力资金流向",
+    "筛选 ROE 大于 15%、市盈率低于 30 倍的半导体公司",
+    "生成一份新能源汽车行业的 24 小时速报",
+    "查一下宁德时代最近一个月的公告和券商研报观点"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "DBZQ_TOKEN",
+        "label": "Northeast Securities API Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "Northeast Securities API Key"
+      }
+    ],
+    "docUrl": "https://mgw.nesc.cn/h5-member-center/apikey-register"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://ics.nesc.cn/mcp-servers/aidata-assistant-srv-tool",
+    "headers": {
+      "Authorization": "Bearer ${DBZQ_TOKEN}"
+    }
+  }
+}

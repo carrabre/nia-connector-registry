@@ -1,0 +1,30 @@
+{
+  "id": "gtmos-customer-discovery",
+  "kind": "mcp",
+  "name": {
+    "zh": "找客户",
+    "en": "GTMOS Customer Discovery"
+  },
+  "description": {
+    "zh": "根据产品、目标地区和行业筛选潜在企业客户。",
+    "en": "Find business leads based on product, target geography and industry."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/gtmos-customer-discovery.png",
+  "order": 1137,
+  "examples": [
+    "按国家筛选可能采购仓储机器人的企业",
+    "为跨境物流服务整理一组国内电商潜在客户"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://gtmos.cn/mcp/"
+  }
+}

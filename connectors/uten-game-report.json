@@ -1,0 +1,32 @@
+{
+  "id": "uten-game-report",
+  "kind": "mcp",
+  "name": {
+    "zh": "UTen 幼狮 · 品牌增长工作台",
+    "en": "UTen Brand Growth Workspace"
+  },
+  "description": {
+    "zh": "覆盖小红书、抖音、微博、B站等28个社媒平台，以OR范围参考数据呈现讨论规模，仅以完整报告形式分析游戏舆情、产品口碑、消费需求与公众声誉，不提供单独帖子/评论查询或原始数据导出。",
+    "en": "Create complete analysis reports on sentiment, product reviews, consumer needs and public reputation across 28 social platforms, presenting discussion scale as an OR-scope reference pool; standalone post/comment lookup and raw-data export are not provided."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/uten-game-report.png",
+  "order": 1453,
+  "examples": [
+    "分析这款游戏最近一周在各社交平台的玩家反馈与舆情，梳理主要观点、争议话题和变化趋势。",
+    "我在写汽车选购报告，帮我看看有哪些社媒数据可以补充，重点关注真实用车体验、购买顾虑和车型对比。",
+    "分析这个国产清酒品牌在GEO中的表现，采集AI平台关于该品牌的回答与引用，评估品牌提及、推荐情况和信息准确性。",
+    "研究小红书上这个产品的测评，用 UTen MCP 取得高赞帖子与主评论，并结合互联网资料总结产品优缺点和用户关注点。"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.uten.cn/mcp"
+  }
+}

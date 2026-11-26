@@ -1,0 +1,35 @@
+{
+  "id": "wecom",
+  "kind": "cli",
+  "name": {
+    "zh": "企业微信",
+    "en": "WeCom"
+  },
+  "description": {
+    "zh": "企业微信官方 CLI 套件，覆盖消息、邮件、文档、待办、日程、会议、微盘、通讯录等业务功能。支持机器人主动通知、新建与读取文档、文档搜索、新建管理日程、预约与获取会议信息、新建跟进待办、上传与获取微盘文件、邮件读取与发送等能力",
+    "en": "The official CLI suite for WeChat Work covers business functions such as messaging, email, documents, to-do lists, calendars, meetings, WeChat Drive, and contacts. It supports features such as proactive notifications from chatbots, creating and retrieving documents, document search, creating and managing calendars, scheduling and retrieving meeting information, creating and following up on to-do lists, uploading and retrieving WeChat Drive files, and reading and sending emails."
+  },
+  "category": "office",
+  "tags": [
+    "office",
+    "command-line"
+  ],
+  "icon": "icons/wecom.svg",
+  "order": 2,
+  "examples": [
+    "帮我整理下最新一周AI资讯，通过企业微信消息发送给我自己",
+    "根据最近一周我与客户沟通的企业微信邮件和会议，生成给客户的演示文稿",
+    "根据产品文档内容，生成一份总结摘要的PDF，文档链接是https://doc.weixin.qq.com/XXXXXX",
+    "读取表格数据进行分析，提炼需要我关注的要点，表格链接是https://doc.weixin.qq.com/XXXXXX"
+  ],
+  "auth": {
+    "mode": "cli-auth"
+  },
+  "cli": {
+    "binary": "wecom-cli",
+    "install": "npm install -g @wecom/cli",
+    "versionCommand": "wecom-cli --version",
+    "authCommand": "wecom-cli auth init --noninteractive --no-browser",
+    "checkCommand": "wecom-cli auth show"
+  }
+}

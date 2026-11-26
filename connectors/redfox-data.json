@@ -1,0 +1,30 @@
+{
+  "id": "redfox-data",
+  "kind": "mcp",
+  "name": {
+    "zh": "红狐数据",
+    "en": "RedFox Data"
+  },
+  "description": {
+    "zh": "检索多平台公开内容及榜单，查询账号、作品、评论和字幕。",
+    "en": "Search public content and rankings across platforms and retrieve profiles, posts, comments and captions."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/redfox-data.png",
+  "order": 1121,
+  "examples": [
+    "对比本周多个平台的汽车内容热榜",
+    "提取这条公开视频的字幕并整理要点"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.redfox.hk/data/mcp"
+  }
+}

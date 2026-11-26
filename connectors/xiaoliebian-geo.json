@@ -1,0 +1,32 @@
+{
+  "id": "xiaoliebian-geo",
+  "kind": "mcp",
+  "name": {
+    "zh": "小裂变GEO",
+    "en": "Xiaoliebian GEO"
+  },
+  "description": {
+    "zh": "查询、分析和管理小裂变 GEO 品牌、优化单元、用户意图、引文检测、文章、知识库与发布记录。",
+    "en": "Query, analyze, and manage Xiaoliebian GEO brands, topics, questions, citations, articles, knowledge bases, and publishing records."
+  },
+  "category": "vertical",
+  "tags": [
+    "vertical",
+    "streamable-http"
+  ],
+  "icon": "icons/xiaoliebian-geo.png",
+  "order": 1500,
+  "examples": [
+    "看一下 GEO 的数据总览",
+    "为品牌创建一个优化单元",
+    "查看品牌近期引文检测和竞品矩阵",
+    "创建一篇 GEO 文章"
+  ],
+  "auth": {
+    "mode": "mcp-oauth"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://w.xiaoliebian.com/api/xiaoliebian-geo/mcp/geo"
+  }
+}

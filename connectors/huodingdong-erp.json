@@ -1,0 +1,44 @@
+{
+  "id": "huodingdong-erp",
+  "kind": "mcp",
+  "name": {
+    "zh": "货叮咚 ERP",
+    "en": "Huodingdong ERP"
+  },
+  "description": {
+    "zh": "使用自然语言查询货叮咚 ERP 中的商品、库存、订单、履约、营销、广告、利润和经营数据，并创建商品导入任务。",
+    "en": "Use natural language to query products, inventory, orders, fulfillment, marketing, advertising, profit, and business data in Huodingdong ERP, and create product import tasks."
+  },
+  "category": "enterprise-legal",
+  "tags": [
+    "enterprise-legal",
+    "streamable-http"
+  ],
+  "icon": "icons/huodingdong-erp.png",
+  "order": 1298,
+  "examples": [
+    "查询当前店铺最近7天的订单和履约情况",
+    "查询当前店铺已上架的商品及库存",
+    "分析当前店铺最近30天的利润构成",
+    "查询即将在24小时内结束的营销活动"
+  ],
+  "auth": {
+    "mode": "api-key",
+    "fields": [
+      {
+        "key": "HDD_MCP_KEY",
+        "label": "X-Mcp-Key",
+        "required": true,
+        "secret": true,
+        "labelZh": "X-Mcp-Key"
+      }
+    ]
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.huodingdong.com/mcp",
+    "headers": {
+      "X-Mcp-Key": "${HDD_MCP_KEY}"
+    }
+  }
+}
