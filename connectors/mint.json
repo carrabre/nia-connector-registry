@@ -1,0 +1,23 @@
+{
+  "id": "mint",
+  "kind": "mcp",
+  "name": {
+    "zh": "Mint 3D 资产",
+    "en": "Mint 3D Assets"
+  },
+  "description": {
+    "zh": "生成 3D 模型、世界场景、PBR 材质和成套资产，并从 Mint 项目中获取已完成的文件。访问账户和资产需要 Mint OAuth 授权；生成资产会消耗 Credits。",
+    "en": "Generate 3D models, worlds, PBR materials, and asset packs, and retrieve finished files from Mint projects. Account and asset access use Mint OAuth; generation consumes Credits."
+  },
+  "category": "design",
+  "tags": ["3d", "pbr", "asset-packs", "streamable-http"],
+  "homepage": "https://mcp.mint.gg",
+  "auth": {
+    "mode": "mcp-oauth",
+    "docUrl": "https://docs.mint.gg/integrations/mcp"
+  },
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://mcp.mint.gg/mcp"
+  }
+}
